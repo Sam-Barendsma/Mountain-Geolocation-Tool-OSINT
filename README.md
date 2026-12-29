@@ -42,6 +42,11 @@ Start terminal:
 ```bash
 mountain-osint-lite
 ```
+
+## Getting the best results:
+Using the filters correctly is very important, read all the descriptions and if you are not sure click both options or “any”. Its not a magic know all tool so don’t expect the exact point when you upload a image draw bad lines, don’t fill in filters correctly and select 800.000km2 of area to scan. Selecting a area under 200.000km2 is recommended but not essential.
+
+
 ## OPSEC:
 none of your data will be uploaded anywhere. The tool only needs internet for downloading the DEM maps and OpenStreetMap access. and even the DEM maps will be cached so it does not need to download them again. Gmaps and Peakfinder links are passive and don’t trigger anything unless you explicitly click them.
 
