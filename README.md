@@ -8,12 +8,13 @@
  
 > [!IMPORTANT]
 > **Requirements: Min | Recommended | Fast**
+> using the recommended set will get you a ~5 minute scan per picture given that you have a average area set. For the first runs it will be slower than usual (~25 minutes) because there is no cached DEM map available. Scaling cpu and memory will not make the first runs faster because the bottleneck is the connection speed. Scaling cpu and mem will however make the processing faster.
 > - Environment: Tested on Vmware 
 > - OS: Linux (tested on Kali and Trace Labs OS)
 > - Storage: 5GB | 10GB (for caching which can be adjusted)
 > - Memory: 4GB | 8GB
 > - CPU: 1 processor 2 cores (2 Vcores) | 1 processor 4 cores (4 Vcores) | 1 processor 8 cores (8 Vcores)
-> using the recommended set will get you a ~5 minute scan per picture given that you have a average area set. For the first runs it will be slower than usual (~25 minutes) because there is no cached DEM map available. Scaling cpu and memory will not make the first runs faster because the bottleneck is the connection speed. Scaling cpu and mem will however make the processing faster.
+
 
 ## The Tool:
 Mountain OSINT allows a single mountain photo to be used as a geolocation foothold. It is meant for beginners and experts with clear explanations and descriptions at every step. You can use the webui or the terminal version, both work fine but the webui is much more clear and IMO the best way to use it. The tool still has some fine tuning to do so please make feature or issue posts if you think of one. The tool uses a truck load of clever tricks (some of which mine and some very cool ones from the agent) here is a short list: 
