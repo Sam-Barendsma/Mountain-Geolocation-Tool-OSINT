@@ -14,6 +14,7 @@
 > - Storage: 5GB | 10GB (for caching which can be adjusted)
 > - Memory: 4GB | 8GB
 > - CPU: 1 processor 2 cores (2 Vcores) | 1 processor 4 cores (4 Vcores) | 1 processor 8 cores (8 Vcores)
+> - VPN: none or PAID. (watch out for free slow vpn's , a DEM map can get quite large and aa free VPN is a lot of the time very slow)
 
 
 ## The Tool:
