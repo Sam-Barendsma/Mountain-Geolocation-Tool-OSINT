@@ -47,7 +47,7 @@ mountain-osint-lite
 ```
 
 ## Getting the best results:
-Using the filters correctly is very important, read all the descriptions and if you are not sure click both options or “any”. Its not a magic tool so don’t expect the exact point when you upload a image draw bad lines, don’t fill in filters correctly and select 800.000km2 of area to scan. Selecting a area under 100.000km2 is recommended but not essential.
+Using the filters correctly is very important, read all the descriptions and if you are not sure click both options or “any”. Its not a magic tool so don’t expect the exact point when you upload a image draw bad lines, don’t fill in filters correctly and select 800.000km2 of area to scan. Selecting a area under 100.000km2 is recommended but not essential. knowing a general area is extremely useful. the build in filters for selecting mountain ranges only includes 156 areas. it is best practice to use the manual box selectin if you know the general area. sometimes its faster to fid the general area yourself with the help of the environment and use that to for example filter for only the French part of the alps. 
 
 
 ## OPSEC:
