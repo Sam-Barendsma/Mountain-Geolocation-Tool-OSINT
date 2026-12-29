@@ -1,0 +1,1337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mountain OSINT — Skyline Matcher</title>
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+    crossorigin=""
+  />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 28 28" fill="none">
+            <rect width="28" height="28" rx="7" fill="#161d27" stroke="#2d3746" stroke-width="1.2"/>
+            <path d="M4 20 L10.5 10.5 L14.5 15.5 L18.5 8.5 L24 20 Z" fill="#465b73"/>
+            <path d="M4 20 L10.5 10.5 L14.5 15.5 L18.5 8.5 L24 20" stroke="#f85149" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div>
+          <div class="brand-title">Mountain OSINT</div>
+          <div class="brand-sub">Skyline &amp; Elevation Matcher</div>
+        </div>
+      </div>
+
+      <nav class="stepper" aria-label="Workflow steps">
+        <button class="step-pill active" data-step="1" type="button">
+          <span class="step-num">1</span>
+          <span class="step-name">Photo</span>
+        </button>
+        <span class="step-sep" aria-hidden="true"></span>
+        <button class="step-pill" data-step="2" type="button" disabled>
+          <span class="step-num">2</span>
+          <span class="step-name">Skyline</span>
+        </button>
+        <span class="step-sep" aria-hidden="true"></span>
+        <button class="step-pill" data-step="3" type="button" disabled>
+          <span class="step-num">3</span>
+          <span class="step-name">Vantage</span>
+        </button>
+        <span class="step-sep" aria-hidden="true"></span>
+        <button class="step-pill" data-step="4" type="button" disabled>
+          <span class="step-num">4</span>
+          <span class="step-name">Search Area</span>
+        </button>
+        <span class="step-sep" aria-hidden="true"></span>
+        <button class="step-pill" data-step="5" type="button" disabled>
+          <span class="step-num">5</span>
+          <span class="step-name">FOV &amp; Direction</span>
+        </button>
+        <span class="step-sep" aria-hidden="true"></span>
+        <button class="step-pill" data-step="6" type="button" disabled>
+          <span class="step-num">6</span>
+          <span class="step-name">Scan &amp; Results</span>
+        </button>
+      </nav>
+
+      <div class="topbar-actions">
+        <div class="floating-photo-wrap">
+          <button id="floating-photo-toggle-btn" class="floating-photo-btn hidden" type="button" aria-pressed="false" title="Open movable photo viewer">
+            <span class="fpb-icon" aria-hidden="true">&#128247;</span>
+            <span>View Photo</span>
+          </button>
+          <div id="pip-tip-bubble" class="pip-tip-bubble hidden" role="status">
+            <span class="pip-tip-text">Tip: Click here anytime to open a movable preview of your photo while picking filters.</span>
+            <button id="pip-tip-dismiss" class="pip-tip-dismiss" type="button" aria-label="Dismiss tip">Got it</button>
+          </div>
+        </div>
+
+        <div class="settings-wrap">
+          <button id="settings-btn" class="settings-btn" type="button" aria-expanded="false" aria-controls="settings-popover" title="DEM Cache Settings">
+            <svg class="settings-gear-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M10 12.8a2.8 2.8 0 1 0 0-5.6 2.8 2.8 0 0 0 0 5.6Z" stroke="currentColor" stroke-width="1.6"/>
+              <path d="M16.2 10a6.2 6.2 0 0 0-.08-.96l1.56-1.22-1.48-2.56-1.88.6a6.2 6.2 0 0 0-1.66-.96L12.3 3h-2.96l-.36 1.9a6.2 6.2 0 0 0-1.66.96l-1.88-.6-1.48 2.56 1.56 1.22a6.4 6.4 0 0 0 0 1.92l-1.56 1.22 1.48 2.56 1.88-.6c.5.4 1.06.72 1.66.96l.36 1.9h2.96l.36-1.9c.6-.24 1.16-.56 1.66-.96l1.88.6 1.48-2.56-1.56-1.22c.05-.31.08-.64.08-.96Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+            </svg>
+            <span id="settings-btn-label">4 GB</span>
+          </button>
+          <div id="settings-popover" class="settings-popover hidden" role="dialog" aria-label="DEM Cache Settings">
+            <div class="opsec-pop-head">
+              <strong>Local DEM Cache Limit</strong>
+              <button id="settings-close" class="opsec-close" type="button" aria-label="Close">&times;</button>
+            </div>
+            <p class="settings-desc">
+              Downloaded 30 m elevation tiles stay in <code>dem_cache/</code> so repeat scans run faster. Older tiles are removed automatically above this limit.
+            </p>
+            <div id="cache-limit-group" class="cache-limit-group" role="group" aria-label="Max DEM cache size">
+              <button class="cache-opt-btn" data-cache-gb="2" type="button">2 GB</button>
+              <button class="cache-opt-btn active" data-cache-gb="4" type="button">4 GB <small>Default</small></button>
+              <button class="cache-opt-btn" data-cache-gb="8" type="button">8 GB</button>
+            </div>
+            <div id="settings-cache-status" class="settings-cache-status">Active limit: 4 GB</div>
+          </div>
+        </div>
+
+        <div class="opsec-wrap">
+          <button id="opsec-btn" class="opsec-badge" type="button" aria-expanded="false" aria-controls="opsec-popover">
+            <span class="opsec-dot" aria-hidden="true"></span>
+            <span>Local &middot; No AI</span>
+          </button>
+          <div id="opsec-popover" class="opsec-popover hidden" role="dialog" aria-label="Privacy and Network Info">
+            <div class="opsec-pop-head">
+              <strong>Privacy &amp; Network Info</strong>
+              <button id="opsec-close" class="opsec-close" type="button" aria-label="Close">&times;</button>
+            </div>
+            <p class="opsec-lead">
+              <strong>Runs locally, no AI:</strong> Your photo and its EXIF data stay on this machine and are never uploaded anywhere.
+            </p>
+            <div class="opsec-list-title">What uses the internet:</div>
+            <ol class="opsec-list">
+              <li>
+                Public 30 m elevation tiles (<strong>Copernicus DEM</strong> on AWS S3) and <strong>OpenStreetMap</strong> map tiles / place search. Elevation tiles are cached locally up to <strong id="opsec-cache-limit">4 GB</strong> (<code>--cache-gb</code>).
+              </li>
+              <li>
+                <strong>PeakFinder</strong> and <strong>Google Maps</strong> links &mdash; only opened when you click them.
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <div id="global-toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+    <!-- STEP 1: PHOTO & METADATA -->
+    <section id="step-1" class="step-panel active" aria-labelledby="step1-heading">
+      <div class="step-header">
+        <div>
+          <h1 id="step1-heading">1. Photo &amp; Metadata</h1>
+          <p class="step-desc">
+            Drop, pick, or paste (<code>Ctrl+V</code>) a mountain photo to check its camera details and detect the skyline.
+          </p>
+        </div>
+      </div>
+
+      <div id="upload-zone" class="upload-zone" tabindex="0" role="button" aria-label="Upload mountain photo">
+        <input id="photo-file-input" type="file" accept="image/*,.avif,.webp,.tif,.tiff" hidden />
+        <img
+          src="/static/illustrations/step1-upload.svg"
+          alt="Mountain photo with skyline trace"
+          class="upload-illustration"
+        />
+        <div class="upload-title">Drop a photo here or pick a file</div>
+        <div class="upload-hint">
+          JPEG, PNG, WebP, AVIF, TIFF &middot; You can also paste from clipboard (<kbd>Ctrl</kbd>+<kbd>V</kbd>)
+        </div>
+        <button id="browse-btn" class="btn btn-primary" type="button">Select Photo</button>
+      </div>
+
+      <div id="upload-loading" class="card loading-card hidden">
+        <div class="spinner"></div>
+        <div>
+          <div class="loading-title">Reading photo details &amp; finding the skyline...</div>
+          <div class="loading-sub">Checking EXIF tags, tracing the horizon, and checking for lower ridges.</div>
+        </div>
+      </div>
+
+      <div id="exif-step-card" class="card hidden">
+        <div class="card-header-row">
+          <div>
+            <h2 id="exif-photo-name" class="card-title">Uploaded Photo</h2>
+            <div id="exif-photo-badges" class="badge-row"></div>
+          </div>
+          <button id="change-photo-btn" class="btn btn-ghost btn-sm" type="button">Change Photo</button>
+        </div>
+
+        <div class="step1-split">
+          <div class="step1-preview-col">
+            <div class="upload-preview-frame">
+              <img
+                id="upload-preview-img"
+                src=""
+                alt="Uploaded mountain photo preview"
+                class="upload-preview-img zoomable"
+                title="Click to enlarge"
+              />
+            </div>
+          </div>
+
+          <div class="step1-exif-col">
+            <div id="exif-triage-panel" class="exif-triage-panel hidden"></div>
+          </div>
+        </div>
+
+        <div class="verify-box exif-step-footer">
+          <div class="verify-question">Check the photo metadata above, then move on to the skyline.</div>
+          <div class="verify-actions">
+            <button id="exif-continue-btn" class="btn btn-primary btn-lg" type="button">
+              Continue to Skyline &rarr;
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP 2: SKYLINE & 3D RIDGES -->
+    <section id="step-2" class="step-panel" aria-labelledby="step2-heading">
+      <div class="step-header">
+        <div>
+          <h1 id="step2-heading">2. Skyline &amp; Ridges</h1>
+          <p class="step-desc">
+            Check the detected mountain outline. Drag over any off-track section to fix it, or use the eraser to mask clouds, trees, or buildings.
+          </p>
+        </div>
+      </div>
+
+      <div class="card editor-wide">
+        <div class="card-header-row">
+          <div>
+            <div class="editor-title-row">
+              <h2 class="card-title">Skyline &amp; Ridge Editor</h2>
+              <span id="active-layers-badge" class="badge">1 layer</span>
+            </div>
+            <div id="photo-badges" class="badge-row"></div>
+          </div>
+          <div class="editor-head-actions">
+            <button id="skyline-change-photo-btn" class="btn btn-ghost btn-sm" type="button">Change Photo</button>
+          </div>
+        </div>
+
+        <!-- 3D Haze / Layered Ridges Box -->
+        <div id="haze-3d-panel" class="haze-3d-panel">
+          <div class="haze-3d-top">
+            <label class="haze-3d-toggle">
+              <input id="haze-3d-checkbox" type="checkbox" checked />
+              <span class="haze-3d-label">
+                <strong>Use 3D Haze &amp; Layered Ridges</strong>
+                <span id="haze-3d-score-pill" class="badge">Checking...</span>
+              </span>
+            </label>
+          </div>
+          <p class="haze-3d-explain">
+            Looks at overlapping ridges below the main skyline and how strongly they fade or turn bluish into the distance.
+            Keep on if your photo clearly shows multiple layered ridges fading into distance haze.
+            Turn off if lighting is flat, snowy, foggy, backlit, or if there is only one ridge.
+          </p>
+          <div id="haze-3d-status-note" class="haze-3d-status-note"></div>
+          <div id="haze-3d-warnings" class="haze-3d-warnings hidden"></div>
+        </div>
+
+        <!-- Editor Guidance -->
+        <div class="editor-guide-grid">
+          <div class="editor-guide-box">
+            <div class="guide-box-title">Small details matter when you edit</div>
+            <p>
+              Drag directly over any weak section to redraw only that part. Tracing <strong>small peaks, notches, and sub-ridges</strong> carefully helps Manual mode lock onto the right spot.
+            </p>
+          </div>
+          <div class="editor-guide-box">
+            <div class="guide-box-title">When to draw a second ridge color</div>
+            <p>
+              Two sides of one valley at roughly the same distance stay on <strong>one layer</strong>. Only add another color when a closer ridge sits clearly <strong>in front of</strong> a farther one.
+            </p>
+          </div>
+        </div>
+
+        <!-- Layer Selector Strip with Depth Order Drag & Drop -->
+        <div class="layer-bar">
+          <div class="layer-bar-header">
+            <span class="layer-depth-hint">
+              <strong>Depth order:</strong> Back (farthest) &rarr; Front (closest) &mdash; drag layers to match which ridge sits in front of which
+            </span>
+            <button id="add-ridge-layer-btn" class="btn btn-secondary btn-sm" type="button">
+              + Add ridge layer
+            </button>
+          </div>
+          <div id="layer-controls-list" class="layer-controls-list"></div>
+        </div>
+
+        <!-- Prominent Auto / Manual Mode Status Bar -->
+        <div id="trace-mode-banner" class="trace-mode-banner is-auto" role="status" aria-live="polite">
+          <span id="trace-mode-pill" class="trace-mode-pill">AUTO</span>
+          <span id="trace-mode-text" class="trace-mode-text">
+            Calculation mode: <strong>AUTO</strong> &mdash; Using the detected skyline (standard weighting). Draw or edit any section to switch to Manual detail mode.
+          </span>
+        </div>
+
+        <!-- Canvas Toolbar -->
+        <div class="editor-toolbar">
+          <div class="toolbar-group">
+            <button id="ed-brush-btn" class="btn btn-secondary btn-sm is-active" type="button" aria-pressed="true" title="Draw / overwrite brush (B)">
+              Draw <kbd>B</kbd>
+            </button>
+            <button id="ed-eraser-btn" class="btn btn-secondary btn-sm" type="button" aria-pressed="false" title="Erase clouds, trees, or buildings (N)">
+              Erase Gap <kbd>N</kbd>
+            </button>
+            <button id="ed-undo-btn" class="btn btn-secondary btn-sm" type="button" title="Undo last edit (Ctrl+Z)">
+              Undo <kbd>Ctrl+Z</kbd>
+            </button>
+            <button id="ed-reset-auto-btn" class="btn btn-ghost btn-sm" type="button" title="Restore the auto-detected skyline and switch back to Auto mode">
+              Reset to Auto
+            </button>
+          </div>
+
+          <div class="toolbar-group zoom-group">
+            <button id="ed-zoom-out-btn" class="btn btn-secondary btn-sm" type="button" title="Zoom out (-)">&minus;</button>
+            <span id="ed-zoom-label" class="zoom-readout">100%</span>
+            <button id="ed-zoom-in-btn" class="btn btn-secondary btn-sm" type="button" title="Zoom in (+)">+</button>
+            <button id="ed-zoom-fit-btn" class="btn btn-secondary btn-sm" type="button" title="Fit to window (0)">Fit</button>
+            <button id="ed-pan-btn" class="btn btn-secondary btn-sm" type="button" aria-pressed="false" title="Toggle pan or hold Space">
+              Pan <kbd>Space</kbd>
+            </button>
+          </div>
+
+          <div class="toolbar-group">
+            <span id="editor-coverage-readout" class="badge badge-neutral">Main horizon: &mdash;</span>
+          </div>
+        </div>
+
+        <div id="canvas-viewport" class="canvas-viewport">
+          <canvas id="manual-canvas"></canvas>
+        </div>
+
+        <div class="editor-help-row">
+          <span><strong>Left-drag:</strong> Redraw active layer</span>
+          <span><strong>N:</strong> Erase clouds, trees, or buildings</span>
+          <span><strong>Scroll:</strong> Zoom at cursor</span>
+          <span><strong>Space + Drag:</strong> Pan</span>
+          <span><strong>Ctrl+Z:</strong> Undo</span>
+        </div>
+
+        <div class="verify-box">
+          <button class="btn btn-ghost" data-goto="1" type="button">&larr; Back to Photo</button>
+          <div class="verify-actions">
+            <button id="skyline-continue-btn" class="btn btn-primary btn-lg" type="button">
+              Continue to Vantage &rarr;
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP 3: CAMERA VANTAGE -->
+    <section id="step-3" class="step-panel" aria-labelledby="step3-heading">
+      <div class="step-header">
+        <div>
+          <h1 id="step3-heading">3. Camera Vantage</h1>
+          <p class="step-desc">
+            Where was the photographer standing relative to the ground nearby (~2.5 km)? Pick the best match, or choose <strong>Any / Skip</strong> if you aren't sure.
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="vantage-grid-4" id="vantage-cards-grid">
+          <div class="vantage-choice-card" data-vantage="valley" role="button" tabindex="0">
+            <div class="vantage-card-top">
+              <div class="choice-card-title">Valley / Flat</div>
+              <div class="info-tip-wrap">
+                <button class="info-icon-btn" type="button" aria-label="More info about Valley / Flat" aria-expanded="false">i</button>
+                <div class="info-popover" role="tooltip">
+                  <strong>Valley / Flat:</strong> Low ground like a valley floor, meadow, road, lakeshore, or flat basin where hills and peaks rise above you on one or more sides.
+                </div>
+              </div>
+            </div>
+            <div class="svg-thumb-box" aria-hidden="true">
+              <svg viewBox="0 0 220 110" fill="none">
+                <rect width="220" height="110" rx="8" fill="#0d1117"/>
+                <path d="M0 32 L46 68 L84 82 L136 82 L174 62 L220 26 L220 110 L0 110 Z" fill="#1b2635"/>
+                <path d="M0 32 L46 68 L84 82 L136 82 L174 62 L220 26" stroke="#58a6ff" stroke-width="2" stroke-linejoin="round"/>
+                <line x1="110" y1="78" x2="178" y2="38" stroke="#3fb950" stroke-width="1.5" stroke-dasharray="4 3"/>
+                <line x1="110" y1="78" x2="42" y2="42" stroke="#3fb950" stroke-width="1.5" stroke-dasharray="4 3"/>
+                <circle cx="110" cy="78" r="6" fill="#3fb950" stroke="#0d1117" stroke-width="2"/>
+                <text x="110" y="100" text-anchor="middle" fill="#9ba6b5" font-size="10" font-family="sans-serif">Valley floor or flat ground</text>
+              </svg>
+            </div>
+            <div class="choice-card-desc">
+              Valley floor, lakeshore, road, or flat plain looking up at taller mountains.
+            </div>
+          </div>
+
+          <div class="vantage-choice-card" data-vantage="slope" role="button" tabindex="0">
+            <div class="vantage-card-top">
+              <div class="choice-card-title">Mid-Slope / Terrace</div>
+              <div class="info-tip-wrap">
+                <button class="info-icon-btn" type="button" aria-label="More info about Mid-Slope / Terrace" aria-expanded="false">i</button>
+                <div class="info-popover" role="tooltip">
+                  <strong>Mid-Slope / Terrace:</strong> Mountain flank, ski slope, cable-car terrace, canyon rim, or cliff edge. Ski pistes and cliff edges almost always sit below a higher peak within ~2.5 km, so they belong here &mdash; not under Ridge / Peak.
+                </div>
+              </div>
+            </div>
+            <div class="svg-thumb-box" aria-hidden="true">
+              <svg viewBox="0 0 220 110" fill="none">
+                <rect width="220" height="110" rx="8" fill="#0d1117"/>
+                <path d="M0 18 L54 44 L96 58 L142 84 L182 54 L220 30 L220 110 L0 110 Z" fill="#1b2635"/>
+                <path d="M0 18 L54 44 L96 58 L142 84 L182 54 L220 30" stroke="#58a6ff" stroke-width="2" stroke-linejoin="round"/>
+                <line x1="78" y1="50" x2="205" y2="32" stroke="#58a6ff" stroke-width="1.5" stroke-dasharray="4 3"/>
+                <circle cx="78" cy="50" r="6" fill="#58a6ff" stroke="#0d1117" stroke-width="2"/>
+                <text x="110" y="100" text-anchor="middle" fill="#9ba6b5" font-size="10" font-family="sans-serif">Slope or ledge below higher peaks</text>
+              </svg>
+            </div>
+            <div class="choice-card-desc">
+              Mountainside, ski piste, balcony, or cliff rim with taller peaks nearby or behind you.
+            </div>
+          </div>
+
+          <div class="vantage-choice-card" data-vantage="ridge" role="button" tabindex="0">
+            <div class="vantage-card-top">
+              <div class="choice-card-title">Ridge / Peak</div>
+              <div class="info-tip-wrap">
+                <button class="info-icon-btn" type="button" aria-label="More info about Ridge / Peak" aria-expanded="false">i</button>
+                <div class="info-popover" role="tooltip">
+                  <strong>Ridge / Peak:</strong> Standing on the highest local summit or exposed crest within ~2.5 km. Do <em>not</em> pick this for ski slopes, viewpoints, or cliff rims that sit below a higher peak nearby &mdash; use Mid-Slope instead.
+                </div>
+              </div>
+            </div>
+            <div class="svg-thumb-box" aria-hidden="true">
+              <svg viewBox="0 0 220 110" fill="none">
+                <rect width="220" height="110" rx="8" fill="#0d1117"/>
+                <path d="M0 86 L48 64 L96 30 L146 76 L186 58 L220 70 L220 110 L0 110 Z" fill="#1b2635"/>
+                <path d="M0 86 L48 64 L96 30 L146 76 L186 58 L220 70" stroke="#58a6ff" stroke-width="2" stroke-linejoin="round"/>
+                <line x1="96" y1="26" x2="206" y2="54" stroke="#f85149" stroke-width="1.5" stroke-dasharray="4 3"/>
+                <circle cx="96" cy="26" r="6" fill="#f85149" stroke="#0d1117" stroke-width="2"/>
+                <text x="110" y="100" text-anchor="middle" fill="#9ba6b5" font-size="10" font-family="sans-serif">Highest local crest (~2.5 km)</text>
+              </svg>
+            </div>
+            <div class="choice-card-desc">
+              Local summit or crest higher than all ground within ~2.5 km.
+            </div>
+          </div>
+
+          <div class="vantage-choice-card choice-card-skip" data-vantage="any" role="button" tabindex="0">
+            <div class="vantage-card-top">
+              <div class="choice-card-title">Any / Skip</div>
+              <div class="info-tip-wrap">
+                <button class="info-icon-btn" type="button" aria-label="More info about Any / Skip" aria-expanded="false">i</button>
+                <div class="info-popover info-popover-right" role="tooltip">
+                  <strong>Any / Skip:</strong> Checks every terrain position without filtering. Best choice if the foreground is cropped out or you can't tell where the camera stood.
+                </div>
+              </div>
+            </div>
+            <div class="svg-thumb-box" aria-hidden="true">
+              <svg viewBox="0 0 220 110" fill="none">
+                <rect width="220" height="110" rx="8" fill="#0d1117"/>
+                <path d="M0 72 L46 40 L92 78 L142 32 L184 68 L220 48 L220 110 L0 110 Z" fill="#1b2635"/>
+                <path d="M0 72 L46 40 L92 78 L142 32 L184 68 L220 48" stroke="#7b8796" stroke-width="1.8" stroke-linejoin="round"/>
+                <circle cx="46" cy="40" r="4.5" fill="#9ba6b5" stroke="#0d1117" stroke-width="1.5"/>
+                <circle cx="92" cy="78" r="4.5" fill="#9ba6b5" stroke="#0d1117" stroke-width="1.5"/>
+                <circle cx="142" cy="32" r="4.5" fill="#9ba6b5" stroke="#0d1117" stroke-width="1.5"/>
+                <circle cx="184" cy="68" r="4.5" fill="#9ba6b5" stroke="#0d1117" stroke-width="1.5"/>
+                <text x="110" y="100" text-anchor="middle" fill="#9ba6b5" font-size="10" font-family="sans-serif">All elevations checked</text>
+              </svg>
+            </div>
+            <div class="choice-card-desc">
+              Search all positions. Safest option when you aren't sure.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Optional Hybrid Lake Proximity Filter -->
+      <div class="card lake-filter-card">
+        <div class="lake-filter-head">
+          <div>
+            <h2 class="card-title">Lake Nearby? <span class="optional-tag">(Optional)</span></h2>
+            <p class="card-sub">
+              Optional offline filter when a lake is clearly visible in your photo. Leave on <strong>Off</strong> if unsure.
+            </p>
+          </div>
+          <button id="lake-info-toggle" class="lake-info-toggle" type="button" aria-expanded="false" aria-controls="lake-info-panel">
+            <span class="lake-info-icon" aria-hidden="true">i</span>
+            <span>When to use this?</span>
+          </button>
+        </div>
+
+        <div id="lake-info-panel" class="lake-info-panel hidden">
+          <ul>
+            <li>Uses local Copernicus 30m flat-water detection combined with a bundled offline GeoNames lake index (100% local, no internet calls).</li>
+            <li><strong>Use 1.5 km</strong> when standing right at the water's edge or a lakeside viewpoint/parking area.</li>
+            <li><strong>Use 5.0 km</strong> when looking down at a lake from a hillside/road, or shooting with a zoom/telephoto lens where the lake looks closer than it really is.</li>
+            <li><strong>Leave Off</strong> for tiny ponds, rivers without lakes, or if you are unsure &mdash; enabling it when there is no mapped lake nearby can filter out the real spot.</li>
+          </ul>
+        </div>
+
+        <div class="lake-filter-grid" id="lake-filter-grid" role="group" aria-label="Lake proximity filter">
+          <button class="lake-opt-card active" data-lake-filter="off" type="button" aria-pressed="true">
+            <div class="lake-opt-head">
+              <span class="lake-opt-title">Off</span>
+              <span class="badge">Default</span>
+            </div>
+            <div class="lake-opt-desc">No lake filtering.</div>
+          </button>
+
+          <button class="lake-opt-card" data-lake-filter="shore" type="button" aria-pressed="false">
+            <div class="lake-opt-head">
+              <span class="lake-opt-title">Right by the shore (1.5 km)</span>
+            </div>
+            <div class="lake-opt-desc">Standing on or overlooking the shoreline.</div>
+          </button>
+
+          <button class="lake-opt-card" data-lake-filter="visible" type="button" aria-pressed="false">
+            <div class="lake-opt-head">
+              <span class="lake-opt-title">Lake visible nearby (5.0 km)</span>
+            </div>
+            <div class="lake-opt-desc">Lake visible in foreground/midground or zoomed across a lake.</div>
+          </button>
+        </div>
+      </div>
+
+      <div class="step-footer">
+        <button class="btn btn-ghost" data-goto="2" type="button">&larr; Back to Skyline</button>
+        <div class="footer-right">
+          <span id="step3-selection-summary" class="footer-summary">Pick a vantage option or Any / Skip</span>
+          <button id="step3-continue-btn" class="btn btn-primary btn-lg" type="button" disabled>
+            Next &rarr;
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP 4: SEARCH AREA -->
+    <section id="step-4" class="step-panel" aria-labelledby="step4-heading">
+      <div class="step-header">
+        <div>
+          <h1 id="step4-heading">4. Search Area</h1>
+          <p class="step-desc">
+            Narrow down mountain ranges or countries &amp; regions below, or switch to the map to place your own box.
+          </p>
+        </div>
+      </div>
+
+      <div class="mode-tabs mode-tabs-2" role="tablist" aria-label="Search area modes">
+        <button class="mode-tab active" data-tab="catalog" role="tab" aria-selected="true" type="button">
+          <span class="tab-title">Filter Catalog (<span id="catalog-total-badge">167</span> ranges &middot; <span id="country-total-badge">71</span> countries)</span>
+          <span class="tab-sub">Pick continent, climate, height, shape &amp; features</span>
+        </button>
+        <button class="mode-tab" data-tab="map" role="tab" aria-selected="false" type="button">
+          <span class="tab-title">Custom Box on Map</span>
+          <span class="tab-sub">Place a search box anywhere or jump to a place name</span>
+        </button>
+      </div>
+
+      <!-- TAB 1: FILTER CATALOG -->
+      <div id="tab-catalog" class="tab-pane active">
+        <div class="card funnel-card">
+          <div class="catalog-search-bar">
+            <input
+              id="catalog-text-filter"
+              type="text"
+              class="text-input"
+              placeholder="Filter by range name or country (e.g. Dolomites, Norway, Atlas, Rockies, Japan)..."
+              autocomplete="off"
+            />
+            <button id="catalog-reset-filters-btn" class="btn btn-ghost btn-sm" type="button">
+              Reset Filters
+            </button>
+          </div>
+
+          <div id="catalog-filter-status" class="filter-status-bar"></div>
+          <div id="funnel-exif-bar" class="exif-funnel-bar hidden"></div>
+
+          <!-- 1. Continent -->
+          <div class="funnel-group" data-filter-group="continent">
+            <div class="funnel-group-header">
+              <div>
+                <h3 class="funnel-title">1. Continent</h3>
+                <p class="funnel-sub">Pick one or more continents, or click Any / Skip to search worldwide.</p>
+              </div>
+              <span id="status-filter-continent" class="filter-state-pill is-pending">Not set</span>
+            </div>
+            <div class="pill-group" id="cat-continent-pills">
+              <button class="filter-pill filter-pill-skip" data-value="any" type="button">Any / Skip</button>
+              <button class="filter-pill" data-value="europe" type="button">Europe</button>
+              <button class="filter-pill" data-value="asia" type="button">Asia</button>
+              <button class="filter-pill" data-value="north_america" type="button">North America</button>
+              <button class="filter-pill" data-value="south_america" type="button">South America</button>
+              <button class="filter-pill" data-value="africa" type="button">Africa</button>
+              <button class="filter-pill" data-value="oceania" type="button">Oceania</button>
+            </div>
+          </div>
+
+          <!-- 2. Climate -->
+          <div class="funnel-group" data-filter-group="climate">
+            <div class="funnel-group-header">
+              <div>
+                <h3 class="funnel-title">2. Climate</h3>
+                <p class="funnel-sub">Pick one or more climates that match the trees, rock, and snow in your photo.</p>
+              </div>
+              <span id="status-filter-climate" class="filter-state-pill is-pending">Not set</span>
+            </div>
+            <div class="visual-option-grid visual-grid-6" id="cat-climate-cards">
+              <button class="visual-opt-card opt-skip" data-value="any" type="button">
+                <div class="opt-svg" aria-hidden="true">
+                  <svg viewBox="0 0 120 64" fill="none">
+                    <rect width="120" height="64" rx="6" fill="#0d1117"/>
+                    <path d="M8 50 L36 22 L60 40 L86 16 L112 50 Z" fill="#1f2937" stroke="#7b8796" stroke-width="1.5"/>
+                    <line x1="16" y1="54" x2="104" y2="54" stroke="#374151" stroke-width="2" stroke-dasharray="4 3"/>
+                  </svg>
+                </div>
+                <div class="opt-title">Any / Skip</div>
+                <div class="opt-desc">All climates</div>
+              </button>
+
+              <button class="visual-opt-card" data-value="alpine" type="button">
+                <div class="opt-svg" aria-hidden="true">
+                  <svg viewBox="0 0 120 64" fill="none">
+                    <rect width="120" height="64" rx="6" fill="#0d1117"/>
+                    <path d="M6 54 L40 14 L64 36 L88 10 L114 54 Z" fill="#243447"/>
+                    <path d="M40 14 L50 26 L44 28 L38 23 L32 28 L29 25 Z" fill="#dce7f5"/>
+                    <path d="M88 10 L98 25 L91 27 L86 21 L80 26 L77 23 Z" fill="#dce7f5"/>
+                    <path d="M6 54 L40 14 L64 36 L88 10 L114 54" stroke="#93c5fd" stroke-width="1.5"/>
+                  </svg>
+                </div>
+                <div class="opt-title">Alpine</div>
+                <div class="opt-desc">High rock, glaciers, snowfields</div>
+              </button>
+
+              <button class="visual-opt-card" data-value="temperate" type="button">
+                <div class="opt-svg" aria-hidden="true">
+                  <svg viewBox="0 0 120 64" fill="none">
+                    <rect width="120" height="64" rx="6" fill="#0d1117"/>
+                    <path d="M4 54 L38 24 L68 38 L94 20 L116 54 Z" fill="#1e362b"/>
+                    <path d="M4 54 Q40 42 74 48 Q98 44 116 54 Z" fill="#264b37"/>
+                    <path d="M4 54 L38 24 L68 38 L94 20 L116 54" stroke="#3fb950" stroke-width="1.5"/>
+                  </svg>
+                </div>
+                <div class="opt-title">Temperate</div>
+                <div class="opt-desc">Forests, green valleys, meadows</div>
+              </button>
+
+              <button class="visual-opt-card" data-value="arid" type="button">
+                <div class="opt-svg" aria-hidden="true">
+                  <svg viewBox="0 0 120 64" fill="none">
+                    <rect width="120" height="64" rx="6" fill="#0d1117"/>
+                    <circle cx="96" cy="15" r="7" fill="#d29922" fill-opacity="0.7"/>
+                    <path d="M4 54 L32 28 L52 34 L76 22 L116 54 Z" fill="#423222"/>
+                    <path d="M4 54 L32 28 L52 34 L76 22 L116 54" stroke="#d29922" stroke-width="1.5"/>
+                  </svg>
+                </div>
+                <div class="opt-title">Arid</div>
+                <div class="opt-desc">Dry rock, scree, sparse scrub</div>
+              </button>
+
+              <button class="visual-opt-card" data-value="subarctic" type="button">
+                <div class="opt-svg" aria-hidden="true">
+                  <svg viewBox="0 0 120 64" fill="none">
+                    <rect width="120" height="64" rx="6" fill="#0d1117"/>
+                    <path d="M4 54 L30 30 L56 38 L86 24 L116 54 Z" fill="#22313f"/>
+                    <path d="M18 42 L34 38 L52 44 M74 34 L94 36" stroke="#b8d4e8" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M4 54 L30 30 L56 38 L86 24 L116 54" stroke="#79c0ff" stroke-width="1.5"/>
+                  </svg>
+                </div>
+                <div class="opt-title">Subarctic</div>
+                <div class="opt-desc">Tundra, low treeline, patchy snow</div>
+              </button>
+
+              <button class="visual-opt-card" data-value="tropical" type="button">
+                <div class="opt-svg" aria-hidden="true">
+                  <svg viewBox="0 0 120 64" fill="none">
+                    <rect width="120" height="64" rx="6" fill="#0d1117"/>
+                    <path d="M4 54 Q30 20 58 34 Q86 14 116 54 Z" fill="#15382e"/>
+                    <path d="M10 44 Q42 36 74 44 Q96 40 112 46" stroke="#56d364" stroke-width="1.5" stroke-opacity="0.7"/>
+                    <path d="M4 54 Q30 20 58 34 Q86 14 116 54" stroke="#2ea043" stroke-width="1.5"/>
+                  </svg>
+                </div>
+                <div class="opt-title">Tropical</div>
+                <div class="opt-desc">Lush green hills, humid mist</div>
+              </button>
+            </div>
+          </div>
+
+          <!-- 3. Elevation Class -->
+          <div class="funnel-group" data-filter-group="elevation_class">
+            <div class="funnel-group-header">
+              <div>
+                <h3 class="funnel-title">3. Elevation Class</h3>
+                <p class="funnel-sub">Pick one or more peak height bands (e.g. Medium + High).</p>
+              </div>
+              <span id="status-filter-elevation_class" class="filter-state-pill is-pending">Not set</span>
+            </div>
+            <div class="visual-option-grid visual-grid-5" id="cat-elevation-cards">
+              <button class="visual-opt-card opt-skip" data-value="any" type="button">
+                <div class="opt-svg" aria-hidden="true">
+                  <svg viewBox="0 0 120 56" fill="none">
+                    <rect width="120" height="56" rx="6" fill="#0d1117"/>
+                    <rect x="16" y="34" width="16" height="14" rx="2" fill="#374151"/>
+                    <rect x="38" y="26" width="16" height="22" rx="2" fill="#4b5563"/>
+                    <rect x="60" y="18" width="16" height="30" rx="2" fill="#6b7280"/>
+                    <rect x="82" y="10" width="16" height="38" rx="2" fill="#9ca3af"/>
+                  </svg>
+                </div>
+                <div class="opt-title">Any / Skip</div>
+                <div class="opt-desc">All heights</div>
+              </button>
+
+              <button class="visual-opt-card" data-value="low" type="button">
+                <div class="opt-svg" aria-hidden="true">
+                  <svg viewBox="0 0 120 56" fill="none">
+                    <rect width="120" height="56" rx="6" fill="#0d1117"/>
+                    <path d="M8 48 Q40 30 66 36 Q90 28 112 48 Z" fill="#1e2d3d" stroke="#58a6ff" stroke-width="1.6"/>
+                    <text x="60" y="20" text-anchor="middle" fill="#9ba6b5" font-size="10" font-family="monospace">&lt; 1,800 m</text>
+                  </svg>
+                </div>
+                <div class="opt-title">Low</div>
+                <div class="opt-desc">Under 1,800 m</div>
+              </button>
+
+              <button class="visual-opt-card" data-value="medium" type="button">
+                <div class="opt-svg" aria-hidden="true">
+                  <svg viewBox="0 0 120 56" fill="none">
+                    <rect width="120" height="56" rx="6" fill="#0d1117"/>
+                    <path d="M8 48 L38 26 L64 36 L88 22 L112 48 Z" fill="#1e2d3d" stroke="#58a6ff" stroke-width="1.6"/>
+                    <text x="60" y="16" text-anchor="middle" fill="#9ba6b5" font-size="10" font-family="monospace">1.8–3.0 km</text>
+                  </svg>
+                </div>
+                <div class="opt-title">Medium</div>
+                <div class="opt-desc">1,800–3,000 m</div>
+              </button>
+
+              <button class="visual-opt-card" data-value="high" type="button">
+                <div class="opt-svg" aria-hidden="true">
+                  <svg viewBox="0 0 120 56" fill="none">
+                    <rect width="120" height="56" rx="6" fill="#0d1117"/>
+                    <path d="M8 48 L36 16 L60 32 L86 14 L112 48 Z" fill="#213347" stroke="#58a6ff" stroke-width="1.6"/>
+                    <text x="60" y="12" text-anchor="middle" fill="#93c5fd" font-size="10" font-family="monospace">3.0–5.0 km</text>
+                  </svg>
+                </div>
+                <div class="opt-title">High</div>
+                <div class="opt-desc">3,000–5,000 m</div>
+              </button>
+
+              <button class="visual-opt-card" data-value="extreme" type="button">
+                <div class="opt-svg" aria-hidden="true">
+                  <svg viewBox="0 0 120 56" fill="none">
+                    <rect width="120" height="56" rx="6" fill="#0d1117"/>
+                    <path d="M6 48 L34 10 L58 28 L84 6 L114 48 Z" fill="#263b52" stroke="#93c5fd" stroke-width="1.8"/>
+                    <path d="M84 6 L92 18 L85 20 L80 15 L75 19 Z" fill="#e6edf3"/>
+                    <text x="60" y="44" text-anchor="middle" fill="#e6edf3" font-size="10" font-family="monospace">&gt; 5,000 m</text>
+                  </svg>
+                </div>
+                <div class="opt-title">Extreme</div>
+                <div class="opt-desc">Over 5,000 m</div>
+              </button>
+            </div>
+          </div>
+
+          <!-- 4. Relief Type -->
+          <div class="funnel-group" data-filter-group="relief_type">
+            <div class="funnel-group-header">
+              <div>
+                <h3 class="funnel-title">4. Relief Type</h3>
+                <p class="funnel-sub">Pick one or more mountain shapes that fit the skyline.</p>
+              </div>
+              <span id="status-filter-relief_type" class="filter-state-pill is-pending">Not set</span>
+            </div>
+            <div class="visual-option-grid visual-grid-6" id="cat-relief-cards">
+              <button class="visual-opt-card opt-skip" data-value="any" type="button">
+                <div class="opt-svg" aria-hidden="true">
+                  <svg viewBox="0 0 120 64" fill="none">
+                    <rect width="120" height="64" rx="6" fill="#0d1117"/>
+                    <path d="M6 52 Q30 34 52 40 L76 18 L96 34 L114 52 Z" fill="#1f2937" stroke="#7b8796" stroke-width="1.5"/>
+                  </svg>
+                </div>
+                <div class="opt-title">Any / Skip</div>
+                <div class="opt-desc">All shapes</div>
+              </button>
+
+              <button class="visual-opt-card" data-value="jagged_peaks" type="button">
+                <div class="opt-svg" aria-hidden="true">
+                  <svg viewBox="0 0 120 64" fill="none">
+                    <rect width="120" height="64" rx="6" fill="#0d1117"/>
+                    <path d="M4 56 L22 24 L34 38 L52 10 L68 34 L84 14 L98 32 L116 56 Z" fill="#213144"/>
+                    <path d="M4 56 L22 24 L34 38 L52 10 L68 34 L84 14 L98 32 L116 56" stroke="#f85149" stroke-width="1.8" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <div class="opt-title">Jagged Peaks</div>
+                <div class="opt-desc">Sharp spires, sawtooth ridges, steep faces</div>
+              </button>
+
+              <button class="visual-opt-card" data-value="plateau_canyon" type="button">
+                <div class="opt-svg" aria-hidden="true">
+                  <svg viewBox="0 0 120 64" fill="none">
+                    <rect width="120" height="64" rx="6" fill="#0d1117"/>
+                    <path d="M4 56 L14 24 L48 24 L58 46 L70 46 L80 22 L108 22 L116 56 Z" fill="#2d2926"/>
+                    <path d="M4 56 L14 24 L48 24 L58 46 L70 46 L80 22 L108 22 L116 56" stroke="#d29922" stroke-width="1.8" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <div class="opt-title">Plateau / Canyon</div>
+                <div class="opt-desc">Flat mesas, tablelands, deep gorges</div>
+              </button>
+
+              <button class="visual-opt-card" data-value="rolling_ridges" type="button">
+                <div class="opt-svg" aria-hidden="true">
+                  <svg viewBox="0 0 120 64" fill="none">
+                    <rect width="120" height="64" rx="6" fill="#0d1117"/>
+                    <path d="M4 56 Q28 28 54 38 Q82 22 116 56 Z" fill="#1e2f2b"/>
+                    <path d="M4 56 Q28 28 54 38 Q82 22 116 56" stroke="#3fb950" stroke-width="1.8"/>
+                  </svg>
+                </div>
+                <div class="opt-title">Rolling Ridges</div>
+                <div class="opt-desc">Rounded domes, smooth ridges</div>
+              </button>
+
+              <button class="visual-opt-card" data-value="volcanic" type="button">
+                <div class="opt-svg" aria-hidden="true">
+                  <svg viewBox="0 0 120 64" fill="none">
+                    <rect width="120" height="64" rx="6" fill="#0d1117"/>
+                    <path d="M6 56 Q44 42 54 14 L66 14 Q76 42 114 56 Z" fill="#2b2633"/>
+                    <path d="M54 14 Q60 19 66 14" stroke="#ff9f0a" stroke-width="1.6"/>
+                    <path d="M6 56 Q44 42 54 14 L66 14 Q76 42 114 56" stroke="#ff9f0a" stroke-width="1.8"/>
+                  </svg>
+                </div>
+                <div class="opt-title">Volcanic</div>
+                <div class="opt-desc">Conical peaks, craters, lava slopes</div>
+              </button>
+
+              <button class="visual-opt-card" data-value="fjord_coastal" type="button">
+                <div class="opt-svg" aria-hidden="true">
+                  <svg viewBox="0 0 120 64" fill="none">
+                    <rect width="120" height="64" rx="6" fill="#0d1117"/>
+                    <path d="M4 46 L26 16 L46 46 L68 46 L86 14 L116 46 Z" fill="#1b2a3a"/>
+                    <rect x="4" y="46" width="112" height="12" fill="#122d4a"/>
+                    <path d="M4 46 L26 16 L46 46 L68 46 L86 14 L116 46" stroke="#00e5ff" stroke-width="1.6"/>
+                  </svg>
+                </div>
+                <div class="opt-title">Fjord / Coastal</div>
+                <div class="opt-desc">Steep slopes dropping into sea or fjords</div>
+              </button>
+            </div>
+          </div>
+
+          <!-- 5. Notable Features -->
+          <div class="funnel-group" data-filter-group="features">
+            <div class="funnel-group-header">
+              <div>
+                <h3 class="funnel-title">5. Notable Features <span class="logic-badge logic-and">ALL must match (AND)</span></h3>
+                <p class="funnel-sub">Every tag you pick here must match at the same time (<strong>AND</strong>) &mdash; unlike Continent, Climate, Elevation, and Relief above where multiple picks act as <strong>OR</strong>. Click <strong>Any / Skip</strong> to leave unfiltered.</p>
+              </div>
+              <span id="status-filter-features" class="filter-state-pill is-pending">Not set</span>
+            </div>
+
+            <div class="pill-group" id="cat-features-pills">
+              <button class="filter-pill filter-pill-skip" data-value="any" type="button">Any / Skip</button>
+              <button class="filter-pill" data-value="glaciated" type="button">Glaciated</button>
+              <button class="filter-pill" data-value="snow_peaks" type="button">Snow Peaks</button>
+              <button class="filter-pill" data-value="forested" type="button">Forested</button>
+              <button class="filter-pill" data-value="barren" type="button">Barren</button>
+              <button class="filter-pill" data-value="canyon" type="button">Canyon</button>
+              <button class="filter-pill" data-value="coastal" type="button">Coastal</button>
+              <button class="filter-pill" data-value="karst" type="button">Karst</button>
+              <button class="filter-pill" data-value="lakes" type="button">Lakes</button>
+              <button class="filter-pill" data-value="plateau" type="button">Plateau</button>
+              <button class="filter-pill" data-value="volcanic" type="button">Volcanic</button>
+              <button class="filter-pill" data-value="river_valley" type="button">River Valley</button>
+              <button class="filter-pill" data-value="alpine_meadow" type="button">Alpine Meadow</button>
+              <button class="filter-pill" data-value="glacier_lake" type="button">Glacier Lake</button>
+              <button class="filter-pill" data-value="fjord" type="button">Fjord</button>
+            </div>
+
+            <div id="feature-preview-card" class="feature-preview-card"></div>
+          </div>
+
+          <!-- Filtered Range & Country Results + Preview Map -->
+          <div class="funnel-results-split">
+            <div class="funnel-list-col">
+              <div class="result-accordion is-open" id="accordion-ranges">
+                <div class="accordion-head">
+                  <button id="accordion-ranges-toggle" class="accordion-toggle-btn" type="button" aria-expanded="true" aria-controls="accordion-ranges-body">
+                    <span class="accordion-chevron" aria-hidden="true">&#9662;</span>
+                    <span id="funnel-match-count" class="section-mini-title">Mountain Ranges (0 / 167)</span>
+                  </button>
+                  <div class="mini-actions">
+                    <button id="funnel-select-all" class="link-btn" type="button">Select all</button>
+                    <button id="funnel-clear-all" class="link-btn" type="button">Clear</button>
+                  </div>
+                </div>
+                <div id="accordion-ranges-body" class="accordion-body">
+                  <div id="funnel-range-list" class="funnel-range-list"></div>
+                </div>
+              </div>
+
+              <div class="result-accordion" id="accordion-countries">
+                <div class="accordion-head">
+                  <button id="accordion-countries-toggle" class="accordion-toggle-btn" type="button" aria-expanded="false" aria-controls="accordion-countries-body">
+                    <span class="accordion-chevron" aria-hidden="true">&#9662;</span>
+                    <span id="funnel-country-count" class="section-mini-title">Countries &amp; Regions (0 / 71)</span>
+                  </button>
+                  <div class="mini-actions">
+                    <button id="funnel-countries-select-all" class="link-btn" type="button">Select all</button>
+                    <button id="funnel-countries-clear-all" class="link-btn" type="button">Clear</button>
+                  </div>
+                </div>
+                <div id="accordion-countries-body" class="accordion-body hidden">
+                  <div id="funnel-country-list" class="funnel-range-list"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="funnel-map-col">
+              <div id="map-funnel-preview" class="leaflet-box leaflet-box-md"></div>
+              <div id="funnel-total-bar" class="funnel-total-bar"></div>
+              <div id="funnel-area-warning" class="alert alert-warning hidden"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 2: CUSTOM BOX ON MAP -->
+      <div id="tab-map" class="tab-pane">
+        <div class="card">
+          <div class="search-bar-row">
+            <input
+              id="map-place-input"
+              type="text"
+              class="text-input"
+              placeholder="Jump to a town, valley, or region (e.g. Chamonix, South Tyrol, Toubkal)..."
+              autocomplete="off"
+            />
+            <button id="nominatim-search-btn" class="btn btn-secondary" type="button">
+              Find Place
+            </button>
+          </div>
+          <div id="nominatim-results-wrap" class="nominatim-inline-wrap hidden">
+            <div id="nominatim-results" class="nominatim-inline-list"></div>
+          </div>
+
+          <div class="map-controls-row">
+            <div class="slider-block">
+              <div class="slider-label-row">
+                <label for="map-size-slider">Search Box Size</label>
+                <span id="map-size-value" class="slider-badge">30 &times; 30 km</span>
+              </div>
+              <input id="map-size-slider" type="range" min="0" max="11" step="1" value="3" />
+              <div class="slider-ticks">
+                <span>10 km</span>
+                <span>50 km</span>
+                <span>125 km</span>
+                <span>250 km</span>
+              </div>
+            </div>
+            <div class="map-tip">
+              Click anywhere on the map or drag the pin to place your search box.
+              <div id="map-box-status" class="map-box-status">Click the map or drag the pin to place a box.</div>
+            </div>
+          </div>
+
+          <div id="map-picker" class="leaflet-box"></div>
+
+          <div class="metrics-grid" id="map-metrics">
+            <div class="metric-item">
+              <div class="metric-label">Center (Lat, Lon)</div>
+              <div class="metric-val" id="metric-center">46.6848, 11.0468</div>
+            </div>
+            <div class="metric-item">
+              <div class="metric-label">Box Size</div>
+              <div class="metric-val" id="metric-dim">30 &times; 30 km</div>
+            </div>
+            <div class="metric-item">
+              <div class="metric-label">Area</div>
+              <div class="metric-val" id="metric-area">900 km&sup2;</div>
+            </div>
+            <div class="metric-item">
+              <div class="metric-label">Coarse Grid</div>
+              <div class="metric-val" id="metric-grid">500 m</div>
+            </div>
+            <div class="metric-item">
+              <div class="metric-label">Est. Time</div>
+              <div class="metric-val" id="metric-eta">~15s</div>
+            </div>
+          </div>
+
+          <div id="map-area-warning" class="alert alert-warning hidden"></div>
+        </div>
+      </div>
+
+      <div class="step-footer">
+        <button class="btn btn-ghost" data-goto="3" type="button">&larr; Back to Vantage</button>
+        <div class="footer-right">
+          <span id="step4-selection-summary" class="footer-summary">Set filters and pick at least one range</span>
+          <button id="step4-continue-btn" class="btn btn-primary btn-lg" type="button" disabled>
+            Next: FOV &amp; Direction &rarr;
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP 5: FIELD OF VIEW & COMPASS DIRECTION -->
+    <section id="step-5" class="step-panel" aria-labelledby="step5-heading">
+      <div class="step-header">
+        <div>
+          <h1 id="step5-heading">5. Field of View &amp; Direction</h1>
+          <p class="step-desc">
+            Pick the camera field of view and which way it was facing before starting the scan.
+          </p>
+        </div>
+      </div>
+
+      <!-- FOV Section -->
+      <div class="card fov-section-card">
+        <div class="card-header-row">
+          <div>
+            <h2 class="card-title">Horizontal Field of View (FOV)</h2>
+            <p class="card-sub">Neighboring presets overlap on purpose. If you're between two presets, pick the wider one so you don't miss the real spot.</p>
+          </div>
+          <span id="status-fov-choice" class="filter-state-pill is-pending">Not set</span>
+        </div>
+
+        <!-- Option #1: EXIF / Camera Lookup -->
+        <div id="fov-exif-card" class="fov-exif-card is-disabled" tabindex="0" role="button" aria-disabled="true">
+          <div class="fov-exif-left">
+            <div class="fov-exif-badge-row">
+              <span class="fov-opt-index">#1 Camera EXIF</span>
+              <span id="fov-exif-state-pill" class="badge">No EXIF FOV</span>
+            </div>
+            <div id="fov-exif-title" class="fov-exif-title">No focal length in this photo</div>
+            <div id="fov-exif-desc" class="fov-exif-desc">Pick a lens preset below, or use the Broad Safe Range if you aren't sure.</div>
+          </div>
+          <div id="fov-exif-actions" class="fov-exif-actions hidden">
+            <button id="fov-pick-manual-btn" class="btn btn-secondary btn-sm" type="button">
+              Pick a preset instead
+            </button>
+          </div>
+        </div>
+
+        <!-- Elongated Opt-In Broad Safe Fallback Tile (shown when no reliable EXIF FOV, never preselected) -->
+        <button id="fov-broad-safe-card" class="fov-broad-safe-card hidden" type="button">
+          <div class="fov-broad-safe-top">
+            <div class="fov-broad-safe-left">
+              <div class="fov-broad-safe-title-row">
+                <span class="fov-broad-safe-title">Not sure? Broad Safe Range (25&deg;&ndash;75&deg;)</span>
+                <span class="badge badge-accent">Opt-in fallback</span>
+              </div>
+              <div class="fov-broad-safe-desc">
+                Tests 7 angles (25&deg;, 30&deg;, 36&deg;, 43&deg;, 51&deg;, 60&deg;, 70&deg;). Takes a little longer, but covers everything from light zoom to a standard phone lens so you don't accidentally miss the right range.
+              </div>
+            </div>
+            <span class="fov-card-range">25&deg;&ndash;75&deg;</span>
+          </div>
+          <div id="fov-aspect-hint" class="fov-aspect-hint hidden"></div>
+        </button>
+
+        <!-- Presets Grid (5 presets + Custom) -->
+        <div id="fov-presets-grid" class="fov-presets-grid"></div>
+
+        <div id="custom-fov-wrap" class="custom-fov-wrap hidden">
+          <label for="custom-fov-input" class="custom-fov-label">Custom horizontal FOV list (comma-separated degrees, 2&ndash;169&deg;):</label>
+          <input
+            id="custom-fov-input"
+            type="text"
+            class="text-input"
+            placeholder="e.g. 24,28,32,36,42"
+          />
+        </div>
+      </div>
+
+      <!-- Azimuth Section -->
+      <div class="card azimuth-section-card">
+        <div class="card-header-row">
+          <div>
+            <h2 class="card-title">Compass Azimuth Direction</h2>
+            <p class="card-sub">Search all 360&deg; around the compass, or limit the scan to a known direction.</p>
+          </div>
+          <span id="status-azi-choice" class="filter-state-pill is-pending">Not set</span>
+        </div>
+
+        <!-- EXIF Compass Opt-in Card with RED warning (only shown when exif.compass exists, never preselected) -->
+        <button id="azi-exif-card" class="azi-exif-card hidden" type="button">
+          <div class="azi-exif-head">
+            <div class="azi-exif-title-wrap">
+              <span id="azi-exif-title" class="azi-card-title">Use EXIF Compass Direction</span>
+              <span class="badge badge-danger">Opt-in &middot; Verify first</span>
+            </div>
+            <span id="azi-exif-bearing-pill" class="azi-exif-bearing-pill">&mdash;</span>
+          </div>
+          <div class="azi-exif-warning">
+            Warning: Phone compasses frequently drift 20&ndash;40&deg; near metal, cars, ski lifts, or magnetic cases, and can even get stuck. Only enable this if the bearing roughly matches the sun/shadows in your photo.
+          </div>
+        </button>
+
+        <div class="azi-choice-grid">
+          <button id="azi-full-card" class="azi-choice-card" data-azi-mode="full" type="button">
+            <div class="azi-card-title">Full 360&deg;</div>
+            <div class="azi-card-desc">Full 360&deg; &mdash; searches every direction. Use this unless you know roughly which way the camera was facing.</div>
+          </button>
+
+          <button id="azi-narrow-card" class="azi-choice-card" data-azi-mode="narrow" type="button">
+            <div class="azi-card-title">Pick a Compass Sector</div>
+            <div class="azi-card-desc">Limit the scan to one direction plus a margin (for example &plusmn;45&deg;).</div>
+          </button>
+        </div>
+
+        <div id="compass-picker-wrap" class="compass-picker-wrap hidden">
+          <div class="compass-rose" id="compass-rose" role="group" aria-label="Compass directions">
+            <button class="compass-btn" data-deg="315" type="button">NW</button>
+            <button class="compass-btn active" data-deg="0" type="button">N</button>
+            <button class="compass-btn" data-deg="45" type="button">NE</button>
+            <button class="compass-btn" data-deg="270" type="button">W</button>
+            <div class="compass-center" id="compass-center-readout">N<br/><small>0&deg;</small></div>
+            <button class="compass-btn" data-deg="90" type="button">E</button>
+            <button class="compass-btn" data-deg="225" type="button">SW</button>
+            <button class="compass-btn" data-deg="180" type="button">S</button>
+            <button class="compass-btn" data-deg="135" type="button">SE</button>
+          </div>
+
+          <div class="compass-controls-inline">
+            <label for="compass-deg-input">Bearing (&deg;):</label>
+            <input id="compass-deg-input" type="number" min="0" max="359" step="1" value="0" class="select-input deg-input" />
+            <label for="compass-margin-select">Margin:</label>
+            <select id="compass-margin-select" class="select-input">
+              <option value="30">&plusmn;30&deg;</option>
+              <option value="45" selected>&plusmn;45&deg;</option>
+              <option value="60">&plusmn;60&deg;</option>
+              <option value="90">&plusmn;90&deg;</option>
+            </select>
+          </div>
+          <div id="compass-range-preview" class="compass-range-preview">
+            Search sector: 315&deg; &rarr; 45&deg; (centered on North)
+          </div>
+        </div>
+      </div>
+
+      <div class="step-footer">
+        <button class="btn btn-ghost" data-goto="4" type="button">&larr; Back to Search Area</button>
+        <div class="footer-right">
+          <span id="step5-selection-summary" class="footer-summary">Pick FOV and direction to continue</span>
+          <button id="step5-continue-btn" class="btn btn-primary btn-lg" type="button" disabled>
+            Continue to Scan &rarr;
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP 6: SCAN & RESULTS -->
+    <section id="step-6" class="step-panel" aria-labelledby="step6-heading">
+      <div class="step-header">
+        <div>
+          <h1 id="step6-heading">6. Scan &amp; Results</h1>
+          <p class="step-desc" id="step6-desc">
+            Check your settings below and click Start Scan.
+          </p>
+        </div>
+      </div>
+
+      <div id="scan-params-bar" class="card scan-params-bar" aria-label="Active scan settings"></div>
+
+      <div id="scan-launch-card" class="card launch-card">
+        <div class="launch-copy">
+          <h2 class="card-title">Ready to Scan</h2>
+          <p class="card-sub">
+            Runs 3 passes automatically: coarse area shortlist &rarr; 250 m refinement &rarr; 50 m final pin.
+          </p>
+        </div>
+        <div class="launch-actions">
+          <button class="btn btn-ghost" data-goto="5" type="button">&larr; Adjust FOV / Direction</button>
+          <button id="start-scan-btn" class="btn btn-primary btn-lg" type="button">
+            Start Scan &rarr;
+          </button>
+        </div>
+      </div>
+
+      <div id="scan-progress-card" class="card progress-card hidden">
+        <div class="rounds-track">
+          <div class="round-chip" id="round-chip-1">
+            <span class="rc-num">1</span>
+            <div>
+              <div class="rc-title">Pass 1/3 &middot; Coarse</div>
+              <div class="rc-sub">Wide shortlist</div>
+            </div>
+          </div>
+          <div class="round-chip" id="round-chip-2">
+            <span class="rc-num">2</span>
+            <div>
+              <div class="rc-title">Pass 2/3 &middot; Medium</div>
+              <div class="rc-sub">250 m grid + tilt + 3D</div>
+            </div>
+          </div>
+          <div class="round-chip" id="round-chip-3">
+            <span class="rc-num">3</span>
+            <div>
+              <div class="rc-title">Pass 3/3 &middot; Fine</div>
+              <div class="rc-sub">50 m final pass</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="progress-head-row">
+          <div>
+            <div id="progress-round-label" class="progress-round-label">Starting scan...</div>
+            <div id="progress-status-msg" class="progress-status-msg">Checking elevation tiles...</div>
+          </div>
+          <div id="progress-pct-label" class="progress-pct">0%</div>
+        </div>
+
+        <div class="progress-bar-bg">
+          <div id="progress-bar-fill" class="progress-bar-fill" style="width: 0%"></div>
+        </div>
+        <div class="progress-sub-row">
+          <span id="progress-counter">0 / 0</span>
+          <span id="progress-region"></span>
+        </div>
+
+        <div class="metrics-grid metrics-grid-4">
+          <div class="metric-item">
+            <div class="metric-label">Elapsed</div>
+            <div class="metric-val" id="scan-elapsed">0s</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-label">Remaining (Est.)</div>
+            <div class="metric-val" id="scan-eta">Calculating...</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-label">Best Score</div>
+            <div class="metric-val" id="scan-best-ncc">&mdash;</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-label">State</div>
+            <div class="metric-val" id="scan-state-badge">Running</div>
+          </div>
+        </div>
+
+        <div class="progress-footer">
+          <button id="cancel-scan-btn" class="btn btn-danger-outline" type="button">Cancel Scan</button>
+          <button id="retry-after-cancel-btn" class="btn btn-secondary hidden" type="button">
+            &larr; Change Settings / Retry
+          </button>
+        </div>
+      </div>
+
+      <div id="results-dashboard" class="hidden">
+        <div id="confidence-banner" class="confidence-banner"></div>
+
+        <div class="results-visual-grid">
+          <div class="card visual-panel">
+            <div class="card-header-row">
+              <div>
+                <h2 class="card-title">Top #1 Horizon Overlay</h2>
+                <p class="card-sub">Click the chart to enlarge.</p>
+              </div>
+            </div>
+            <div id="top1-plot-wrap" class="plot-wrap">
+              <img
+                id="top1-plot-img"
+                src=""
+                alt="Top 1 skyline comparison overlay"
+                class="plot-image zoomable"
+                title="Click to enlarge"
+              />
+              <div id="top1-plot-empty" class="empty-hint hidden">No overlay image generated for this run.</div>
+            </div>
+          </div>
+
+          <div class="card visual-panel">
+            <div class="card-header-row">
+              <div>
+                <h2 class="card-title">Candidate Map &amp; Viewing Cone</h2>
+                <p class="card-sub">Click a pin or result card to inspect its viewing direction.</p>
+              </div>
+              <span id="active-match-pill" class="badge badge-accent">#1 Active</span>
+            </div>
+            <div id="map-results" class="leaflet-box leaflet-box-results"></div>
+          </div>
+        </div>
+
+        <div class="matches-section">
+          <div class="section-header-row">
+            <h2 class="section-title">Top 5 Matches</h2>
+            <span class="section-hint">Click any row to focus it on the map.</span>
+          </div>
+          <div id="match-cards-list" class="match-cards-list"></div>
+        </div>
+
+        <div class="card cleanup-bar">
+          <div class="cleanup-info">
+            <div class="cleanup-title">Saved Runs &amp; Elevation Cache</div>
+            <div id="cleanup-storage-note" class="cleanup-sub">
+              Cached elevation tiles are kept for faster future scans.
+            </div>
+          </div>
+          <div class="cleanup-actions">
+            <button id="btn-adjust-scan" class="btn btn-secondary btn-sm" type="button">
+              Change Area / Settings
+            </button>
+            <button id="btn-new-scan" class="btn btn-primary btn-sm" type="button">
+              New Photo
+            </button>
+            <button id="btn-delete-run" class="btn btn-ghost-danger btn-sm" type="button">
+              Delete Current Run
+            </button>
+            <button id="btn-cleanup-all" class="btn btn-ghost-danger btn-sm" type="button">
+              Delete All Runs
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Floating Non-Blocking Photo Viewer (PiP) -->
+  <aside id="photo-pip-panel" class="photo-pip hidden" role="dialog" aria-label="Floating Photo Viewer">
+    <div id="pip-header" class="pip-header" title="Drag to move">
+      <div class="pip-title-wrap">
+        <span class="pip-drag-dots" aria-hidden="true">&#8942;&#8942;</span>
+        <span id="pip-title" class="pip-title">Photo Viewer</span>
+      </div>
+      <div class="pip-mode-toggle" role="group" aria-label="Photo overlay mode">
+        <button id="pip-mode-original" class="pip-toggle-btn is-active" type="button" aria-pressed="true">Original</button>
+        <button id="pip-mode-ridges" class="pip-toggle-btn" type="button" aria-pressed="false">With Ridges</button>
+      </div>
+      <button id="pip-close-btn" class="pip-close-btn" type="button" aria-label="Close photo viewer">&times;</button>
+    </div>
+
+    <div class="pip-toolbar">
+      <div class="pip-zoom-controls">
+        <button id="pip-zoom-out" class="pip-tool-btn" type="button" title="Zoom out">&minus;</button>
+        <span id="pip-zoom-label" class="pip-zoom-readout">100%</span>
+        <button id="pip-zoom-in" class="pip-tool-btn" type="button" title="Zoom in">+</button>
+        <button id="pip-zoom-fit" class="pip-tool-btn" type="button" title="Fit photo">Fit</button>
+      </div>
+      <span class="pip-hint">Scroll to zoom &middot; Drag to pan</span>
+    </div>
+
+    <div id="pip-viewport" class="pip-viewport">
+      <canvas id="pip-canvas"></canvas>
+    </div>
+    <div id="pip-resize-handle" class="pip-resize-handle" title="Drag to resize" aria-hidden="true"></div>
+  </aside>
+
+  <div id="lightbox-modal" class="lightbox hidden" role="dialog" aria-modal="true" aria-label="Full size preview">
+    <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Close preview">&times;</button>
+    <img id="lightbox-img" src="" alt="Full size view" />
+  </div>
+
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin=""
+  ></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>

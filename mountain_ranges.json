@@ -1,0 +1,6766 @@
+[
+  {
+    "name": "High Atlas",
+    "region": "Morocco",
+    "lat_min": 30.8,
+    "lat_max": 32.1,
+    "lon_min": -8.6,
+    "lon_max": -5.2,
+    "continent": "africa",
+    "countries": [
+      "Morocco"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "arid",
+      "alpine"
+    ],
+    "elevation_class": "high",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "barren",
+      "canyon",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "Morocco",
+      "Marokko",
+      "Maroc",
+      "Atlas",
+      "Atlas Mountains",
+      "Toubkal",
+      "Marrakesh",
+      "Marrakech",
+      "M'Goun",
+      "Ourika",
+      "Imlil"
+    ]
+  },
+  {
+    "name": "Middle Atlas",
+    "region": "Morocco",
+    "lat_min": 32.1,
+    "lat_max": 33.9,
+    "lon_min": -6.2,
+    "lon_max": -3.5,
+    "continent": "africa",
+    "countries": [
+      "Morocco"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "arid",
+      "temperate"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "rolling_ridges",
+    "relief": [
+      "rolling_ridges"
+    ],
+    "features": [
+      "forested",
+      "karst",
+      "lakes",
+      "river_valley"
+    ],
+    "aliases": [
+      "Morocco",
+      "Marokko",
+      "Maroc",
+      "Atlas",
+      "Atlas Mountains",
+      "Moyen Atlas",
+      "Ifrane",
+      "Azrou",
+      "Bou Naceur"
+    ]
+  },
+  {
+    "name": "Anti-Atlas",
+    "region": "Morocco",
+    "lat_min": 29.2,
+    "lat_max": 30.8,
+    "lon_min": -9.8,
+    "lon_max": -5.8,
+    "continent": "africa",
+    "countries": [
+      "Morocco"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "arid"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "plateau_canyon",
+    "relief": [
+      "steep_peaks",
+      "rolling_ridges"
+    ],
+    "features": [
+      "barren",
+      "canyon",
+      "plateau",
+      "river_valley"
+    ],
+    "aliases": [
+      "Morocco",
+      "Marokko",
+      "Maroc",
+      "Atlas",
+      "Atlas Mountains",
+      "Tafraoute",
+      "Jebel Saghro",
+      "Siroua"
+    ]
+  },
+  {
+    "name": "Rif Mountains",
+    "region": "Morocco",
+    "lat_min": 34.7,
+    "lat_max": 35.7,
+    "lon_min": -5.8,
+    "lon_max": -3.4,
+    "continent": "africa",
+    "countries": [
+      "Morocco"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "arid",
+      "temperate"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "rolling_ridges",
+    "relief": [
+      "rolling_ridges"
+    ],
+    "features": [
+      "coastal",
+      "forested"
+    ],
+    "aliases": [
+      "Morocco",
+      "Marokko",
+      "Maroc",
+      "Rif",
+      "Chefchaouen",
+      "Jebel Tidighine"
+    ]
+  },
+  {
+    "name": "Tell Atlas & Djurdjura",
+    "region": "Algeria",
+    "lat_min": 35.8,
+    "lat_max": 36.9,
+    "lon_min": 1.5,
+    "lon_max": 6.2,
+    "continent": "africa",
+    "countries": [
+      "Algeria"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "arid",
+      "temperate"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "barren",
+      "forested",
+      "karst",
+      "river_valley"
+    ],
+    "aliases": [
+      "Algeria",
+      "Algerije",
+      "Algerie",
+      "Atlas",
+      "Djurdjura",
+      "Kabylie",
+      "Lalla Khedidja"
+    ]
+  },
+  {
+    "name": "Aures Mountains",
+    "region": "Algeria",
+    "lat_min": 34.8,
+    "lat_max": 35.7,
+    "lon_min": 5.6,
+    "lon_max": 7.2,
+    "continent": "africa",
+    "countries": [
+      "Algeria"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "arid"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "plateau_canyon",
+    "relief": [
+      "steep_peaks",
+      "rolling_ridges"
+    ],
+    "features": [
+      "barren",
+      "canyon",
+      "river_valley"
+    ],
+    "aliases": [
+      "Algeria",
+      "Algerije",
+      "Algerie",
+      "Atlas",
+      "Saharan Atlas",
+      "Chelia"
+    ]
+  },
+  {
+    "name": "Hoggar Mountains (Ahaggar)",
+    "region": "Algeria",
+    "lat_min": 22.4,
+    "lat_max": 24.4,
+    "lon_min": 4.8,
+    "lon_max": 6.8,
+    "continent": "africa",
+    "countries": [
+      "Algeria"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "arid"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "volcanic",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "barren",
+      "canyon",
+      "river_valley",
+      "volcanic"
+    ],
+    "aliases": [
+      "Algeria",
+      "Algerije",
+      "Sahara",
+      "Ahaggar",
+      "Tahat",
+      "Assekrem",
+      "Tamanrasset"
+    ]
+  },
+  {
+    "name": "Tibesti Mountains",
+    "region": "Chad / Libya",
+    "lat_min": 19.6,
+    "lat_max": 22.0,
+    "lon_min": 16.4,
+    "lon_max": 19.2,
+    "continent": "africa",
+    "countries": [
+      "Chad",
+      "Libya"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "arid"
+    ],
+    "elevation_class": "high",
+    "relief_type": "volcanic",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "barren",
+      "canyon",
+      "river_valley",
+      "volcanic"
+    ],
+    "aliases": [
+      "Chad",
+      "Libya",
+      "Sahara",
+      "Emi Koussi",
+      "Tousside",
+      "Tarso"
+    ]
+  },
+  {
+    "name": "Simien Mountains",
+    "region": "Ethiopia",
+    "lat_min": 12.9,
+    "lat_max": 13.6,
+    "lon_min": 37.7,
+    "lon_max": 38.6,
+    "continent": "africa",
+    "countries": [
+      "Ethiopia"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "arid",
+      "tropical"
+    ],
+    "elevation_class": "high",
+    "relief_type": "plateau_canyon",
+    "relief": [
+      "steep_peaks",
+      "rolling_ridges"
+    ],
+    "features": [
+      "barren",
+      "canyon",
+      "plateau",
+      "river_valley"
+    ],
+    "aliases": [
+      "Ethiopia",
+      "Ethiopie",
+      "Simien",
+      "Ras Dashen",
+      "Gondar",
+      "Ethiopian Highlands"
+    ]
+  },
+  {
+    "name": "Bale Mountains",
+    "region": "Ethiopia",
+    "lat_min": 6.5,
+    "lat_max": 7.3,
+    "lon_min": 39.4,
+    "lon_max": 40.3,
+    "continent": "africa",
+    "countries": [
+      "Ethiopia"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "tropical",
+      "alpine"
+    ],
+    "elevation_class": "high",
+    "relief_type": "plateau_canyon",
+    "relief": [
+      "steep_peaks",
+      "rolling_ridges"
+    ],
+    "features": [
+      "alpine_meadow",
+      "forested",
+      "plateau",
+      "river_valley",
+      "volcanic"
+    ],
+    "aliases": [
+      "Ethiopia",
+      "Ethiopie",
+      "Ethiopian Highlands",
+      "Sanetti",
+      "Tullu Dimtu"
+    ]
+  },
+  {
+    "name": "Rwenzori Mountains",
+    "region": "Uganda / DR Congo",
+    "lat_min": 0.0,
+    "lat_max": 0.8,
+    "lon_min": 29.6,
+    "lon_max": 30.3,
+    "continent": "africa",
+    "countries": [
+      "Uganda",
+      "DR Congo"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "tropical",
+      "alpine"
+    ],
+    "elevation_class": "extreme",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "forested",
+      "glaciated",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "Uganda",
+      "DR Congo",
+      "Ruwenzori",
+      "Mountains of the Moon",
+      "Mount Stanley",
+      "Margherita",
+      "East Africa"
+    ]
+  },
+  {
+    "name": "Virunga Volcanoes",
+    "region": "Rwanda / Uganda / DR Congo",
+    "lat_min": -1.7,
+    "lat_max": -1.1,
+    "lon_min": 29.1,
+    "lon_max": 29.8,
+    "continent": "africa",
+    "countries": [
+      "Rwanda",
+      "Uganda",
+      "DR Congo"
+    ],
+    "hemisphere": "south",
+    "climate": [
+      "tropical"
+    ],
+    "elevation_class": "high",
+    "relief_type": "volcanic",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "forested",
+      "volcanic"
+    ],
+    "aliases": [
+      "Rwanda",
+      "Uganda",
+      "DR Congo",
+      "Karisimbi",
+      "Nyiragongo",
+      "Bisoke",
+      "East Africa",
+      "East African Rift"
+    ]
+  },
+  {
+    "name": "Mount Kenya & Aberdares",
+    "region": "Kenya",
+    "lat_min": -0.8,
+    "lat_max": 0.4,
+    "lon_min": 36.4,
+    "lon_max": 37.8,
+    "continent": "africa",
+    "countries": [
+      "Kenya"
+    ],
+    "hemisphere": "south",
+    "climate": [
+      "tropical",
+      "alpine"
+    ],
+    "elevation_class": "extreme",
+    "relief_type": "volcanic",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "forested",
+      "glaciated",
+      "snow_peaks",
+      "volcanic"
+    ],
+    "aliases": [
+      "Kenya",
+      "Kenia",
+      "Batian",
+      "Nelion",
+      "Aberdare",
+      "East Africa",
+      "East African Rift"
+    ]
+  },
+  {
+    "name": "Kilimanjaro & Meru",
+    "region": "Tanzania",
+    "lat_min": -3.6,
+    "lat_max": -2.8,
+    "lon_min": 36.5,
+    "lon_max": 37.8,
+    "continent": "africa",
+    "countries": [
+      "Tanzania"
+    ],
+    "hemisphere": "south",
+    "climate": [
+      "tropical",
+      "alpine"
+    ],
+    "elevation_class": "extreme",
+    "relief_type": "volcanic",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "forested",
+      "glaciated",
+      "snow_peaks",
+      "volcanic"
+    ],
+    "aliases": [
+      "Tanzania",
+      "Kilimanjaro",
+      "Mount Meru",
+      "Moshi",
+      "Arusha",
+      "East Africa",
+      "East African Rift"
+    ]
+  },
+  {
+    "name": "Drakensberg",
+    "region": "South Africa / Lesotho",
+    "lat_min": -30.5,
+    "lat_max": -28.3,
+    "lon_min": 28.3,
+    "lon_max": 29.9,
+    "continent": "africa",
+    "countries": [
+      "South Africa",
+      "Lesotho"
+    ],
+    "hemisphere": "south",
+    "climate": [
+      "temperate"
+    ],
+    "elevation_class": "high",
+    "relief_type": "plateau_canyon",
+    "relief": [
+      "steep_peaks",
+      "rolling_ridges"
+    ],
+    "features": [
+      "alpine_meadow",
+      "barren",
+      "canyon",
+      "plateau",
+      "river_valley"
+    ],
+    "aliases": [
+      "South Africa",
+      "Lesotho",
+      "Zuid-Afrika",
+      "uKhahlamba",
+      "Amphitheatre",
+      "Cathedral Peak",
+      "Maloti",
+      "Sani Pass"
+    ]
+  },
+  {
+    "name": "Northern Drakensberg (Blyde River)",
+    "region": "South Africa",
+    "lat_min": -25.8,
+    "lat_max": -23.8,
+    "lon_min": 29.8,
+    "lon_max": 31.3,
+    "continent": "africa",
+    "countries": [
+      "South Africa"
+    ],
+    "hemisphere": "south",
+    "climate": [
+      "temperate",
+      "arid"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "plateau_canyon",
+    "relief": [
+      "steep_peaks",
+      "rolling_ridges"
+    ],
+    "features": [
+      "alpine_meadow",
+      "canyon",
+      "forested",
+      "plateau",
+      "river_valley"
+    ],
+    "aliases": [
+      "South Africa",
+      "Zuid-Afrika",
+      "Drakensberg",
+      "Mpumalanga",
+      "Blyde River Canyon",
+      "Blyde River",
+      "Three Rondavels",
+      "Panorama Route",
+      "Limpopo",
+      "Escarpment",
+      "Wolkberg"
+    ]
+  },
+  {
+    "name": "Cape Fold Mountains (Cederberg / Swartberg)",
+    "region": "South Africa",
+    "lat_min": -34.2,
+    "lat_max": -32.0,
+    "lon_min": 18.6,
+    "lon_max": 22.8,
+    "continent": "africa",
+    "countries": [
+      "South Africa"
+    ],
+    "hemisphere": "south",
+    "climate": [
+      "arid",
+      "temperate"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "barren",
+      "canyon",
+      "coastal",
+      "river_valley"
+    ],
+    "aliases": [
+      "South Africa",
+      "Zuid-Afrika",
+      "Western Cape",
+      "Cederberg",
+      "Swartberg",
+      "Table Mountain",
+      "Hex River",
+      "Outeniqua"
+    ]
+  },
+  {
+    "name": "Reunion Pitons (Piton des Neiges)",
+    "region": "France (Reunion)",
+    "lat_min": -21.4,
+    "lat_max": -20.8,
+    "lon_min": 55.2,
+    "lon_max": 55.9,
+    "continent": "africa",
+    "countries": [
+      "France",
+      "Reunion"
+    ],
+    "hemisphere": "south",
+    "climate": [
+      "tropical"
+    ],
+    "elevation_class": "high",
+    "relief_type": "volcanic",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "canyon",
+      "coastal",
+      "forested",
+      "river_valley",
+      "volcanic"
+    ],
+    "aliases": [
+      "France",
+      "Reunion",
+      "La Reunion",
+      "Piton de la Fournaise",
+      "Mafate",
+      "Cilaos",
+      "Indian Ocean"
+    ]
+  },
+  {
+    "name": "Maritime & Cottian Alps",
+    "region": "France / Italy",
+    "lat_min": 44.0,
+    "lat_max": 45.1,
+    "lon_min": 6.2,
+    "lon_max": 7.6,
+    "continent": "europe",
+    "countries": [
+      "France",
+      "Italy"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "alpine"
+    ],
+    "elevation_class": "high",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "alpine_meadow",
+      "barren",
+      "forested",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "France",
+      "Italy",
+      "Alps",
+      "Alpen",
+      "Frankrijk",
+      "Italie",
+      "Italia",
+      "Mercantour",
+      "Monviso",
+      "Queyras",
+      "Piedmont",
+      "Piemonte"
+    ]
+  },
+  {
+    "name": "Western Alps (Mont Blanc / Vanoise / Ecrins)",
+    "region": "France / Italy / Switzerland",
+    "lat_min": 44.8,
+    "lat_max": 46.3,
+    "lon_min": 6.0,
+    "lon_max": 7.9,
+    "continent": "europe",
+    "countries": [
+      "France",
+      "Italy",
+      "Switzerland"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "alpine"
+    ],
+    "elevation_class": "high",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "alpine_meadow",
+      "forested",
+      "glaciated",
+      "glacier_lake",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "France",
+      "Italy",
+      "Switzerland",
+      "Alps",
+      "Alpen",
+      "Frankrijk",
+      "Italie",
+      "Italia",
+      "Zwitserland",
+      "Schweiz",
+      "Suisse",
+      "Mont Blanc",
+      "Chamonix",
+      "Ecrins",
+      "Vanoise",
+      "Savoy",
+      "Savoie",
+      "Tarentaise",
+      "Aosta",
+      "Gran Paradiso"
+    ]
+  },
+  {
+    "name": "Central Alps (Bernese / Pennine)",
+    "region": "Switzerland / Italy",
+    "lat_min": 45.8,
+    "lat_max": 47.0,
+    "lon_min": 7.2,
+    "lon_max": 9.6,
+    "continent": "europe",
+    "countries": [
+      "Switzerland",
+      "Italy"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "alpine"
+    ],
+    "elevation_class": "high",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "alpine_meadow",
+      "glaciated",
+      "glacier_lake",
+      "lakes",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "Switzerland",
+      "Italy",
+      "Alps",
+      "Alpen",
+      "Zwitserland",
+      "Schweiz",
+      "Suisse",
+      "Italie",
+      "Bernese Alps",
+      "Bernese Oberland",
+      "Berner Oberland",
+      "Pennine Alps",
+      "Valais",
+      "Wallis",
+      "Matterhorn",
+      "Jungfrau",
+      "Eiger",
+      "Zermatt",
+      "Interlaken",
+      "Gotthard",
+      "Ticino"
+    ]
+  },
+  {
+    "name": "Rhaetian & Glarus Alps (Graubunden / Vorarlberg)",
+    "region": "Switzerland / Austria / Italy",
+    "lat_min": 46.2,
+    "lat_max": 47.4,
+    "lon_min": 9.0,
+    "lon_max": 10.6,
+    "continent": "europe",
+    "countries": [
+      "Switzerland",
+      "Austria",
+      "Italy"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "alpine"
+    ],
+    "elevation_class": "high",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "alpine_meadow",
+      "glaciated",
+      "glacier_lake",
+      "lakes",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "Switzerland",
+      "Austria",
+      "Italy",
+      "Alps",
+      "Alpen",
+      "Zwitserland",
+      "Oostenrijk",
+      "Osterreich",
+      "Graubunden",
+      "Engadin",
+      "Bernina",
+      "Silvretta",
+      "Vorarlberg",
+      "Liechtenstein",
+      "Davos",
+      "St Moritz"
+    ]
+  },
+  {
+    "name": "Eastern Alps (South Tyrol / Tyrol / Ortler)",
+    "region": "Italy / Austria",
+    "lat_min": 46.1,
+    "lat_max": 47.6,
+    "lon_min": 10.3,
+    "lon_max": 13.5,
+    "continent": "europe",
+    "countries": [
+      "Italy",
+      "Austria"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "alpine"
+    ],
+    "elevation_class": "high",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "alpine_meadow",
+      "forested",
+      "glaciated",
+      "glacier_lake",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "Italy",
+      "Austria",
+      "Alps",
+      "Alpen",
+      "Italie",
+      "Italia",
+      "Oostenrijk",
+      "Osterreich",
+      "South Tyrol",
+      "Sudtirol",
+      "Suedtirol",
+      "Alto Adige",
+      "Tyrol",
+      "Tirol",
+      "Ortler",
+      "Otztal",
+      "Oetztal",
+      "Zillertal",
+      "Hohe Tauern",
+      "Grossglockner",
+      "Merano",
+      "Meran",
+      "Texel",
+      "Stubai"
+    ]
+  },
+  {
+    "name": "Dolomites",
+    "region": "Italy",
+    "lat_min": 46.15,
+    "lat_max": 46.85,
+    "lon_min": 11.4,
+    "lon_max": 12.6,
+    "continent": "europe",
+    "countries": [
+      "Italy"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "alpine"
+    ],
+    "elevation_class": "high",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "alpine_meadow",
+      "forested",
+      "karst",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "Italy",
+      "Alps",
+      "Alpen",
+      "Italie",
+      "Italia",
+      "Dolomiten",
+      "Dolomiti",
+      "South Tyrol",
+      "Sudtirol",
+      "Alto Adige",
+      "Trentino",
+      "Cortina",
+      "Seceda",
+      "Val Gardena",
+      "Sella",
+      "Tre Cime",
+      "Marmolada"
+    ]
+  },
+  {
+    "name": "Bavarian & Northern Limestone Alps",
+    "region": "Germany / Austria",
+    "lat_min": 47.1,
+    "lat_max": 47.8,
+    "lon_min": 10.1,
+    "lon_max": 13.9,
+    "continent": "europe",
+    "countries": [
+      "Germany",
+      "Austria"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "alpine"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "alpine_meadow",
+      "forested",
+      "glacier_lake",
+      "karst",
+      "lakes",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "Germany",
+      "Austria",
+      "Alps",
+      "Alpen",
+      "Duitsland",
+      "Deutschland",
+      "Oostenrijk",
+      "Bavaria",
+      "Bayern",
+      "Allgau",
+      "Zugspitze",
+      "Karwendel",
+      "Berchtesgaden",
+      "Salzkammergut",
+      "Dachstein"
+    ]
+  },
+  {
+    "name": "Julian & Kamnik-Savinja Alps",
+    "region": "Slovenia / Italy / Austria",
+    "lat_min": 46.1,
+    "lat_max": 46.65,
+    "lon_min": 13.2,
+    "lon_max": 15.0,
+    "continent": "europe",
+    "countries": [
+      "Slovenia",
+      "Italy",
+      "Austria"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "alpine"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "alpine_meadow",
+      "forested",
+      "glacier_lake",
+      "karst",
+      "lakes",
+      "river_valley"
+    ],
+    "aliases": [
+      "Slovenia",
+      "Italy",
+      "Austria",
+      "Alps",
+      "Alpen",
+      "Slovenie",
+      "Triglav",
+      "Bled",
+      "Bohinj",
+      "Karawanks",
+      "Carnic Alps"
+    ]
+  },
+  {
+    "name": "Pyrenees",
+    "region": "Spain / France / Andorra",
+    "lat_min": 42.2,
+    "lat_max": 43.2,
+    "lon_min": -1.2,
+    "lon_max": 2.5,
+    "continent": "europe",
+    "countries": [
+      "Spain",
+      "France",
+      "Andorra"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "alpine"
+    ],
+    "elevation_class": "high",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "alpine_meadow",
+      "canyon",
+      "forested",
+      "glacier_lake",
+      "lakes",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "Spain",
+      "France",
+      "Andorra",
+      "Spanje",
+      "Espana",
+      "Frankrijk",
+      "Pyreneeen",
+      "Pirineos",
+      "Aneto",
+      "Ordesa",
+      "Gavarnie",
+      "Pic du Midi"
+    ]
+  },
+  {
+    "name": "Picos de Europa & Cantabrian Mountains",
+    "region": "Spain",
+    "lat_min": 42.8,
+    "lat_max": 43.4,
+    "lon_min": -6.5,
+    "lon_max": -4.2,
+    "continent": "europe",
+    "countries": [
+      "Spain"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "temperate"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "alpine_meadow",
+      "canyon",
+      "forested",
+      "karst",
+      "river_valley"
+    ],
+    "aliases": [
+      "Spain",
+      "Spanje",
+      "Espana",
+      "Asturias",
+      "Cantabria",
+      "Picos de Europa",
+      "Naranjo de Bulnes",
+      "Covadonga"
+    ]
+  },
+  {
+    "name": "Sierra Nevada (Spain)",
+    "region": "Spain",
+    "lat_min": 36.8,
+    "lat_max": 37.35,
+    "lon_min": -3.75,
+    "lon_max": -2.7,
+    "continent": "europe",
+    "countries": [
+      "Spain"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "arid",
+      "alpine"
+    ],
+    "elevation_class": "high",
+    "relief_type": "rolling_ridges",
+    "relief": [
+      "rolling_ridges"
+    ],
+    "features": [
+      "barren",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "Spain",
+      "Spanje",
+      "Espana",
+      "Andalusia",
+      "Granada",
+      "Mulhacen",
+      "Veleta",
+      "Alpujarras"
+    ]
+  },
+  {
+    "name": "Sistema Central (Sierra de Gredos / Guadarrama)",
+    "region": "Spain / Portugal",
+    "lat_min": 40.1,
+    "lat_max": 41.2,
+    "lon_min": -7.8,
+    "lon_max": -3.4,
+    "continent": "europe",
+    "countries": [
+      "Spain",
+      "Portugal"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "arid",
+      "temperate"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "barren",
+      "forested",
+      "river_valley"
+    ],
+    "aliases": [
+      "Spain",
+      "Portugal",
+      "Spanje",
+      "Espana",
+      "Gredos",
+      "Guadarrama",
+      "Serra da Estrela",
+      "Madrid",
+      "Almanzor"
+    ]
+  },
+  {
+    "name": "Corsica (Monte Cinto / GR20)",
+    "region": "France",
+    "lat_min": 41.5,
+    "lat_max": 42.6,
+    "lon_min": 8.6,
+    "lon_max": 9.5,
+    "continent": "europe",
+    "countries": [
+      "France"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "arid"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "barren",
+      "coastal",
+      "forested"
+    ],
+    "aliases": [
+      "France",
+      "Frankrijk",
+      "Corse",
+      "Corsica",
+      "Monte Cinto",
+      "Bavella",
+      "Paglia Orba"
+    ]
+  },
+  {
+    "name": "Northern Apennines",
+    "region": "Italy",
+    "lat_min": 43.7,
+    "lat_max": 44.8,
+    "lon_min": 9.2,
+    "lon_max": 11.8,
+    "continent": "europe",
+    "countries": [
+      "Italy"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "temperate"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "rolling_ridges",
+    "relief": [
+      "rolling_ridges"
+    ],
+    "features": [
+      "alpine_meadow",
+      "forested",
+      "karst",
+      "river_valley"
+    ],
+    "aliases": [
+      "Italy",
+      "Italie",
+      "Italia",
+      "Apennijnen",
+      "Appennini",
+      "Apuan Alps",
+      "Alpi Apuane",
+      "Tuscany",
+      "Emilia",
+      "Monte Cimone"
+    ]
+  },
+  {
+    "name": "Central Apennines (Gran Sasso / Sibillini)",
+    "region": "Italy",
+    "lat_min": 41.8,
+    "lat_max": 43.2,
+    "lon_min": 12.6,
+    "lon_max": 14.3,
+    "continent": "europe",
+    "countries": [
+      "Italy"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "alpine"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "barren",
+      "karst",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "Italy",
+      "Italie",
+      "Italia",
+      "Apennijnen",
+      "Appennini",
+      "Abruzzo",
+      "Gran Sasso",
+      "Corno Grande",
+      "Maiella",
+      "Majella",
+      "Sibillini",
+      "Campo Imperatore",
+      "L'Aquila"
+    ]
+  },
+  {
+    "name": "Southern Apennines & Mount Etna",
+    "region": "Italy",
+    "lat_min": 37.5,
+    "lat_max": 40.4,
+    "lon_min": 14.6,
+    "lon_max": 16.6,
+    "continent": "europe",
+    "countries": [
+      "Italy"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "arid",
+      "temperate"
+    ],
+    "elevation_class": "high",
+    "relief_type": "volcanic",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "barren",
+      "coastal",
+      "forested",
+      "river_valley",
+      "volcanic"
+    ],
+    "aliases": [
+      "Italy",
+      "Italie",
+      "Italia",
+      "Sicily",
+      "Sicilie",
+      "Etna",
+      "Pollino",
+      "Calabria",
+      "Aspromonte",
+      "Nebrodi"
+    ]
+  },
+  {
+    "name": "Jura, Vosges & Black Forest",
+    "region": "France / Germany / Switzerland",
+    "lat_min": 46.2,
+    "lat_max": 48.6,
+    "lon_min": 5.8,
+    "lon_max": 8.5,
+    "continent": "europe",
+    "countries": [
+      "France",
+      "Germany",
+      "Switzerland"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "temperate"
+    ],
+    "elevation_class": "low",
+    "relief_type": "rolling_ridges",
+    "relief": [
+      "rolling_ridges"
+    ],
+    "features": [
+      "alpine_meadow",
+      "forested",
+      "karst"
+    ],
+    "aliases": [
+      "France",
+      "Germany",
+      "Switzerland",
+      "Frankrijk",
+      "Duitsland",
+      "Zwitserland",
+      "Jura",
+      "Vosges",
+      "Vogezen",
+      "Schwarzwald",
+      "Black Forest",
+      "Feldberg"
+    ]
+  },
+  {
+    "name": "Massif Central (Auvergne / Cevennes)",
+    "region": "France",
+    "lat_min": 44.0,
+    "lat_max": 46.0,
+    "lon_min": 2.2,
+    "lon_max": 4.5,
+    "continent": "europe",
+    "countries": [
+      "France"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "temperate"
+    ],
+    "elevation_class": "low",
+    "relief_type": "volcanic",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "alpine_meadow",
+      "forested",
+      "plateau",
+      "volcanic"
+    ],
+    "aliases": [
+      "France",
+      "Frankrijk",
+      "Auvergne",
+      "Puy de Dome",
+      "Puy de Sancy",
+      "Cantal",
+      "Cevennes"
+    ]
+  },
+  {
+    "name": "High Tatras (Northern Carpathians)",
+    "region": "Slovakia / Poland",
+    "lat_min": 48.8,
+    "lat_max": 49.5,
+    "lon_min": 19.2,
+    "lon_max": 20.7,
+    "continent": "europe",
+    "countries": [
+      "Slovakia",
+      "Poland"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "alpine"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "alpine_meadow",
+      "forested",
+      "glacier_lake",
+      "lakes",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "Slovakia",
+      "Poland",
+      "Slowakije",
+      "Polen",
+      "Tatras",
+      "Tatra",
+      "Carpathians",
+      "Karpaten",
+      "Zakopane",
+      "Gerlachovsky",
+      "Low Tatras"
+    ]
+  },
+  {
+    "name": "Eastern Carpathians (Rodna / Chornohora)",
+    "region": "Romania / Ukraine",
+    "lat_min": 46.8,
+    "lat_max": 48.4,
+    "lon_min": 23.8,
+    "lon_max": 25.8,
+    "continent": "europe",
+    "countries": [
+      "Romania",
+      "Ukraine"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "temperate"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "rolling_ridges",
+    "relief": [
+      "rolling_ridges"
+    ],
+    "features": [
+      "alpine_meadow",
+      "forested",
+      "lakes",
+      "river_valley"
+    ],
+    "aliases": [
+      "Romania",
+      "Ukraine",
+      "Roemenie",
+      "Oekraine",
+      "Carpathians",
+      "Karpaten",
+      "Rodna",
+      "Maramures",
+      "Hoverla",
+      "Chornohora"
+    ]
+  },
+  {
+    "name": "Southern Carpathians (Fagaras / Retezat)",
+    "region": "Romania",
+    "lat_min": 45.1,
+    "lat_max": 45.9,
+    "lon_min": 22.5,
+    "lon_max": 25.8,
+    "continent": "europe",
+    "countries": [
+      "Romania"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "alpine"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "alpine_meadow",
+      "forested",
+      "lakes",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "Romania",
+      "Roemenie",
+      "Carpathians",
+      "Karpaten",
+      "Transylvania",
+      "Fagaras",
+      "Retezat",
+      "Bucegi",
+      "Moldoveanu",
+      "Piatra Craiului"
+    ]
+  },
+  {
+    "name": "Dinaric Alps (Prokletije / Durmitor)",
+    "region": "Montenegro / Albania / Kosovo",
+    "lat_min": 42.1,
+    "lat_max": 43.5,
+    "lon_min": 18.6,
+    "lon_max": 20.5,
+    "continent": "europe",
+    "countries": [
+      "Montenegro",
+      "Albania",
+      "Kosovo"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "temperate"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "alpine_meadow",
+      "canyon",
+      "forested",
+      "karst",
+      "lakes",
+      "river_valley"
+    ],
+    "aliases": [
+      "Montenegro",
+      "Albania",
+      "Kosovo",
+      "Albanie",
+      "Balkans",
+      "Accursed Mountains",
+      "Prokletije",
+      "Durmitor",
+      "Valbona",
+      "Theth",
+      "Komovi",
+      "Lovcen"
+    ]
+  },
+  {
+    "name": "Bosnian & Croatian Dinarides (Velebit / Prenj)",
+    "region": "Bosnia and Herzegovina / Croatia",
+    "lat_min": 43.2,
+    "lat_max": 44.9,
+    "lon_min": 14.8,
+    "lon_max": 18.8,
+    "continent": "europe",
+    "countries": [
+      "Bosnia and Herzegovina",
+      "Croatia"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "temperate"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "alpine_meadow",
+      "canyon",
+      "coastal",
+      "forested",
+      "karst",
+      "river_valley"
+    ],
+    "aliases": [
+      "Bosnia and Herzegovina",
+      "Croatia",
+      "Kroatie",
+      "Bosnie",
+      "Dinaric Alps",
+      "Balkans",
+      "Velebit",
+      "Paklenica",
+      "Dinara",
+      "Prenj",
+      "Maglic",
+      "Cvrsnica"
+    ]
+  },
+  {
+    "name": "Rila, Pirin & Balkan Mountains",
+    "region": "Bulgaria",
+    "lat_min": 41.6,
+    "lat_max": 42.9,
+    "lon_min": 22.8,
+    "lon_max": 25.4,
+    "continent": "europe",
+    "countries": [
+      "Bulgaria"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "alpine"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "alpine_meadow",
+      "forested",
+      "lakes",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "Bulgaria",
+      "Bulgarije",
+      "Balkans",
+      "Rila",
+      "Pirin",
+      "Musala",
+      "Vihren",
+      "Stara Planina",
+      "Bansko"
+    ]
+  },
+  {
+    "name": "Olympus & Pindus Mountains",
+    "region": "Greece",
+    "lat_min": 39.2,
+    "lat_max": 40.6,
+    "lon_min": 20.5,
+    "lon_max": 22.6,
+    "continent": "europe",
+    "countries": [
+      "Greece"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "arid",
+      "temperate"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "barren",
+      "canyon",
+      "forested",
+      "karst",
+      "river_valley"
+    ],
+    "aliases": [
+      "Greece",
+      "Griekenland",
+      "Olympus",
+      "Mount Olympus",
+      "Pindus",
+      "Vikos",
+      "Zagori",
+      "Meteora",
+      "Smolikas"
+    ]
+  },
+  {
+    "name": "Crete Mountains (Lefka Ori / Ida)",
+    "region": "Greece",
+    "lat_min": 35.1,
+    "lat_max": 35.5,
+    "lon_min": 23.7,
+    "lon_max": 25.6,
+    "continent": "europe",
+    "countries": [
+      "Greece"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "arid"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "plateau_canyon",
+    "relief": [
+      "steep_peaks",
+      "rolling_ridges"
+    ],
+    "features": [
+      "barren",
+      "canyon",
+      "coastal",
+      "karst",
+      "river_valley"
+    ],
+    "aliases": [
+      "Greece",
+      "Griekenland",
+      "Kreta",
+      "Crete",
+      "White Mountains",
+      "Lefka Ori",
+      "Samaria",
+      "Psiloritis"
+    ]
+  },
+  {
+    "name": "Scottish Highlands (Grampians / Nevis)",
+    "region": "United Kingdom",
+    "lat_min": 56.3,
+    "lat_max": 57.5,
+    "lon_min": -5.6,
+    "lon_max": -3.2,
+    "continent": "europe",
+    "countries": [
+      "United Kingdom"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "temperate"
+    ],
+    "elevation_class": "low",
+    "relief_type": "rolling_ridges",
+    "relief": [
+      "rolling_ridges"
+    ],
+    "features": [
+      "barren",
+      "coastal",
+      "fjord",
+      "lakes",
+      "river_valley"
+    ],
+    "aliases": [
+      "United Kingdom",
+      "UK",
+      "Scotland",
+      "Schotland",
+      "Britain",
+      "Great Britain",
+      "Ben Nevis",
+      "Glencoe",
+      "Cairngorms",
+      "Lochaber"
+    ]
+  },
+  {
+    "name": "NW Scottish Highlands & Isle of Skye",
+    "region": "United Kingdom",
+    "lat_min": 57.1,
+    "lat_max": 58.6,
+    "lon_min": -6.5,
+    "lon_max": -4.4,
+    "continent": "europe",
+    "countries": [
+      "United Kingdom"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "temperate"
+    ],
+    "elevation_class": "low",
+    "relief_type": "fjord_coastal",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "barren",
+      "coastal",
+      "fjord",
+      "lakes",
+      "river_valley"
+    ],
+    "aliases": [
+      "United Kingdom",
+      "UK",
+      "Scotland",
+      "Schotland",
+      "Skye",
+      "Cuillin",
+      "Torridon",
+      "Assynt",
+      "Knoydart"
+    ]
+  },
+  {
+    "name": "Lake District & Snowdonia (Wales)",
+    "region": "United Kingdom",
+    "lat_min": 52.8,
+    "lat_max": 54.7,
+    "lon_min": -4.4,
+    "lon_max": -2.6,
+    "continent": "europe",
+    "countries": [
+      "United Kingdom"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "temperate"
+    ],
+    "elevation_class": "low",
+    "relief_type": "rolling_ridges",
+    "relief": [
+      "rolling_ridges"
+    ],
+    "features": [
+      "barren",
+      "lakes"
+    ],
+    "aliases": [
+      "United Kingdom",
+      "UK",
+      "England",
+      "Wales",
+      "Snowdon",
+      "Yr Wyddfa",
+      "Scafell",
+      "Lake District",
+      "Eryri"
+    ]
+  },
+  {
+    "name": "Jotunheimen & Rondane",
+    "region": "Norway",
+    "lat_min": 61.1,
+    "lat_max": 62.4,
+    "lon_min": 7.2,
+    "lon_max": 10.2,
+    "continent": "europe",
+    "countries": [
+      "Norway"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "subarctic",
+      "alpine"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "barren",
+      "glaciated",
+      "glacier_lake",
+      "lakes",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "Norway",
+      "Noorwegen",
+      "Norge",
+      "Scandinavia",
+      "Scandinavian Mountains",
+      "Jotunheimen",
+      "Galdhopiggen",
+      "Rondane",
+      "Dovrefjell",
+      "Besseggen"
+    ]
+  },
+  {
+    "name": "Western Fjords & Sunnmore Alps",
+    "region": "Norway",
+    "lat_min": 59.8,
+    "lat_max": 62.8,
+    "lon_min": 5.5,
+    "lon_max": 8.4,
+    "continent": "europe",
+    "countries": [
+      "Norway"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "subarctic"
+    ],
+    "elevation_class": "low",
+    "relief_type": "fjord_coastal",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "alpine_meadow",
+      "coastal",
+      "fjord",
+      "glaciated",
+      "glacier_lake",
+      "lakes",
+      "river_valley"
+    ],
+    "aliases": [
+      "Norway",
+      "Noorwegen",
+      "Norge",
+      "Scandinavia",
+      "Sunnmore",
+      "Romsdal",
+      "Geiranger",
+      "Hardanger",
+      "Trolltunga",
+      "Jostedalsbreen",
+      "Aurland"
+    ]
+  },
+  {
+    "name": "Lofoten & Lyngen Alps",
+    "region": "Norway",
+    "lat_min": 67.8,
+    "lat_max": 70.0,
+    "lon_min": 12.6,
+    "lon_max": 21.0,
+    "continent": "europe",
+    "countries": [
+      "Norway"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "subarctic",
+      "alpine"
+    ],
+    "elevation_class": "low",
+    "relief_type": "fjord_coastal",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "alpine_meadow",
+      "coastal",
+      "fjord",
+      "glaciated",
+      "glacier_lake",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "Norway",
+      "Noorwegen",
+      "Norge",
+      "Scandinavia",
+      "Lofoten",
+      "Lyngen",
+      "Senja",
+      "Tromso",
+      "Narvik"
+    ]
+  },
+  {
+    "name": "Swedish Lapland (Sarek / Kebnekaise)",
+    "region": "Sweden / Norway",
+    "lat_min": 66.8,
+    "lat_max": 68.6,
+    "lon_min": 16.5,
+    "lon_max": 19.6,
+    "continent": "europe",
+    "countries": [
+      "Sweden",
+      "Norway"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "subarctic",
+      "alpine"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "barren",
+      "glaciated",
+      "glacier_lake",
+      "lakes",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "Sweden",
+      "Norway",
+      "Zweden",
+      "Sverige",
+      "Noorwegen",
+      "Scandinavia",
+      "Sarek",
+      "Kebnekaise",
+      "Abisko",
+      "Kungsleden"
+    ]
+  },
+  {
+    "name": "Iceland Highlands & Westfjords",
+    "region": "Iceland",
+    "lat_min": 63.4,
+    "lat_max": 66.2,
+    "lon_min": -24.0,
+    "lon_max": -14.0,
+    "continent": "europe",
+    "countries": [
+      "Iceland"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "subarctic",
+      "alpine"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "volcanic",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "barren",
+      "coastal",
+      "fjord",
+      "glaciated",
+      "volcanic"
+    ],
+    "aliases": [
+      "Iceland",
+      "IJsland",
+      "Landmannalaugar",
+      "Vatnajokull",
+      "Kirkjufell",
+      "Westfjords",
+      "Kerlingarfjoll",
+      "Thorsmork"
+    ]
+  },
+  {
+    "name": "Canary Islands (Tenerife / La Palma / Gran Canaria)",
+    "region": "Spain",
+    "lat_min": 27.7,
+    "lat_max": 28.9,
+    "lon_min": -18.1,
+    "lon_max": -15.3,
+    "continent": "europe",
+    "countries": [
+      "Spain"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "arid",
+      "tropical"
+    ],
+    "elevation_class": "high",
+    "relief_type": "volcanic",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "barren",
+      "canyon",
+      "coastal",
+      "river_valley",
+      "volcanic"
+    ],
+    "aliases": [
+      "Spain",
+      "Spanje",
+      "Espana",
+      "Canarische Eilanden",
+      "Tenerife",
+      "Teide",
+      "La Palma",
+      "Caldera de Taburiente",
+      "Gran Canaria",
+      "Anaga"
+    ]
+  },
+  {
+    "name": "Madeira & Azores",
+    "region": "Portugal",
+    "lat_min": 32.6,
+    "lat_max": 33.1,
+    "lon_min": -17.3,
+    "lon_max": -16.6,
+    "continent": "europe",
+    "countries": [
+      "Portugal"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "tropical"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "volcanic",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "canyon",
+      "coastal",
+      "forested",
+      "river_valley",
+      "volcanic"
+    ],
+    "aliases": [
+      "Portugal",
+      "Madeira",
+      "Pico Ruivo",
+      "Pico do Arieiro",
+      "Funchal"
+    ]
+  },
+  {
+    "name": "Greater Caucasus (West / Elbrus / Svaneti)",
+    "region": "Georgia / Russia",
+    "lat_min": 42.6,
+    "lat_max": 43.8,
+    "lon_min": 40.5,
+    "lon_max": 43.6,
+    "continent": "europe",
+    "countries": [
+      "Georgia",
+      "Russia"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "alpine"
+    ],
+    "elevation_class": "extreme",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "alpine_meadow",
+      "forested",
+      "glaciated",
+      "glacier_lake",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "Georgia",
+      "Russia",
+      "Georgie",
+      "Rusland",
+      "Caucasus",
+      "Kaukasus",
+      "Elbrus",
+      "Svaneti",
+      "Ushba",
+      "Mestia",
+      "Bezengi",
+      "Asia"
+    ]
+  },
+  {
+    "name": "Greater Caucasus (Central & East / Kazbek)",
+    "region": "Georgia / Russia / Azerbaijan",
+    "lat_min": 41.2,
+    "lat_max": 43.1,
+    "lon_min": 43.5,
+    "lon_max": 48.2,
+    "continent": "europe",
+    "countries": [
+      "Georgia",
+      "Russia",
+      "Azerbaijan"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "alpine"
+    ],
+    "elevation_class": "extreme",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "alpine_meadow",
+      "canyon",
+      "glaciated",
+      "glacier_lake",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "Georgia",
+      "Russia",
+      "Azerbaijan",
+      "Georgie",
+      "Rusland",
+      "Azerbeidzjan",
+      "Caucasus",
+      "Kaukasus",
+      "Kazbek",
+      "Kazbegi",
+      "Stepantsminda",
+      "Tusheti",
+      "Dagestan",
+      "Bazarduzu",
+      "Asia"
+    ]
+  },
+  {
+    "name": "Lesser Caucasus & Armenian Highlands",
+    "region": "Armenia / Georgia / Turkey",
+    "lat_min": 39.2,
+    "lat_max": 41.5,
+    "lon_min": 42.5,
+    "lon_max": 46.6,
+    "continent": "asia",
+    "countries": [
+      "Armenia",
+      "Georgia",
+      "Turkey"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "arid",
+      "temperate"
+    ],
+    "elevation_class": "high",
+    "relief_type": "volcanic",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "alpine_meadow",
+      "barren",
+      "plateau",
+      "river_valley",
+      "volcanic"
+    ],
+    "aliases": [
+      "Armenia",
+      "Georgia",
+      "Turkey",
+      "Armenie",
+      "Georgie",
+      "Turkije",
+      "Caucasus",
+      "Ararat",
+      "Aragats",
+      "Sevan",
+      "Europe"
+    ]
+  },
+  {
+    "name": "Taurus Mountains",
+    "region": "Turkey",
+    "lat_min": 36.6,
+    "lat_max": 38.2,
+    "lon_min": 30.2,
+    "lon_max": 35.8,
+    "continent": "asia",
+    "countries": [
+      "Turkey"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "arid",
+      "temperate"
+    ],
+    "elevation_class": "high",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "barren",
+      "canyon",
+      "karst",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "Turkey",
+      "Turkije",
+      "Turkiye",
+      "Taurus",
+      "Aladaglar",
+      "Bolkar",
+      "Antalya",
+      "Lycian"
+    ]
+  },
+  {
+    "name": "Kackar / Pontic Mountains",
+    "region": "Turkey",
+    "lat_min": 40.4,
+    "lat_max": 41.3,
+    "lon_min": 39.8,
+    "lon_max": 42.0,
+    "continent": "asia",
+    "countries": [
+      "Turkey"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "alpine"
+    ],
+    "elevation_class": "high",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "alpine_meadow",
+      "forested",
+      "lakes",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "Turkey",
+      "Turkije",
+      "Turkiye",
+      "Kackar",
+      "Pontic",
+      "Rize",
+      "Trabzon",
+      "Artvin"
+    ]
+  },
+  {
+    "name": "Eastern Anatolian Highlands (Cilo / Nemrut)",
+    "region": "Turkey",
+    "lat_min": 37.2,
+    "lat_max": 39.4,
+    "lon_min": 41.5,
+    "lon_max": 44.5,
+    "continent": "asia",
+    "countries": [
+      "Turkey"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "arid",
+      "alpine"
+    ],
+    "elevation_class": "high",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "barren",
+      "snow_peaks",
+      "volcanic"
+    ],
+    "aliases": [
+      "Turkey",
+      "Turkije",
+      "Turkiye",
+      "Kurdistan",
+      "Hakkari",
+      "Cilo",
+      "Suphan",
+      "Lake Van"
+    ]
+  },
+  {
+    "name": "Mount Lebanon & Anti-Lebanon",
+    "region": "Lebanon / Syria",
+    "lat_min": 33.2,
+    "lat_max": 34.5,
+    "lon_min": 35.6,
+    "lon_max": 36.6,
+    "continent": "asia",
+    "countries": [
+      "Lebanon",
+      "Syria"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "arid",
+      "temperate"
+    ],
+    "elevation_class": "high",
+    "relief_type": "rolling_ridges",
+    "relief": [
+      "rolling_ridges"
+    ],
+    "features": [
+      "barren",
+      "karst",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "Lebanon",
+      "Syria",
+      "Libanon",
+      "Syrie",
+      "Mount Hermon",
+      "Qurnat as Sawda",
+      "Bekaa",
+      "Cedars"
+    ]
+  },
+  {
+    "name": "Hajar Mountains",
+    "region": "Oman / UAE",
+    "lat_min": 22.6,
+    "lat_max": 25.8,
+    "lon_min": 55.8,
+    "lon_max": 59.0,
+    "continent": "asia",
+    "countries": [
+      "Oman",
+      "United Arab Emirates"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "arid"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "plateau_canyon",
+    "relief": [
+      "steep_peaks",
+      "rolling_ridges"
+    ],
+    "features": [
+      "barren",
+      "canyon",
+      "plateau",
+      "river_valley"
+    ],
+    "aliases": [
+      "Oman",
+      "United Arab Emirates",
+      "UAE",
+      "Jebel Shams",
+      "Jebel Akhdar",
+      "Jebel Jais",
+      "Musandam",
+      "Arabia"
+    ]
+  },
+  {
+    "name": "Northern Zagros Mountains",
+    "region": "Iran / Iraq",
+    "lat_min": 33.5,
+    "lat_max": 36.8,
+    "lon_min": 44.5,
+    "lon_max": 48.8,
+    "continent": "asia",
+    "countries": [
+      "Iran",
+      "Iraq"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "arid"
+    ],
+    "elevation_class": "high",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "barren",
+      "canyon",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "Iran",
+      "Iraq",
+      "Zagros",
+      "Kurdistan",
+      "Kermanshah",
+      "Halgurd"
+    ]
+  },
+  {
+    "name": "Central & Southern Zagros Mountains",
+    "region": "Iran",
+    "lat_min": 29.8,
+    "lat_max": 33.6,
+    "lon_min": 48.2,
+    "lon_max": 52.8,
+    "continent": "asia",
+    "countries": [
+      "Iran"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "arid"
+    ],
+    "elevation_class": "high",
+    "relief_type": "rolling_ridges",
+    "relief": [
+      "rolling_ridges"
+    ],
+    "features": [
+      "barren",
+      "canyon",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "Iran",
+      "Zagros",
+      "Dena",
+      "Zard Kuh",
+      "Shiraz",
+      "Isfahan"
+    ]
+  },
+  {
+    "name": "Alborz Mountains",
+    "region": "Iran",
+    "lat_min": 35.6,
+    "lat_max": 36.8,
+    "lon_min": 49.5,
+    "lon_max": 54.0,
+    "continent": "asia",
+    "countries": [
+      "Iran"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "arid",
+      "alpine"
+    ],
+    "elevation_class": "extreme",
+    "relief_type": "volcanic",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "barren",
+      "river_valley",
+      "snow_peaks",
+      "volcanic"
+    ],
+    "aliases": [
+      "Iran",
+      "Alborz",
+      "Elburz",
+      "Damavand",
+      "Alam Kuh",
+      "Tehran",
+      "Tochal"
+    ]
+  },
+  {
+    "name": "Hindu Kush",
+    "region": "Afghanistan / Pakistan",
+    "lat_min": 34.8,
+    "lat_max": 37.0,
+    "lon_min": 69.0,
+    "lon_max": 73.6,
+    "continent": "asia",
+    "countries": [
+      "Afghanistan",
+      "Pakistan"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "arid",
+      "alpine"
+    ],
+    "elevation_class": "extreme",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "barren",
+      "canyon",
+      "glaciated",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "Afghanistan",
+      "Pakistan",
+      "Tirich Mir",
+      "Noshaq",
+      "Chitral",
+      "Panjshir",
+      "Wakhan",
+      "Central Asia"
+    ]
+  },
+  {
+    "name": "Pamir Mountains",
+    "region": "Tajikistan / Afghanistan / China",
+    "lat_min": 37.0,
+    "lat_max": 39.6,
+    "lon_min": 71.0,
+    "lon_max": 75.5,
+    "continent": "asia",
+    "countries": [
+      "Tajikistan",
+      "Afghanistan",
+      "China"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "arid",
+      "alpine"
+    ],
+    "elevation_class": "extreme",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "barren",
+      "glaciated",
+      "glacier_lake",
+      "plateau",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "Tajikistan",
+      "Afghanistan",
+      "China",
+      "Tadzjikistan",
+      "Pamir",
+      "Pamirs",
+      "Fann Mountains",
+      "Ismoil Somoni",
+      "Lenin Peak",
+      "Muztagh Ata",
+      "Central Asia"
+    ]
+  },
+  {
+    "name": "Western & Central Tian Shan",
+    "region": "Kyrgyzstan / Kazakhstan / Uzbekistan",
+    "lat_min": 40.8,
+    "lat_max": 43.2,
+    "lon_min": 70.0,
+    "lon_max": 76.5,
+    "continent": "asia",
+    "countries": [
+      "Kyrgyzstan",
+      "Kazakhstan",
+      "Uzbekistan"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "arid",
+      "alpine"
+    ],
+    "elevation_class": "high",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "alpine_meadow",
+      "barren",
+      "glaciated",
+      "glacier_lake",
+      "lakes",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "Kyrgyzstan",
+      "Kazakhstan",
+      "Uzbekistan",
+      "Kirgizie",
+      "Kazachstan",
+      "Oezbekistan",
+      "Tian Shan",
+      "Central Asia",
+      "Ala-Archa",
+      "Bishkek",
+      "Almaty",
+      "Issyk-Kul",
+      "Chimgan"
+    ]
+  },
+  {
+    "name": "Eastern Tian Shan (Khan Tengri / Bogda)",
+    "region": "Kyrgyzstan / Kazakhstan / China",
+    "lat_min": 41.5,
+    "lat_max": 44.0,
+    "lon_min": 76.5,
+    "lon_max": 84.5,
+    "continent": "asia",
+    "countries": [
+      "Kyrgyzstan",
+      "Kazakhstan",
+      "China"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "arid",
+      "alpine"
+    ],
+    "elevation_class": "extreme",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "alpine_meadow",
+      "barren",
+      "glaciated",
+      "glacier_lake",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "Kyrgyzstan",
+      "Kazakhstan",
+      "China",
+      "Kirgizie",
+      "Kazachstan",
+      "Tian Shan",
+      "Xinjiang",
+      "Karakol",
+      "Khan Tengri",
+      "Jengish Chokusu",
+      "Central Asia"
+    ]
+  },
+  {
+    "name": "Altai Mountains",
+    "region": "Russia / Mongolia / Kazakhstan / China",
+    "lat_min": 48.0,
+    "lat_max": 51.0,
+    "lon_min": 84.5,
+    "lon_max": 91.0,
+    "continent": "asia",
+    "countries": [
+      "Russia",
+      "Mongolia",
+      "Kazakhstan",
+      "China"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "arid",
+      "alpine",
+      "subarctic"
+    ],
+    "elevation_class": "high",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "alpine_meadow",
+      "forested",
+      "glaciated",
+      "glacier_lake",
+      "lakes",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "Russia",
+      "Mongolia",
+      "Kazakhstan",
+      "China",
+      "Rusland",
+      "Mongolie",
+      "Kazachstan",
+      "Altai",
+      "Belukha",
+      "Khuiten",
+      "Siberia",
+      "Central Asia"
+    ]
+  },
+  {
+    "name": "Sayan & Baikal Mountains",
+    "region": "Russia / Mongolia",
+    "lat_min": 51.2,
+    "lat_max": 54.5,
+    "lon_min": 97.0,
+    "lon_max": 109.5,
+    "continent": "asia",
+    "countries": [
+      "Russia",
+      "Mongolia"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "subarctic",
+      "temperate"
+    ],
+    "elevation_class": "high",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "forested",
+      "lakes",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "Russia",
+      "Mongolia",
+      "Rusland",
+      "Mongolie",
+      "Siberia",
+      "Sayan",
+      "Ergaki",
+      "Baikal",
+      "Barguzin"
+    ]
+  },
+  {
+    "name": "Karakoram",
+    "region": "Pakistan / India / China",
+    "lat_min": 34.8,
+    "lat_max": 36.7,
+    "lon_min": 74.0,
+    "lon_max": 77.5,
+    "continent": "asia",
+    "countries": [
+      "Pakistan",
+      "India",
+      "China"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "arid",
+      "alpine"
+    ],
+    "elevation_class": "extreme",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "barren",
+      "canyon",
+      "glaciated",
+      "glacier_lake",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "Pakistan",
+      "India",
+      "China",
+      "Karakoram",
+      "K2",
+      "Nanga Parbat",
+      "Hunza",
+      "Baltoro",
+      "Gilgit",
+      "Skardu",
+      "Concordia",
+      "Fairy Meadows"
+    ]
+  },
+  {
+    "name": "Western Himalayas (Ladakh / Zanskar / Himachal)",
+    "region": "India",
+    "lat_min": 31.6,
+    "lat_max": 34.6,
+    "lon_min": 75.5,
+    "lon_max": 79.0,
+    "continent": "asia",
+    "countries": [
+      "India"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "arid",
+      "alpine"
+    ],
+    "elevation_class": "extreme",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "barren",
+      "canyon",
+      "glaciated",
+      "glacier_lake",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "India",
+      "Himalaya",
+      "Himalayas",
+      "Ladakh",
+      "Leh",
+      "Zanskar",
+      "Himachal",
+      "Spiti",
+      "Kashmir",
+      "Manali",
+      "Dhauladhar"
+    ]
+  },
+  {
+    "name": "Garhwal & Kumaon Himalayas (Uttarakhand)",
+    "region": "India",
+    "lat_min": 29.8,
+    "lat_max": 31.6,
+    "lon_min": 77.8,
+    "lon_max": 81.0,
+    "continent": "asia",
+    "countries": [
+      "India"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "alpine"
+    ],
+    "elevation_class": "extreme",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "alpine_meadow",
+      "canyon",
+      "forested",
+      "glaciated",
+      "glacier_lake",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "India",
+      "Himalaya",
+      "Himalayas",
+      "Uttarakhand",
+      "Garhwal",
+      "Nanda Devi",
+      "Kedarnath",
+      "Gangotri",
+      "Badrinath"
+    ]
+  },
+  {
+    "name": "Western Nepal Himalayas (Dolpo / Dhaulagiri)",
+    "region": "Nepal",
+    "lat_min": 28.2,
+    "lat_max": 30.2,
+    "lon_min": 80.8,
+    "lon_max": 83.6,
+    "continent": "asia",
+    "countries": [
+      "Nepal"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "arid",
+      "alpine"
+    ],
+    "elevation_class": "extreme",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "barren",
+      "canyon",
+      "glaciated",
+      "glacier_lake",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "Nepal",
+      "Himalaya",
+      "Himalayas",
+      "Dolpo",
+      "Dhaulagiri",
+      "Api",
+      "Saipal",
+      "Mustang"
+    ]
+  },
+  {
+    "name": "Central Himalayas (Annapurna / Everest / Langtang)",
+    "region": "Nepal / China",
+    "lat_min": 27.5,
+    "lat_max": 29.2,
+    "lon_min": 83.4,
+    "lon_max": 87.5,
+    "continent": "asia",
+    "countries": [
+      "Nepal",
+      "China"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "alpine"
+    ],
+    "elevation_class": "extreme",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "alpine_meadow",
+      "canyon",
+      "forested",
+      "glaciated",
+      "glacier_lake",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "Nepal",
+      "China",
+      "Himalaya",
+      "Himalayas",
+      "Tibet",
+      "Everest",
+      "Annapurna",
+      "Manaslu",
+      "Langtang",
+      "Khumbu",
+      "Pokhara",
+      "Ama Dablam"
+    ]
+  },
+  {
+    "name": "Eastern Himalayas (Sikkim / Bhutan / Kangchenjunga)",
+    "region": "India / Bhutan / Nepal",
+    "lat_min": 27.0,
+    "lat_max": 28.4,
+    "lon_min": 87.6,
+    "lon_max": 92.2,
+    "continent": "asia",
+    "countries": [
+      "India",
+      "Bhutan",
+      "Nepal"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "alpine"
+    ],
+    "elevation_class": "extreme",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "alpine_meadow",
+      "canyon",
+      "forested",
+      "glaciated",
+      "glacier_lake",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "India",
+      "Bhutan",
+      "Nepal",
+      "Himalaya",
+      "Himalayas",
+      "Sikkim",
+      "Darjeeling",
+      "Kangchenjunga",
+      "Gangkhar Puensum",
+      "Arunachal"
+    ]
+  },
+  {
+    "name": "Qilian Mountains (Gansu / Qinghai)",
+    "region": "China",
+    "lat_min": 36.8,
+    "lat_max": 39.6,
+    "lon_min": 95.5,
+    "lon_max": 103.0,
+    "continent": "asia",
+    "countries": [
+      "China"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "arid",
+      "alpine"
+    ],
+    "elevation_class": "extreme",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "barren",
+      "glaciated",
+      "plateau",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "China",
+      "Qilian",
+      "Qinghai",
+      "Gansu",
+      "Tibetan Plateau"
+    ]
+  },
+  {
+    "name": "Western Kunlun & Muztagh",
+    "region": "China",
+    "lat_min": 35.6,
+    "lat_max": 38.0,
+    "lon_min": 75.5,
+    "lon_max": 82.0,
+    "continent": "asia",
+    "countries": [
+      "China"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "arid",
+      "alpine"
+    ],
+    "elevation_class": "extreme",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "barren",
+      "glaciated",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "China",
+      "Kunlun",
+      "Xinjiang",
+      "Tibet",
+      "Kongur",
+      "Muztagh"
+    ]
+  },
+  {
+    "name": "Hengduan & Sichuan Alps (Gongga / Siguniang)",
+    "region": "China",
+    "lat_min": 29.0,
+    "lat_max": 31.8,
+    "lon_min": 99.4,
+    "lon_max": 103.5,
+    "continent": "asia",
+    "countries": [
+      "China"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "alpine"
+    ],
+    "elevation_class": "extreme",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "alpine_meadow",
+      "canyon",
+      "forested",
+      "glaciated",
+      "glacier_lake",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "China",
+      "Sichuan",
+      "Hengduan",
+      "Tibet",
+      "Gongga",
+      "Minya Konka",
+      "Siguniang",
+      "Daocheng",
+      "Yading",
+      "Jiuzhaigou"
+    ]
+  },
+  {
+    "name": "Yunnan Alps (Meili / Jade Dragon)",
+    "region": "China",
+    "lat_min": 26.8,
+    "lat_max": 29.0,
+    "lon_min": 98.4,
+    "lon_max": 100.8,
+    "continent": "asia",
+    "countries": [
+      "China"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "alpine"
+    ],
+    "elevation_class": "extreme",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "alpine_meadow",
+      "canyon",
+      "forested",
+      "glaciated",
+      "glacier_lake",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "China",
+      "Yunnan",
+      "Hengduan",
+      "Meili",
+      "Kawagarbo",
+      "Jade Dragon",
+      "Yulong",
+      "Lijiang",
+      "Shangri-La",
+      "Tiger Leaping Gorge"
+    ]
+  },
+  {
+    "name": "Qinling & Huashan Mountains",
+    "region": "China",
+    "lat_min": 33.4,
+    "lat_max": 34.6,
+    "lon_min": 107.0,
+    "lon_max": 110.5,
+    "continent": "asia",
+    "countries": [
+      "China"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "temperate"
+    ],
+    "elevation_class": "high",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "canyon",
+      "forested",
+      "river_valley"
+    ],
+    "aliases": [
+      "China",
+      "Shaanxi",
+      "Xi'an",
+      "Huashan",
+      "Taibai",
+      "Qinling"
+    ]
+  },
+  {
+    "name": "Changbai / Paektu Mountains",
+    "region": "China / North Korea",
+    "lat_min": 41.4,
+    "lat_max": 42.5,
+    "lon_min": 127.4,
+    "lon_max": 128.8,
+    "continent": "asia",
+    "countries": [
+      "China",
+      "North Korea"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "subarctic"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "volcanic",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "forested",
+      "lakes",
+      "snow_peaks",
+      "volcanic"
+    ],
+    "aliases": [
+      "China",
+      "North Korea",
+      "Changbai",
+      "Paektu",
+      "Baekdu",
+      "Jilin",
+      "Heaven Lake"
+    ]
+  },
+  {
+    "name": "Northern Western Ghats (Sahyadri)",
+    "region": "India",
+    "lat_min": 15.0,
+    "lat_max": 19.6,
+    "lon_min": 73.2,
+    "lon_max": 74.6,
+    "continent": "asia",
+    "countries": [
+      "India"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "tropical"
+    ],
+    "elevation_class": "low",
+    "relief_type": "plateau_canyon",
+    "relief": [
+      "steep_peaks",
+      "rolling_ridges"
+    ],
+    "features": [
+      "canyon",
+      "forested",
+      "plateau",
+      "river_valley"
+    ],
+    "aliases": [
+      "India",
+      "Western Ghats",
+      "Sahyadri",
+      "Maharashtra",
+      "Pune",
+      "Lonavala",
+      "Mahabaleshwar",
+      "Goa"
+    ]
+  },
+  {
+    "name": "Southern Western Ghats (Nilgiris / Munnar)",
+    "region": "India",
+    "lat_min": 9.6,
+    "lat_max": 13.5,
+    "lon_min": 75.2,
+    "lon_max": 77.6,
+    "continent": "asia",
+    "countries": [
+      "India"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "tropical"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "rolling_ridges",
+    "relief": [
+      "rolling_ridges"
+    ],
+    "features": [
+      "canyon",
+      "forested",
+      "plateau",
+      "river_valley"
+    ],
+    "aliases": [
+      "India",
+      "Western Ghats",
+      "Nilgiris",
+      "Munnar",
+      "Kerala",
+      "Karnataka",
+      "Ooty",
+      "Anamudi",
+      "Coorg"
+    ]
+  },
+  {
+    "name": "Sri Lanka Central Highlands",
+    "region": "Sri Lanka",
+    "lat_min": 6.6,
+    "lat_max": 7.5,
+    "lon_min": 80.3,
+    "lon_max": 81.1,
+    "continent": "asia",
+    "countries": [
+      "Sri Lanka"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "tropical"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "rolling_ridges",
+    "relief": [
+      "rolling_ridges"
+    ],
+    "features": [
+      "forested",
+      "plateau"
+    ],
+    "aliases": [
+      "Sri Lanka",
+      "Ella",
+      "Nuwara Eliya",
+      "Adam's Peak",
+      "Knuckles",
+      "Horton Plains"
+    ]
+  },
+  {
+    "name": "Hoang Lien Son (Fansipan)",
+    "region": "Vietnam",
+    "lat_min": 22.0,
+    "lat_max": 22.8,
+    "lon_min": 103.4,
+    "lon_max": 104.3,
+    "continent": "asia",
+    "countries": [
+      "Vietnam"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "tropical",
+      "temperate"
+    ],
+    "elevation_class": "high",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "canyon",
+      "forested",
+      "river_valley"
+    ],
+    "aliases": [
+      "Vietnam",
+      "Sapa",
+      "Sa Pa",
+      "Fansipan",
+      "Lao Cai",
+      "Tonkin"
+    ]
+  },
+  {
+    "name": "Northern & Central Japanese Alps (Hida / Kiso)",
+    "region": "Japan",
+    "lat_min": 35.6,
+    "lat_max": 36.9,
+    "lon_min": 137.3,
+    "lon_max": 138.2,
+    "continent": "asia",
+    "countries": [
+      "Japan"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "alpine"
+    ],
+    "elevation_class": "high",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "alpine_meadow",
+      "forested",
+      "river_valley",
+      "snow_peaks",
+      "volcanic"
+    ],
+    "aliases": [
+      "Japan",
+      "Nippon",
+      "Japanese Alps",
+      "Hida",
+      "Kiso",
+      "Nagano",
+      "Toyama",
+      "Kamikochi",
+      "Tateyama",
+      "Yarigatake",
+      "Hotaka",
+      "Hakuba"
+    ]
+  },
+  {
+    "name": "Southern Japanese Alps & Mount Fuji",
+    "region": "Japan",
+    "lat_min": 35.1,
+    "lat_max": 35.9,
+    "lon_min": 138.0,
+    "lon_max": 139.2,
+    "continent": "asia",
+    "countries": [
+      "Japan"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "alpine"
+    ],
+    "elevation_class": "high",
+    "relief_type": "volcanic",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "alpine_meadow",
+      "forested",
+      "glacier_lake",
+      "lakes",
+      "river_valley",
+      "snow_peaks",
+      "volcanic"
+    ],
+    "aliases": [
+      "Japan",
+      "Nippon",
+      "Japanese Alps",
+      "Akaishi",
+      "Fuji",
+      "Mount Fuji",
+      "Fujisan",
+      "Yamanashi",
+      "Shizuoka",
+      "Kita-dake",
+      "Hakone"
+    ]
+  },
+  {
+    "name": "Hokkaido Mountains (Daisetsuzan / Rishiri)",
+    "region": "Japan",
+    "lat_min": 42.5,
+    "lat_max": 45.3,
+    "lon_min": 140.4,
+    "lon_max": 145.3,
+    "continent": "asia",
+    "countries": [
+      "Japan"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "subarctic"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "volcanic",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "forested",
+      "lakes",
+      "snow_peaks",
+      "volcanic"
+    ],
+    "aliases": [
+      "Japan",
+      "Nippon",
+      "Hokkaido",
+      "Daisetsuzan",
+      "Asahidake",
+      "Yotei",
+      "Niseko",
+      "Shiretoko",
+      "Rishiri"
+    ]
+  },
+  {
+    "name": "Taebaek & Seoraksan Mountains",
+    "region": "South Korea",
+    "lat_min": 36.8,
+    "lat_max": 38.4,
+    "lon_min": 128.0,
+    "lon_max": 129.2,
+    "continent": "asia",
+    "countries": [
+      "South Korea"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "temperate"
+    ],
+    "elevation_class": "low",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "coastal",
+      "forested"
+    ],
+    "aliases": [
+      "South Korea",
+      "Korea",
+      "Zuid-Korea",
+      "Seoraksan",
+      "Gangwon",
+      "Taebaek",
+      "Odaesan"
+    ]
+  },
+  {
+    "name": "Central Mountain Range (Yushan / Taroko)",
+    "region": "Taiwan",
+    "lat_min": 22.8,
+    "lat_max": 24.8,
+    "lon_min": 120.7,
+    "lon_max": 121.7,
+    "continent": "asia",
+    "countries": [
+      "Taiwan"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "tropical",
+      "temperate"
+    ],
+    "elevation_class": "high",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "canyon",
+      "coastal",
+      "forested",
+      "river_valley"
+    ],
+    "aliases": [
+      "Taiwan",
+      "Yushan",
+      "Jade Mountain",
+      "Taroko",
+      "Hehuanshan",
+      "Xueshan",
+      "Alishan"
+    ]
+  },
+  {
+    "name": "Cordillera Central (Luzon)",
+    "region": "Philippines",
+    "lat_min": 16.0,
+    "lat_max": 18.2,
+    "lon_min": 120.4,
+    "lon_max": 121.5,
+    "continent": "asia",
+    "countries": [
+      "Philippines"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "tropical"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "rolling_ridges",
+    "relief": [
+      "rolling_ridges"
+    ],
+    "features": [
+      "canyon",
+      "forested",
+      "river_valley"
+    ],
+    "aliases": [
+      "Philippines",
+      "Filippijnen",
+      "Luzon",
+      "Baguio",
+      "Sagada",
+      "Banaue",
+      "Mount Pulag"
+    ]
+  },
+  {
+    "name": "Crocker Range (Mount Kinabalu)",
+    "region": "Malaysia",
+    "lat_min": 5.4,
+    "lat_max": 6.4,
+    "lon_min": 116.0,
+    "lon_max": 116.9,
+    "continent": "asia",
+    "countries": [
+      "Malaysia"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "tropical"
+    ],
+    "elevation_class": "high",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "barren",
+      "forested"
+    ],
+    "aliases": [
+      "Malaysia",
+      "Maleisie",
+      "Borneo",
+      "Sabah",
+      "Kinabalu",
+      "Mount Kinabalu"
+    ]
+  },
+  {
+    "name": "Northern Barisan Mountains (Lake Toba / Leuser)",
+    "region": "Indonesia",
+    "lat_min": 1.2,
+    "lat_max": 4.6,
+    "lon_min": 96.5,
+    "lon_max": 99.6,
+    "continent": "asia",
+    "countries": [
+      "Indonesia"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "tropical"
+    ],
+    "elevation_class": "high",
+    "relief_type": "volcanic",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "forested",
+      "lakes",
+      "volcanic"
+    ],
+    "aliases": [
+      "Indonesia",
+      "Indonesie",
+      "Sumatra",
+      "Barisan",
+      "Toba",
+      "Sinabung",
+      "Leuser",
+      "Aceh",
+      "Medan"
+    ]
+  },
+  {
+    "name": "Southern Barisan Mountains (Kerinci / Bukittinggi)",
+    "region": "Indonesia",
+    "lat_min": -3.5,
+    "lat_max": 0.5,
+    "lon_min": 99.6,
+    "lon_max": 103.5,
+    "continent": "asia",
+    "countries": [
+      "Indonesia"
+    ],
+    "hemisphere": "south",
+    "climate": [
+      "tropical"
+    ],
+    "elevation_class": "high",
+    "relief_type": "volcanic",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "forested",
+      "lakes",
+      "volcanic"
+    ],
+    "aliases": [
+      "Indonesia",
+      "Indonesie",
+      "Sumatra",
+      "Barisan",
+      "Kerinci",
+      "Marapi",
+      "Padang",
+      "Bukittinggi"
+    ]
+  },
+  {
+    "name": "Java Volcanoes (Bromo / Semeru / Merapi)",
+    "region": "Indonesia",
+    "lat_min": -8.5,
+    "lat_max": -6.7,
+    "lon_min": 106.8,
+    "lon_max": 114.5,
+    "continent": "asia",
+    "countries": [
+      "Indonesia"
+    ],
+    "hemisphere": "south",
+    "climate": [
+      "tropical"
+    ],
+    "elevation_class": "high",
+    "relief_type": "volcanic",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "canyon",
+      "forested",
+      "river_valley",
+      "volcanic"
+    ],
+    "aliases": [
+      "Indonesia",
+      "Indonesie",
+      "Java",
+      "Bromo",
+      "Semeru",
+      "Ijen",
+      "Merapi",
+      "Dieng",
+      "Bandung"
+    ]
+  },
+  {
+    "name": "Bali & Lombok Volcanoes (Agung / Rinjani)",
+    "region": "Indonesia",
+    "lat_min": -8.9,
+    "lat_max": -8.1,
+    "lon_min": 114.9,
+    "lon_max": 116.8,
+    "continent": "asia",
+    "countries": [
+      "Indonesia"
+    ],
+    "hemisphere": "south",
+    "climate": [
+      "tropical"
+    ],
+    "elevation_class": "high",
+    "relief_type": "volcanic",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "coastal",
+      "forested",
+      "lakes",
+      "volcanic"
+    ],
+    "aliases": [
+      "Indonesia",
+      "Indonesie",
+      "Bali",
+      "Lombok",
+      "Rinjani",
+      "Agung",
+      "Batur"
+    ]
+  },
+  {
+    "name": "Sudirman & Jayawijaya Range (Papua)",
+    "region": "Indonesia",
+    "lat_min": -4.6,
+    "lat_max": -3.5,
+    "lon_min": 136.5,
+    "lon_max": 140.8,
+    "continent": "asia",
+    "countries": [
+      "Indonesia"
+    ],
+    "hemisphere": "south",
+    "climate": [
+      "tropical",
+      "alpine"
+    ],
+    "elevation_class": "extreme",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "forested",
+      "glaciated",
+      "karst"
+    ],
+    "aliases": [
+      "Indonesia",
+      "Indonesie",
+      "Papua",
+      "New Guinea",
+      "Puncak Jaya",
+      "Carstensz",
+      "Baliem"
+    ]
+  },
+  {
+    "name": "Kamchatka Volcanoes",
+    "region": "Russia",
+    "lat_min": 51.4,
+    "lat_max": 56.6,
+    "lon_min": 156.8,
+    "lon_max": 162.0,
+    "continent": "asia",
+    "countries": [
+      "Russia"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "subarctic",
+      "alpine"
+    ],
+    "elevation_class": "high",
+    "relief_type": "volcanic",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "coastal",
+      "glaciated",
+      "snow_peaks",
+      "volcanic"
+    ],
+    "aliases": [
+      "Russia",
+      "Rusland",
+      "Kamchatka",
+      "Klyuchevskaya",
+      "Koryaksky",
+      "Avachinsky",
+      "Tolbachik"
+    ]
+  },
+  {
+    "name": "Alaska Range (Denali)",
+    "region": "USA",
+    "lat_min": 62.2,
+    "lat_max": 63.9,
+    "lon_min": -153.0,
+    "lon_max": -145.5,
+    "continent": "north_america",
+    "countries": [
+      "USA"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "subarctic",
+      "alpine"
+    ],
+    "elevation_class": "extreme",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "barren",
+      "glaciated",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "USA",
+      "United States",
+      "US",
+      "America",
+      "Verenigde Staten",
+      "Alaska",
+      "Denali",
+      "McKinley",
+      "Foraker"
+    ]
+  },
+  {
+    "name": "Chugach & Kenai Mountains",
+    "region": "USA",
+    "lat_min": 59.5,
+    "lat_max": 61.6,
+    "lon_min": -151.5,
+    "lon_max": -144.0,
+    "continent": "north_america",
+    "countries": [
+      "USA"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "subarctic",
+      "alpine"
+    ],
+    "elevation_class": "high",
+    "relief_type": "fjord_coastal",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "coastal",
+      "fjord",
+      "glaciated",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "USA",
+      "United States",
+      "US",
+      "Alaska",
+      "Chugach",
+      "Kenai",
+      "Anchorage",
+      "Valdez",
+      "Seward"
+    ]
+  },
+  {
+    "name": "Wrangell-St. Elias Mountains",
+    "region": "USA / Canada",
+    "lat_min": 59.5,
+    "lat_max": 62.4,
+    "lon_min": -145.0,
+    "lon_max": -138.0,
+    "continent": "north_america",
+    "countries": [
+      "USA",
+      "Canada"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "subarctic",
+      "alpine"
+    ],
+    "elevation_class": "extreme",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "glaciated",
+      "glacier_lake",
+      "river_valley",
+      "snow_peaks",
+      "volcanic"
+    ],
+    "aliases": [
+      "USA",
+      "Canada",
+      "United States",
+      "US",
+      "Alaska",
+      "Yukon",
+      "Mount Logan",
+      "St Elias",
+      "Kluane",
+      "Wrangell"
+    ]
+  },
+  {
+    "name": "Brooks Range",
+    "region": "USA",
+    "lat_min": 67.2,
+    "lat_max": 69.2,
+    "lon_min": -156.0,
+    "lon_max": -143.0,
+    "continent": "north_america",
+    "countries": [
+      "USA"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "subarctic",
+      "alpine"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "barren",
+      "canyon",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "USA",
+      "United States",
+      "US",
+      "Alaska",
+      "Gates of the Arctic",
+      "Arrigetch"
+    ]
+  },
+  {
+    "name": "Coast Mountains (Whistler / Waddington)",
+    "region": "Canada",
+    "lat_min": 49.4,
+    "lat_max": 52.0,
+    "lon_min": -126.5,
+    "lon_max": -122.0,
+    "continent": "north_america",
+    "countries": [
+      "Canada"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "alpine"
+    ],
+    "elevation_class": "high",
+    "relief_type": "fjord_coastal",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "coastal",
+      "fjord",
+      "forested",
+      "glaciated",
+      "glacier_lake",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "Canada",
+      "British Columbia",
+      "BC",
+      "Whistler",
+      "Garibaldi",
+      "Squamish",
+      "Waddington",
+      "Vancouver"
+    ]
+  },
+  {
+    "name": "Canadian Rockies (Banff / Jasper)",
+    "region": "Canada",
+    "lat_min": 50.5,
+    "lat_max": 53.3,
+    "lon_min": -118.8,
+    "lon_max": -114.8,
+    "continent": "north_america",
+    "countries": [
+      "Canada"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "alpine"
+    ],
+    "elevation_class": "high",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "alpine_meadow",
+      "forested",
+      "glaciated",
+      "glacier_lake",
+      "lakes",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "Canada",
+      "Rockies",
+      "Rocky Mountains",
+      "Banff",
+      "Jasper",
+      "Lake Louise",
+      "Moraine Lake",
+      "Yoho",
+      "Kananaskis",
+      "Alberta",
+      "British Columbia"
+    ]
+  },
+  {
+    "name": "Columbia Mountains (Purcells / Selkirks / Bugaboos)",
+    "region": "Canada",
+    "lat_min": 49.5,
+    "lat_max": 52.0,
+    "lon_min": -118.6,
+    "lon_max": -115.8,
+    "continent": "north_america",
+    "countries": [
+      "Canada"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "alpine"
+    ],
+    "elevation_class": "high",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "forested",
+      "glaciated",
+      "glacier_lake",
+      "lakes",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "Canada",
+      "British Columbia",
+      "BC",
+      "Bugaboos",
+      "Selkirk",
+      "Purcell",
+      "Revelstoke",
+      "Kootenay"
+    ]
+  },
+  {
+    "name": "Northern US Rockies (Glacier / Sawtooth / Bitterroot)",
+    "region": "USA",
+    "lat_min": 43.6,
+    "lat_max": 49.0,
+    "lon_min": -115.5,
+    "lon_max": -112.5,
+    "continent": "north_america",
+    "countries": [
+      "USA"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "alpine"
+    ],
+    "elevation_class": "high",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "alpine_meadow",
+      "forested",
+      "glaciated",
+      "glacier_lake",
+      "lakes",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "USA",
+      "United States",
+      "US",
+      "Rockies",
+      "Rocky Mountains",
+      "Montana",
+      "Idaho",
+      "Glacier National Park",
+      "Sawtooth",
+      "Bitterroot"
+    ]
+  },
+  {
+    "name": "Middle US Rockies (Tetons / Wind River / Absaroka)",
+    "region": "USA",
+    "lat_min": 42.4,
+    "lat_max": 45.3,
+    "lon_min": -111.6,
+    "lon_max": -108.5,
+    "continent": "north_america",
+    "countries": [
+      "USA"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "alpine",
+      "arid"
+    ],
+    "elevation_class": "high",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "alpine_meadow",
+      "forested",
+      "glaciated",
+      "glacier_lake",
+      "lakes",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "USA",
+      "United States",
+      "US",
+      "America",
+      "Verenigde Staten",
+      "Rockies",
+      "Rocky Mountains",
+      "Wyoming",
+      "Teton",
+      "Tetons",
+      "Grand Teton",
+      "Jackson Hole",
+      "Yellowstone",
+      "Wind River",
+      "Absaroka",
+      "Beartooth"
+    ]
+  },
+  {
+    "name": "Wasatch & Uinta Mountains",
+    "region": "USA",
+    "lat_min": 39.8,
+    "lat_max": 41.5,
+    "lon_min": -112.1,
+    "lon_max": -109.6,
+    "continent": "north_america",
+    "countries": [
+      "USA"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "arid",
+      "alpine"
+    ],
+    "elevation_class": "high",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "alpine_meadow",
+      "barren",
+      "canyon",
+      "lakes",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "USA",
+      "United States",
+      "US",
+      "Utah",
+      "Wasatch",
+      "Uinta",
+      "Salt Lake",
+      "Rockies",
+      "Timpanogos"
+    ]
+  },
+  {
+    "name": "Southern US Rockies (Colorado Front / Sawatch)",
+    "region": "USA",
+    "lat_min": 38.4,
+    "lat_max": 40.6,
+    "lon_min": -107.2,
+    "lon_max": -105.2,
+    "continent": "north_america",
+    "countries": [
+      "USA"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "arid",
+      "temperate",
+      "alpine"
+    ],
+    "elevation_class": "high",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "alpine_meadow",
+      "barren",
+      "forested",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "USA",
+      "United States",
+      "US",
+      "America",
+      "Verenigde Staten",
+      "Colorado",
+      "Rockies",
+      "Rocky Mountains",
+      "Rocky Mountain National Park",
+      "Aspen",
+      "Maroon Bells",
+      "Elbert",
+      "Longs Peak",
+      "Pikes Peak"
+    ]
+  },
+  {
+    "name": "San Juan Mountains (Colorado)",
+    "region": "USA",
+    "lat_min": 37.2,
+    "lat_max": 38.5,
+    "lon_min": -108.3,
+    "lon_max": -106.4,
+    "continent": "north_america",
+    "countries": [
+      "USA"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "arid",
+      "alpine"
+    ],
+    "elevation_class": "high",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "alpine_meadow",
+      "barren",
+      "forested",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "USA",
+      "United States",
+      "US",
+      "Colorado",
+      "Rockies",
+      "Rocky Mountains",
+      "San Juan",
+      "Telluride",
+      "Ouray",
+      "Silverton"
+    ]
+  },
+  {
+    "name": "Sangre de Cristo Mountains",
+    "region": "USA",
+    "lat_min": 35.6,
+    "lat_max": 38.4,
+    "lon_min": -106.0,
+    "lon_max": -104.9,
+    "continent": "north_america",
+    "countries": [
+      "USA"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "arid",
+      "alpine"
+    ],
+    "elevation_class": "high",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "alpine_meadow",
+      "barren",
+      "forested",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "USA",
+      "United States",
+      "US",
+      "Colorado",
+      "New Mexico",
+      "Rockies",
+      "Taos",
+      "Blanca Peak"
+    ]
+  },
+  {
+    "name": "North Cascades & Olympic Mountains",
+    "region": "USA",
+    "lat_min": 46.7,
+    "lat_max": 49.0,
+    "lon_min": -124.2,
+    "lon_max": -120.2,
+    "continent": "north_america",
+    "countries": [
+      "USA"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "alpine"
+    ],
+    "elevation_class": "high",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "alpine_meadow",
+      "forested",
+      "glaciated",
+      "glacier_lake",
+      "river_valley",
+      "snow_peaks",
+      "volcanic"
+    ],
+    "aliases": [
+      "USA",
+      "United States",
+      "US",
+      "Washington",
+      "Cascades",
+      "Cascade Range",
+      "North Cascades",
+      "Mount Rainier",
+      "Mount Baker",
+      "Olympic",
+      "Shuksan"
+    ]
+  },
+  {
+    "name": "Central & South Cascades (Oregon / Shasta)",
+    "region": "USA",
+    "lat_min": 40.3,
+    "lat_max": 46.5,
+    "lon_min": -122.7,
+    "lon_max": -121.0,
+    "continent": "north_america",
+    "countries": [
+      "USA"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "alpine"
+    ],
+    "elevation_class": "high",
+    "relief_type": "volcanic",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "alpine_meadow",
+      "forested",
+      "glaciated",
+      "glacier_lake",
+      "lakes",
+      "river_valley",
+      "snow_peaks",
+      "volcanic"
+    ],
+    "aliases": [
+      "USA",
+      "United States",
+      "US",
+      "Oregon",
+      "Washington",
+      "California",
+      "Cascades",
+      "Cascade Range",
+      "Mount Hood",
+      "Crater Lake",
+      "Three Sisters",
+      "Mount Shasta",
+      "Mount St Helens",
+      "Mount Adams"
+    ]
+  },
+  {
+    "name": "Sierra Nevada (USA)",
+    "region": "USA",
+    "lat_min": 36.0,
+    "lat_max": 39.4,
+    "lon_min": -120.6,
+    "lon_max": -117.8,
+    "continent": "north_america",
+    "countries": [
+      "USA"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "arid",
+      "temperate",
+      "alpine"
+    ],
+    "elevation_class": "high",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "barren",
+      "canyon",
+      "forested",
+      "glacier_lake",
+      "lakes",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "USA",
+      "United States",
+      "US",
+      "America",
+      "California",
+      "Yosemite",
+      "Whitney",
+      "Tahoe",
+      "Mammoth",
+      "Sequoia",
+      "Eastern Sierra"
+    ]
+  },
+  {
+    "name": "Colorado Plateau & Grand Canyon",
+    "region": "USA",
+    "lat_min": 35.8,
+    "lat_max": 38.9,
+    "lon_min": -113.5,
+    "lon_max": -109.0,
+    "continent": "north_america",
+    "countries": [
+      "USA"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "arid"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "plateau_canyon",
+    "relief": [
+      "steep_peaks",
+      "rolling_ridges"
+    ],
+    "features": [
+      "barren",
+      "canyon",
+      "plateau",
+      "river_valley"
+    ],
+    "aliases": [
+      "USA",
+      "United States",
+      "US",
+      "Utah",
+      "Arizona",
+      "Grand Canyon",
+      "Zion",
+      "Bryce",
+      "Moab",
+      "Monument Valley",
+      "Sedona"
+    ]
+  },
+  {
+    "name": "Great Basin & Death Valley Ranges",
+    "region": "USA",
+    "lat_min": 35.8,
+    "lat_max": 39.2,
+    "lon_min": -117.8,
+    "lon_max": -114.0,
+    "continent": "north_america",
+    "countries": [
+      "USA"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "arid"
+    ],
+    "elevation_class": "high",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "barren",
+      "canyon",
+      "river_valley"
+    ],
+    "aliases": [
+      "USA",
+      "United States",
+      "US",
+      "Nevada",
+      "California",
+      "Death Valley",
+      "White Mountains",
+      "Wheeler Peak",
+      "Ruby Mountains"
+    ]
+  },
+  {
+    "name": "Southern Appalachians (Blue Ridge / Great Smokies)",
+    "region": "USA",
+    "lat_min": 34.8,
+    "lat_max": 38.6,
+    "lon_min": -84.2,
+    "lon_max": -78.4,
+    "continent": "north_america",
+    "countries": [
+      "USA"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "temperate"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "rolling_ridges",
+    "relief": [
+      "rolling_ridges"
+    ],
+    "features": [
+      "alpine_meadow",
+      "forested",
+      "river_valley"
+    ],
+    "aliases": [
+      "USA",
+      "United States",
+      "US",
+      "Appalachians",
+      "Appalachian",
+      "Blue Ridge",
+      "Smoky Mountains",
+      "Great Smoky",
+      "Shenandoah",
+      "North Carolina",
+      "Virginia",
+      "Tennessee"
+    ]
+  },
+  {
+    "name": "Northern Appalachians (White Mountains / Adirondacks)",
+    "region": "USA",
+    "lat_min": 43.4,
+    "lat_max": 45.4,
+    "lon_min": -74.6,
+    "lon_max": -70.6,
+    "continent": "north_america",
+    "countries": [
+      "USA"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "temperate"
+    ],
+    "elevation_class": "low",
+    "relief_type": "rolling_ridges",
+    "relief": [
+      "rolling_ridges"
+    ],
+    "features": [
+      "alpine_meadow",
+      "forested",
+      "lakes",
+      "river_valley"
+    ],
+    "aliases": [
+      "USA",
+      "United States",
+      "US",
+      "Appalachians",
+      "White Mountains",
+      "Adirondacks",
+      "Green Mountains",
+      "Mount Washington",
+      "New Hampshire",
+      "Vermont",
+      "New York",
+      "Maine"
+    ]
+  },
+  {
+    "name": "Sierra Madre Occidental (Copper Canyon)",
+    "region": "Mexico",
+    "lat_min": 24.0,
+    "lat_max": 29.5,
+    "lon_min": -109.0,
+    "lon_max": -105.5,
+    "continent": "north_america",
+    "countries": [
+      "Mexico"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "arid",
+      "temperate"
+    ],
+    "elevation_class": "high",
+    "relief_type": "plateau_canyon",
+    "relief": [
+      "steep_peaks",
+      "rolling_ridges"
+    ],
+    "features": [
+      "alpine_meadow",
+      "canyon",
+      "forested",
+      "plateau",
+      "river_valley"
+    ],
+    "aliases": [
+      "Mexico",
+      "Sierra Madre",
+      "Chihuahua",
+      "Copper Canyon",
+      "Barrancas del Cobre",
+      "Durango"
+    ]
+  },
+  {
+    "name": "Sierra Madre Oriental",
+    "region": "Mexico",
+    "lat_min": 21.0,
+    "lat_max": 26.2,
+    "lon_min": -101.2,
+    "lon_max": -98.2,
+    "continent": "north_america",
+    "countries": [
+      "Mexico"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "arid",
+      "temperate"
+    ],
+    "elevation_class": "high",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "alpine_meadow",
+      "canyon",
+      "forested",
+      "karst",
+      "river_valley"
+    ],
+    "aliases": [
+      "Mexico",
+      "Sierra Madre",
+      "Monterrey",
+      "Potrero Chico",
+      "Cerro de la Silla",
+      "Huasteca"
+    ]
+  },
+  {
+    "name": "Trans-Mexican Volcanic Belt (Orizaba / Popocatepetl)",
+    "region": "Mexico",
+    "lat_min": 18.7,
+    "lat_max": 20.1,
+    "lon_min": -103.8,
+    "lon_max": -96.8,
+    "continent": "north_america",
+    "countries": [
+      "Mexico"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "alpine",
+      "tropical"
+    ],
+    "elevation_class": "extreme",
+    "relief_type": "volcanic",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "forested",
+      "glaciated",
+      "snow_peaks",
+      "volcanic"
+    ],
+    "aliases": [
+      "Mexico",
+      "Pico de Orizaba",
+      "Popocatepetl",
+      "Iztaccihuatl",
+      "Nevado de Toluca",
+      "Mexico City",
+      "Puebla"
+    ]
+  },
+  {
+    "name": "Sierra Madre del Sur (Oaxaca)",
+    "region": "Mexico",
+    "lat_min": 16.0,
+    "lat_max": 18.0,
+    "lon_min": -100.5,
+    "lon_max": -95.8,
+    "continent": "north_america",
+    "countries": [
+      "Mexico"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "tropical",
+      "temperate"
+    ],
+    "elevation_class": "high",
+    "relief_type": "rolling_ridges",
+    "relief": [
+      "rolling_ridges"
+    ],
+    "features": [
+      "alpine_meadow",
+      "canyon",
+      "forested",
+      "river_valley"
+    ],
+    "aliases": [
+      "Mexico",
+      "Sierra Madre",
+      "Oaxaca",
+      "Guerrero",
+      "Sierra Norte"
+    ]
+  },
+  {
+    "name": "Guatemalan Highlands (Sierra Madre de Chiapas)",
+    "region": "Guatemala / Mexico",
+    "lat_min": 14.3,
+    "lat_max": 15.8,
+    "lon_min": -92.3,
+    "lon_max": -90.2,
+    "continent": "north_america",
+    "countries": [
+      "Guatemala",
+      "Mexico"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "tropical"
+    ],
+    "elevation_class": "high",
+    "relief_type": "volcanic",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "forested",
+      "lakes",
+      "river_valley",
+      "volcanic"
+    ],
+    "aliases": [
+      "Guatemala",
+      "Mexico",
+      "Central America",
+      "Midden-Amerika",
+      "Tajumulco",
+      "Acatenango",
+      "Fuego",
+      "Atitlan",
+      "Antigua",
+      "Chiapas"
+    ]
+  },
+  {
+    "name": "Cordillera de Talamanca & Central Valley",
+    "region": "Costa Rica / Panama",
+    "lat_min": 8.6,
+    "lat_max": 10.4,
+    "lon_min": -84.6,
+    "lon_max": -82.4,
+    "continent": "north_america",
+    "countries": [
+      "Costa Rica",
+      "Panama"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "tropical"
+    ],
+    "elevation_class": "high",
+    "relief_type": "volcanic",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "forested",
+      "river_valley",
+      "volcanic"
+    ],
+    "aliases": [
+      "Costa Rica",
+      "Panama",
+      "Central America",
+      "Midden-Amerika",
+      "Chirripo",
+      "Arenal",
+      "Irazu",
+      "Baru",
+      "Talamanca"
+    ]
+  },
+  {
+    "name": "Greenland East Fjords (Scoresby / Watkins)",
+    "region": "Greenland",
+    "lat_min": 68.2,
+    "lat_max": 72.5,
+    "lon_min": -31.5,
+    "lon_max": -21.5,
+    "continent": "north_america",
+    "countries": [
+      "Greenland"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "subarctic",
+      "alpine"
+    ],
+    "elevation_class": "high",
+    "relief_type": "fjord_coastal",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "barren",
+      "coastal",
+      "fjord",
+      "glaciated",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "Greenland",
+      "Groenland",
+      "Denmark",
+      "Gunnbjorn",
+      "Scoresby Sund",
+      "Arctic"
+    ]
+  },
+  {
+    "name": "Sierra Nevada de Santa Marta",
+    "region": "Colombia",
+    "lat_min": 10.4,
+    "lat_max": 11.4,
+    "lon_min": -74.2,
+    "lon_max": -73.1,
+    "continent": "south_america",
+    "countries": [
+      "Colombia"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "tropical",
+      "alpine"
+    ],
+    "elevation_class": "extreme",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "alpine_meadow",
+      "coastal",
+      "forested",
+      "glaciated",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "Colombia",
+      "Santa Marta",
+      "Pico Cristobal Colon",
+      "Ciudad Perdida",
+      "Tayrona",
+      "Minca",
+      "Andes"
+    ]
+  },
+  {
+    "name": "Cordillera Occidental (Colombia)",
+    "region": "Colombia",
+    "lat_min": 1.5,
+    "lat_max": 7.2,
+    "lon_min": -77.6,
+    "lon_max": -75.8,
+    "continent": "south_america",
+    "countries": [
+      "Colombia"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "tropical"
+    ],
+    "elevation_class": "high",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "canyon",
+      "forested",
+      "river_valley"
+    ],
+    "aliases": [
+      "Colombia",
+      "Andes",
+      "Farallones",
+      "Cali",
+      "Tatama",
+      "Choco",
+      "Antioquia"
+    ]
+  },
+  {
+    "name": "Cordillera Central (Colombia / Los Nevados)",
+    "region": "Colombia",
+    "lat_min": 1.8,
+    "lat_max": 6.4,
+    "lon_min": -76.2,
+    "lon_max": -74.8,
+    "continent": "south_america",
+    "countries": [
+      "Colombia"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "tropical",
+      "alpine"
+    ],
+    "elevation_class": "extreme",
+    "relief_type": "volcanic",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "forested",
+      "glaciated",
+      "river_valley",
+      "snow_peaks",
+      "volcanic"
+    ],
+    "aliases": [
+      "Colombia",
+      "Andes",
+      "Los Nevados",
+      "Nevado del Ruiz",
+      "Nevado del Tolima",
+      "Cocora",
+      "Salento",
+      "Medellin",
+      "Manizales",
+      "Huila"
+    ]
+  },
+  {
+    "name": "Cordillera Oriental (Colombia / El Cocuy)",
+    "region": "Colombia",
+    "lat_min": 4.0,
+    "lat_max": 7.6,
+    "lon_min": -74.5,
+    "lon_max": -72.0,
+    "continent": "south_america",
+    "countries": [
+      "Colombia"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "tropical",
+      "alpine"
+    ],
+    "elevation_class": "extreme",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "forested",
+      "glaciated",
+      "plateau",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "Colombia",
+      "Andes",
+      "El Cocuy",
+      "Boyaca",
+      "Bogota",
+      "Sumapaz",
+      "Santander",
+      "Chicamocha",
+      "Chingaza"
+    ]
+  },
+  {
+    "name": "Cordillera de Merida (Venezuelan Andes)",
+    "region": "Venezuela",
+    "lat_min": 8.0,
+    "lat_max": 9.5,
+    "lon_min": -71.8,
+    "lon_max": -70.0,
+    "continent": "south_america",
+    "countries": [
+      "Venezuela"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "tropical",
+      "alpine"
+    ],
+    "elevation_class": "high",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "alpine_meadow",
+      "forested",
+      "lakes",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "Venezuela",
+      "Andes",
+      "Merida",
+      "Pico Bolivar",
+      "Sierra Nevada de Merida"
+    ]
+  },
+  {
+    "name": "Roraima & Gran Sabana Tepuis",
+    "region": "Venezuela / Guyana / Brazil",
+    "lat_min": 4.8,
+    "lat_max": 6.4,
+    "lon_min": -62.8,
+    "lon_max": -60.4,
+    "continent": "south_america",
+    "countries": [
+      "Venezuela",
+      "Guyana",
+      "Brazil"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "tropical"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "plateau_canyon",
+    "relief": [
+      "steep_peaks",
+      "rolling_ridges"
+    ],
+    "features": [
+      "canyon",
+      "forested",
+      "plateau",
+      "river_valley"
+    ],
+    "aliases": [
+      "Venezuela",
+      "Guyana",
+      "Brazil",
+      "Roraima",
+      "Mount Roraima",
+      "Auyantepui",
+      "Canaima",
+      "Tepui",
+      "Guiana Highlands"
+    ]
+  },
+  {
+    "name": "Ecuadorian Andes (Avenue of Volcanoes)",
+    "region": "Ecuador",
+    "lat_min": -2.2,
+    "lat_max": 0.8,
+    "lon_min": -79.2,
+    "lon_max": -77.6,
+    "continent": "south_america",
+    "countries": [
+      "Ecuador"
+    ],
+    "hemisphere": "south",
+    "climate": [
+      "tropical",
+      "alpine"
+    ],
+    "elevation_class": "extreme",
+    "relief_type": "volcanic",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "glaciated",
+      "glacier_lake",
+      "lakes",
+      "river_valley",
+      "snow_peaks",
+      "volcanic"
+    ],
+    "aliases": [
+      "Ecuador",
+      "Andes",
+      "Cotopaxi",
+      "Chimborazo",
+      "Quito",
+      "Cayambe",
+      "Antisana",
+      "Quilotoa",
+      "Banos",
+      "Altar",
+      "Ilinizas"
+    ]
+  },
+  {
+    "name": "Southern Ecuador Andes (Cajas / Podocarpus)",
+    "region": "Ecuador",
+    "lat_min": -4.5,
+    "lat_max": -2.2,
+    "lon_min": -79.6,
+    "lon_max": -78.4,
+    "continent": "south_america",
+    "countries": [
+      "Ecuador"
+    ],
+    "hemisphere": "south",
+    "climate": [
+      "tropical",
+      "temperate"
+    ],
+    "elevation_class": "high",
+    "relief_type": "rolling_ridges",
+    "relief": [
+      "rolling_ridges"
+    ],
+    "features": [
+      "forested",
+      "lakes",
+      "plateau",
+      "river_valley"
+    ],
+    "aliases": [
+      "Ecuador",
+      "Andes",
+      "Cuenca",
+      "Cajas",
+      "Loja",
+      "Vilcabamba"
+    ]
+  },
+  {
+    "name": "Cordillera Blanca & Huayhuash",
+    "region": "Peru",
+    "lat_min": -10.6,
+    "lat_max": -8.5,
+    "lon_min": -78.1,
+    "lon_max": -76.6,
+    "continent": "south_america",
+    "countries": [
+      "Peru"
+    ],
+    "hemisphere": "south",
+    "climate": [
+      "arid",
+      "alpine"
+    ],
+    "elevation_class": "extreme",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "canyon",
+      "glaciated",
+      "glacier_lake",
+      "lakes",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "Peru",
+      "Andes",
+      "Central Andes",
+      "Cordillera Blanca",
+      "Huayhuash",
+      "Huaraz",
+      "Huascaran",
+      "Alpamayo",
+      "Laguna 69"
+    ]
+  },
+  {
+    "name": "Cordillera Vilcanota & Vilcabamba (Cusco / Machu Picchu)",
+    "region": "Peru",
+    "lat_min": -14.2,
+    "lat_max": -12.8,
+    "lon_min": -73.0,
+    "lon_max": -70.8,
+    "continent": "south_america",
+    "countries": [
+      "Peru"
+    ],
+    "hemisphere": "south",
+    "climate": [
+      "temperate",
+      "alpine",
+      "arid"
+    ],
+    "elevation_class": "extreme",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "canyon",
+      "forested",
+      "glaciated",
+      "glacier_lake",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "Peru",
+      "Andes",
+      "Cusco",
+      "Cuzco",
+      "Machu Picchu",
+      "Salkantay",
+      "Ausangate",
+      "Sacred Valley",
+      "Vinicunca"
+    ]
+  },
+  {
+    "name": "Arequipa & Colca Canyon Andes",
+    "region": "Peru",
+    "lat_min": -16.8,
+    "lat_max": -15.0,
+    "lon_min": -72.8,
+    "lon_max": -70.8,
+    "continent": "south_america",
+    "countries": [
+      "Peru"
+    ],
+    "hemisphere": "south",
+    "climate": [
+      "arid",
+      "alpine"
+    ],
+    "elevation_class": "extreme",
+    "relief_type": "volcanic",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "barren",
+      "canyon",
+      "river_valley",
+      "snow_peaks",
+      "volcanic"
+    ],
+    "aliases": [
+      "Peru",
+      "Andes",
+      "Arequipa",
+      "El Misti",
+      "Chachani",
+      "Colca",
+      "Ampato",
+      "Sabancaya"
+    ]
+  },
+  {
+    "name": "Cordillera Real & Apolobamba",
+    "region": "Bolivia",
+    "lat_min": -17.0,
+    "lat_max": -14.6,
+    "lon_min": -69.4,
+    "lon_max": -67.6,
+    "continent": "south_america",
+    "countries": [
+      "Bolivia"
+    ],
+    "hemisphere": "south",
+    "climate": [
+      "arid",
+      "alpine"
+    ],
+    "elevation_class": "extreme",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "barren",
+      "glaciated",
+      "glacier_lake",
+      "lakes",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "Bolivia",
+      "Andes",
+      "La Paz",
+      "Illimani",
+      "Huayna Potosi",
+      "Illampu",
+      "Titicaca",
+      "Cordillera Real"
+    ]
+  },
+  {
+    "name": "Cordillera Occidental & Sajama (Bolivia / N. Chile)",
+    "region": "Bolivia / Chile",
+    "lat_min": -20.5,
+    "lat_max": -17.5,
+    "lon_min": -69.8,
+    "lon_max": -67.8,
+    "continent": "south_america",
+    "countries": [
+      "Bolivia",
+      "Chile"
+    ],
+    "hemisphere": "south",
+    "climate": [
+      "arid",
+      "alpine"
+    ],
+    "elevation_class": "extreme",
+    "relief_type": "volcanic",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "barren",
+      "plateau",
+      "river_valley",
+      "snow_peaks",
+      "volcanic"
+    ],
+    "aliases": [
+      "Bolivia",
+      "Chile",
+      "Andes",
+      "Altiplano",
+      "Sajama",
+      "Parinacota",
+      "Lauca",
+      "Arica",
+      "Uyuni"
+    ]
+  },
+  {
+    "name": "Atacama & Puna Andes (Licancabur / Ojos del Salado)",
+    "region": "Chile / Bolivia / Argentina",
+    "lat_min": -27.5,
+    "lat_max": -21.2,
+    "lon_min": -69.2,
+    "lon_max": -66.2,
+    "continent": "south_america",
+    "countries": [
+      "Chile",
+      "Bolivia",
+      "Argentina"
+    ],
+    "hemisphere": "south",
+    "climate": [
+      "arid",
+      "alpine"
+    ],
+    "elevation_class": "extreme",
+    "relief_type": "volcanic",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "barren",
+      "canyon",
+      "plateau",
+      "river_valley",
+      "volcanic"
+    ],
+    "aliases": [
+      "Chile",
+      "Bolivia",
+      "Argentina",
+      "Andes",
+      "Atacama",
+      "Altiplano",
+      "San Pedro de Atacama",
+      "Licancabur",
+      "Ojos del Salado",
+      "Salta",
+      "Jujuy",
+      "Quebrada de Humahuaca"
+    ]
+  },
+  {
+    "name": "Central Chilean & Argentine Andes (Aconcagua / Mendoza)",
+    "region": "Chile / Argentina",
+    "lat_min": -34.5,
+    "lat_max": -31.8,
+    "lon_min": -70.8,
+    "lon_max": -69.0,
+    "continent": "south_america",
+    "countries": [
+      "Chile",
+      "Argentina"
+    ],
+    "hemisphere": "south",
+    "climate": [
+      "arid",
+      "alpine"
+    ],
+    "elevation_class": "extreme",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "barren",
+      "canyon",
+      "glaciated",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "Chile",
+      "Argentina",
+      "Andes",
+      "Aconcagua",
+      "Mendoza",
+      "Santiago",
+      "Cajon del Maipo",
+      "Mercedario",
+      "Tupungato"
+    ]
+  },
+  {
+    "name": "Lake District Volcanoes (Bariloche / Villarrica / Osorno)",
+    "region": "Chile / Argentina",
+    "lat_min": -41.8,
+    "lat_max": -38.4,
+    "lon_min": -72.8,
+    "lon_max": -70.6,
+    "continent": "south_america",
+    "countries": [
+      "Chile",
+      "Argentina"
+    ],
+    "hemisphere": "south",
+    "climate": [
+      "temperate",
+      "alpine"
+    ],
+    "elevation_class": "high",
+    "relief_type": "volcanic",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "forested",
+      "glaciated",
+      "glacier_lake",
+      "lakes",
+      "river_valley",
+      "snow_peaks",
+      "volcanic"
+    ],
+    "aliases": [
+      "Chile",
+      "Argentina",
+      "Andes",
+      "Patagonia",
+      "Bariloche",
+      "Pucon",
+      "Villarrica",
+      "Osorno",
+      "Lanin",
+      "Tronador",
+      "Nahuel Huapi",
+      "Puert Varas"
+    ]
+  },
+  {
+    "name": "Northern Patagonian Andes (Carretera Austral / San Valentin)",
+    "region": "Chile / Argentina",
+    "lat_min": -47.6,
+    "lat_max": -42.5,
+    "lon_min": -74.2,
+    "lon_max": -71.4,
+    "continent": "south_america",
+    "countries": [
+      "Chile",
+      "Argentina"
+    ],
+    "hemisphere": "south",
+    "climate": [
+      "temperate",
+      "alpine"
+    ],
+    "elevation_class": "high",
+    "relief_type": "fjord_coastal",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "coastal",
+      "fjord",
+      "forested",
+      "glaciated",
+      "glacier_lake",
+      "lakes",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "Chile",
+      "Argentina",
+      "Andes",
+      "Patagonia",
+      "Patagonie",
+      "Aysen",
+      "Cerro Castillo",
+      "San Valentin",
+      "Cochamo",
+      "Chaiten"
+    ]
+  },
+  {
+    "name": "Southern Patagonian Andes (Fitz Roy / Torres del Paine)",
+    "region": "Chile / Argentina",
+    "lat_min": -51.8,
+    "lat_max": -48.4,
+    "lon_min": -74.0,
+    "lon_max": -72.0,
+    "continent": "south_america",
+    "countries": [
+      "Chile",
+      "Argentina"
+    ],
+    "hemisphere": "south",
+    "climate": [
+      "temperate",
+      "alpine",
+      "subarctic"
+    ],
+    "elevation_class": "high",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "barren",
+      "glaciated",
+      "glacier_lake",
+      "lakes",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "Chile",
+      "Argentina",
+      "Andes",
+      "Patagonia",
+      "Patagonie",
+      "Fitz Roy",
+      "Cerro Torre",
+      "El Chalten",
+      "Torres del Paine",
+      "Perito Moreno",
+      "El Calafate"
+    ]
+  },
+  {
+    "name": "Tierra del Fuego & Cordillera Darwin",
+    "region": "Chile / Argentina",
+    "lat_min": -55.2,
+    "lat_max": -54.0,
+    "lon_min": -71.2,
+    "lon_max": -67.4,
+    "continent": "south_america",
+    "countries": [
+      "Chile",
+      "Argentina"
+    ],
+    "hemisphere": "south",
+    "climate": [
+      "subarctic",
+      "alpine"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "fjord_coastal",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "coastal",
+      "fjord",
+      "forested",
+      "glaciated",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "Chile",
+      "Argentina",
+      "Andes",
+      "Patagonia",
+      "Tierra del Fuego",
+      "Ushuaia",
+      "Cordillera Darwin",
+      "Beagle Channel"
+    ]
+  },
+  {
+    "name": "Serra da Mantiqueira & Serra dos Orgaos",
+    "region": "Brazil",
+    "lat_min": -23.0,
+    "lat_max": -21.8,
+    "lon_min": -45.8,
+    "lon_max": -42.5,
+    "continent": "south_america",
+    "countries": [
+      "Brazil"
+    ],
+    "hemisphere": "south",
+    "climate": [
+      "tropical",
+      "temperate"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "canyon",
+      "forested",
+      "river_valley"
+    ],
+    "aliases": [
+      "Brazil",
+      "Brazilie",
+      "Brasil",
+      "Rio de Janeiro",
+      "Itatiaia",
+      "Teresopolis",
+      "Petropolis",
+      "Pedra da Mina"
+    ]
+  },
+  {
+    "name": "Northern Southern Alps (Nelson Lakes / Arthur's Pass)",
+    "region": "New Zealand",
+    "lat_min": -43.3,
+    "lat_max": -41.4,
+    "lon_min": 171.2,
+    "lon_max": 173.6,
+    "continent": "oceania",
+    "countries": [
+      "New Zealand"
+    ],
+    "hemisphere": "south",
+    "climate": [
+      "temperate",
+      "alpine"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "alpine_meadow",
+      "forested",
+      "glacier_lake",
+      "lakes",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "New Zealand",
+      "Nieuw-Zeeland",
+      "NZ",
+      "Southern Alps",
+      "Arthur's Pass",
+      "Nelson Lakes",
+      "Kaikoura",
+      "Canterbury"
+    ]
+  },
+  {
+    "name": "Central Southern Alps (Aoraki / Mount Cook / Wanaka)",
+    "region": "New Zealand",
+    "lat_min": -44.9,
+    "lat_max": -43.1,
+    "lon_min": 168.4,
+    "lon_max": 171.2,
+    "continent": "oceania",
+    "countries": [
+      "New Zealand"
+    ],
+    "hemisphere": "south",
+    "climate": [
+      "temperate",
+      "alpine"
+    ],
+    "elevation_class": "high",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "alpine_meadow",
+      "glaciated",
+      "glacier_lake",
+      "lakes",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "New Zealand",
+      "Nieuw-Zeeland",
+      "NZ",
+      "Southern Alps",
+      "Aoraki",
+      "Mount Cook",
+      "Aspiring",
+      "Wanaka",
+      "Tekapo",
+      "Franz Josef",
+      "Fox Glacier"
+    ]
+  },
+  {
+    "name": "Fiordland & Remarkables (Queenstown)",
+    "region": "New Zealand",
+    "lat_min": -46.2,
+    "lat_max": -44.4,
+    "lon_min": 166.5,
+    "lon_max": 169.2,
+    "continent": "oceania",
+    "countries": [
+      "New Zealand"
+    ],
+    "hemisphere": "south",
+    "climate": [
+      "temperate",
+      "alpine"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "fjord_coastal",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "alpine_meadow",
+      "coastal",
+      "fjord",
+      "forested",
+      "glaciated",
+      "glacier_lake",
+      "lakes",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "New Zealand",
+      "Nieuw-Zeeland",
+      "NZ",
+      "Southern Alps",
+      "Fiordland",
+      "Milford Sound",
+      "Queenstown",
+      "Remarkables",
+      "Te Anau",
+      "Routeburn"
+    ]
+  },
+  {
+    "name": "North Island Volcanoes (Tongariro / Taranaki)",
+    "region": "New Zealand",
+    "lat_min": -39.6,
+    "lat_max": -38.8,
+    "lon_min": 173.8,
+    "lon_max": 176.0,
+    "continent": "oceania",
+    "countries": [
+      "New Zealand"
+    ],
+    "hemisphere": "south",
+    "climate": [
+      "temperate",
+      "alpine"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "volcanic",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "barren",
+      "lakes",
+      "snow_peaks",
+      "volcanic"
+    ],
+    "aliases": [
+      "New Zealand",
+      "Nieuw-Zeeland",
+      "NZ",
+      "Tongariro",
+      "Ruapehu",
+      "Ngauruhoe",
+      "Taranaki",
+      "Egmont"
+    ]
+  },
+  {
+    "name": "Australian Alps (Snowy Mountains / Victorian Alps)",
+    "region": "Australia",
+    "lat_min": -37.5,
+    "lat_max": -35.5,
+    "lon_min": 146.2,
+    "lon_max": 149.2,
+    "continent": "oceania",
+    "countries": [
+      "Australia"
+    ],
+    "hemisphere": "south",
+    "climate": [
+      "temperate"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "rolling_ridges",
+    "relief": [
+      "rolling_ridges"
+    ],
+    "features": [
+      "alpine_meadow",
+      "forested",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "Australia",
+      "Australie",
+      "Snowy Mountains",
+      "Kosciuszko",
+      "Bogong",
+      "Victorian Alps",
+      "Thredbo"
+    ]
+  },
+  {
+    "name": "Tasmanian Central Highlands (Cradle Mountain)",
+    "region": "Australia",
+    "lat_min": -43.3,
+    "lat_max": -41.4,
+    "lon_min": 145.4,
+    "lon_max": 147.0,
+    "continent": "oceania",
+    "countries": [
+      "Australia"
+    ],
+    "hemisphere": "south",
+    "climate": [
+      "temperate"
+    ],
+    "elevation_class": "low",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "barren",
+      "forested",
+      "lakes"
+    ],
+    "aliases": [
+      "Australia",
+      "Australie",
+      "Tasmania",
+      "Tasmanie",
+      "Cradle Mountain",
+      "Overland Track",
+      "Mount Ossa",
+      "Federation Peak"
+    ]
+  },
+  {
+    "name": "Hawaiian Volcanoes (Mauna Kea / Haleakala / Kauai)",
+    "region": "USA (Hawaii)",
+    "lat_min": 19.0,
+    "lat_max": 22.3,
+    "lon_min": -159.8,
+    "lon_max": -154.8,
+    "continent": "oceania",
+    "countries": [
+      "USA"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "tropical",
+      "alpine"
+    ],
+    "elevation_class": "high",
+    "relief_type": "volcanic",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "canyon",
+      "coastal",
+      "forested",
+      "river_valley",
+      "volcanic"
+    ],
+    "aliases": [
+      "USA",
+      "Hawaii",
+      "Mauna Kea",
+      "Mauna Loa",
+      "Haleakala",
+      "Maui",
+      "Kauai",
+      "Na Pali",
+      "Waimea Canyon",
+      "United States"
+    ]
+  },
+  {
+    "name": "Blue Mountains",
+    "region": "Australia",
+    "lat_min": -34.2,
+    "lat_max": -33.2,
+    "lon_min": 149.8,
+    "lon_max": 150.8,
+    "continent": "oceania",
+    "countries": [
+      "Australia"
+    ],
+    "hemisphere": "south",
+    "climate": [
+      "temperate"
+    ],
+    "elevation_class": "low",
+    "relief_type": "plateau_canyon",
+    "relief": [
+      "steep_peaks",
+      "rolling_ridges"
+    ],
+    "features": [
+      "canyon",
+      "forested",
+      "plateau",
+      "river_valley"
+    ],
+    "aliases": [
+      "Australia",
+      "Australie",
+      "New South Wales",
+      "NSW",
+      "Sydney",
+      "Three Sisters",
+      "Katoomba",
+      "Wollemi"
+    ]
+  },
+  {
+    "name": "Flinders Ranges",
+    "region": "Australia",
+    "lat_min": -32.6,
+    "lat_max": -30.0,
+    "lon_min": 137.8,
+    "lon_max": 139.6,
+    "continent": "oceania",
+    "countries": [
+      "Australia"
+    ],
+    "hemisphere": "south",
+    "climate": [
+      "arid"
+    ],
+    "elevation_class": "low",
+    "relief_type": "plateau_canyon",
+    "relief": [
+      "steep_peaks",
+      "rolling_ridges"
+    ],
+    "features": [
+      "barren",
+      "canyon",
+      "river_valley"
+    ],
+    "aliases": [
+      "Australia",
+      "Australie",
+      "South Australia",
+      "Wilpena Pound",
+      "Ikara",
+      "Outback"
+    ]
+  },
+  {
+    "name": "Trondelag & Trollheimen / Dovrefjell",
+    "region": "Central Norway",
+    "lat_min": 62.1,
+    "lat_max": 64.9,
+    "lon_min": 8.0,
+    "lon_max": 13.5,
+    "continent": "europe",
+    "countries": [
+      "Norway"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "subarctic",
+      "alpine"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "rolling_ridges",
+    "relief": [
+      "steep_peaks",
+      "rolling_ridges"
+    ],
+    "features": [
+      "alpine_meadow",
+      "fjord",
+      "lakes",
+      "plateau",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "Norway",
+      "Noorwegen",
+      "Trondelag",
+      "Trøndelag",
+      "Trollheimen",
+      "Dovrefjell",
+      "Snohetta",
+      "Snøhetta",
+      "Rondane North",
+      "Trondheim"
+    ]
+  },
+  {
+    "name": "Helgeland & Nordland Coast (De Syv Sostre / Svartisen / Okstindan)",
+    "region": "Northern Norway",
+    "lat_min": 64.6,
+    "lat_max": 68.1,
+    "lon_min": 11.4,
+    "lon_max": 16.2,
+    "continent": "europe",
+    "countries": [
+      "Norway"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "subarctic",
+      "alpine"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "fjord_coastal",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "coastal",
+      "fjord",
+      "glaciated",
+      "glacier_lake",
+      "karst",
+      "lakes",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "Norway",
+      "Noorwegen",
+      "Helgeland",
+      "Nordland",
+      "De Syv Sostre",
+      "De Syv Søstre",
+      "Seven Sisters",
+      "Alstahaug",
+      "Sandnessjoen",
+      "Svartisen",
+      "Okstindan",
+      "Saltfjellet",
+      "Mo i Rana",
+      "Bodo",
+      "Bodø"
+    ]
+  },
+  {
+    "name": "Finnmark & Lyngen East (Alta / Porsanger / Varanger)",
+    "region": "Arctic Norway",
+    "lat_min": 68.5,
+    "lat_max": 71.2,
+    "lon_min": 19.5,
+    "lon_max": 31.0,
+    "continent": "europe",
+    "countries": [
+      "Norway"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "subarctic"
+    ],
+    "elevation_class": "low",
+    "relief_type": "fjord_coastal",
+    "relief": [
+      "steep_peaks",
+      "rolling_ridges"
+    ],
+    "features": [
+      "barren",
+      "canyon",
+      "coastal",
+      "fjord",
+      "lakes",
+      "plateau",
+      "river_valley"
+    ],
+    "aliases": [
+      "Norway",
+      "Noorwegen",
+      "Finnmark",
+      "Alta",
+      "Tromso East",
+      "Kvaenangen",
+      "Porsanger",
+      "Nordkapp",
+      "North Cape",
+      "Seiland",
+      "Varanger"
+    ]
+  },
+  {
+    "name": "Central Swedish Scandes (Jamtland / Harjedalen / Sylarna)",
+    "region": "Central Sweden / Norway Border",
+    "lat_min": 62.0,
+    "lat_max": 65.2,
+    "lon_min": 12.0,
+    "lon_max": 16.0,
+    "continent": "europe",
+    "countries": [
+      "Sweden",
+      "Norway"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "subarctic",
+      "temperate"
+    ],
+    "elevation_class": "low",
+    "relief_type": "rolling_ridges",
+    "relief": [
+      "rolling_ridges"
+    ],
+    "features": [
+      "alpine_meadow",
+      "forested",
+      "lakes",
+      "plateau",
+      "river_valley"
+    ],
+    "aliases": [
+      "Sweden",
+      "Zweden",
+      "Jamtland",
+      "Jämtland",
+      "Harjedalen",
+      "Sylarna",
+      "Helags",
+      "Are",
+      "Åre",
+      "Scandes"
+    ]
+  },
+  {
+    "name": "Tohoku Mountains (Ou / Dewa / Mount Zao / Bandai)",
+    "region": "Northern Honshu, Japan",
+    "lat_min": 37.0,
+    "lat_max": 41.3,
+    "lon_min": 139.2,
+    "lon_max": 141.6,
+    "continent": "asia",
+    "countries": [
+      "Japan"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "temperate"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "volcanic",
+    "relief": [
+      "steep_peaks",
+      "rolling_ridges"
+    ],
+    "features": [
+      "forested",
+      "lakes",
+      "river_valley",
+      "snow_peaks",
+      "volcanic"
+    ],
+    "aliases": [
+      "Japan",
+      "Tohoku",
+      "Ou Mountains",
+      "Dewa",
+      "Mount Zao",
+      "Bandai",
+      "Chokai",
+      "Iwate",
+      "Hakkoda",
+      "Aomori",
+      "Akita",
+      "Yamagata"
+    ]
+  },
+  {
+    "name": "Kyushu & Shikoku Mountains (Mount Aso / Kirishima / Ishizuchi)",
+    "region": "Southern Japan",
+    "lat_min": 31.2,
+    "lat_max": 34.2,
+    "lon_min": 130.0,
+    "lon_max": 134.5,
+    "continent": "asia",
+    "countries": [
+      "Japan"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "tropical"
+    ],
+    "elevation_class": "low",
+    "relief_type": "volcanic",
+    "relief": [
+      "steep_peaks",
+      "rolling_ridges"
+    ],
+    "features": [
+      "canyon",
+      "coastal",
+      "forested",
+      "river_valley",
+      "volcanic"
+    ],
+    "aliases": [
+      "Japan",
+      "Kyushu",
+      "Shikoku",
+      "Mount Aso",
+      "Kirishima",
+      "Kuju",
+      "Sakurajima",
+      "Ishizuchi",
+      "Tsurugi"
+    ]
+  },
+  {
+    "name": "Northern British Columbia & Skeena / Cassiar Mountains",
+    "region": "Northern BC, Canada",
+    "lat_min": 54.0,
+    "lat_max": 59.5,
+    "lon_min": -133.5,
+    "lon_max": -124.0,
+    "continent": "north_america",
+    "countries": [
+      "Canada"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "subarctic",
+      "alpine"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "fjord",
+      "forested",
+      "glaciated",
+      "glacier_lake",
+      "lakes",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "Canada",
+      "British Columbia",
+      "Skeena",
+      "Cassiar",
+      "Coast Mountains North",
+      "Stewart",
+      "Hyder",
+      "Spatsizi",
+      "Atlin"
+    ]
+  },
+  {
+    "name": "Yukon & Tombstone / Mackenzie Mountains",
+    "region": "Yukon / NWT, Canada",
+    "lat_min": 62.0,
+    "lat_max": 65.5,
+    "lon_min": -141.0,
+    "lon_max": -128.0,
+    "continent": "north_america",
+    "countries": [
+      "Canada"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "subarctic",
+      "alpine"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "barren",
+      "canyon",
+      "glacier_lake",
+      "lakes",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "Canada",
+      "Yukon",
+      "Tombstone",
+      "Ogilvie",
+      "Mackenzie Mountains",
+      "Dawson",
+      "Dempster",
+      "Kluane North"
+    ]
+  },
+  {
+    "name": "Sardinia Mountains (Gennargentu / Supramonte)",
+    "region": "Sardinia, Italy",
+    "lat_min": 39.6,
+    "lat_max": 41.1,
+    "lon_min": 8.8,
+    "lon_max": 9.8,
+    "continent": "europe",
+    "countries": [
+      "Italy"
+    ],
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "arid"
+    ],
+    "elevation_class": "low",
+    "relief_type": "plateau_canyon",
+    "relief": [
+      "rolling_ridges",
+      "steep_peaks"
+    ],
+    "features": [
+      "barren",
+      "canyon",
+      "coastal",
+      "forested",
+      "karst",
+      "river_valley"
+    ],
+    "aliases": [
+      "Italy",
+      "Italie",
+      "Sardinia",
+      "Sardegna",
+      "Gennargentu",
+      "Supramonte",
+      "Gorropu"
+    ]
+  },
+  {
+    "name": "Maule & Neuquen Andes (Nevados de Chillan / Domuyo)",
+    "region": "Central-South Chile / Argentina",
+    "lat_min": -38.7,
+    "lat_max": -34.2,
+    "lon_min": -71.8,
+    "lon_max": -69.6,
+    "continent": "south_america",
+    "countries": [
+      "Chile",
+      "Argentina"
+    ],
+    "hemisphere": "south",
+    "climate": [
+      "alpine",
+      "arid",
+      "temperate"
+    ],
+    "elevation_class": "high",
+    "relief_type": "volcanic",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "barren",
+      "canyon",
+      "lakes",
+      "river_valley",
+      "snow_peaks",
+      "volcanic"
+    ],
+    "aliases": [
+      "Chile",
+      "Argentina",
+      "Andes",
+      "Maule",
+      "Neuquen",
+      "Chillan",
+      "Nevados de Chillan",
+      "Domuyo",
+      "Descabezado",
+      "Laguna del Maule"
+    ]
+  },
+  {
+    "name": "Kaikoura & Marlborough Ranges",
+    "region": "NE South Island, New Zealand",
+    "lat_min": -42.6,
+    "lat_max": -41.2,
+    "lon_min": 172.8,
+    "lon_max": 174.3,
+    "continent": "oceania",
+    "countries": [
+      "New Zealand"
+    ],
+    "hemisphere": "south",
+    "climate": [
+      "temperate",
+      "alpine"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "jagged_peaks",
+    "relief": [
+      "steep_peaks"
+    ],
+    "features": [
+      "barren",
+      "coastal",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "aliases": [
+      "New Zealand",
+      "Nieuw-Zeeland",
+      "Kaikoura",
+      "Marlborough",
+      "Seaward Kaikoura",
+      "Inland Kaikoura",
+      "Tapuae-o-Uenuku"
+    ]
+  }
+]

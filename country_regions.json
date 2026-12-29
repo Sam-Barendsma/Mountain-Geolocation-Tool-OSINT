@@ -1,0 +1,3613 @@
+[
+  {
+    "id": 0,
+    "code": "CH",
+    "name": "Switzerland",
+    "country": "Switzerland",
+    "countries": [
+      "Switzerland"
+    ],
+    "region": "Switzerland",
+    "is_whole_country": true,
+    "subregion_group": "Switzerland",
+    "continent": "europe",
+    "hemisphere": "north",
+    "climate": [
+      "alpine",
+      "temperate"
+    ],
+    "elevation_class": "high",
+    "relief_type": "jagged_peaks",
+    "features": [
+      "alpine_meadow",
+      "forested",
+      "glaciated",
+      "glacier_lake",
+      "lakes",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "lat_min": 45.8,
+    "lat_max": 47.82,
+    "lon_min": 5.95,
+    "lon_max": 10.5,
+    "bbox": [
+      45.8,
+      5.95,
+      47.82,
+      10.5
+    ],
+    "area_km2": 77778.0,
+    "est_tiles": 28,
+    "est_download_mb": 1064,
+    "overlap_km": 0,
+    "aliases": [
+      "Switzerland",
+      "Schweiz",
+      "Suisse",
+      "Svizzera",
+      "Zwitserland"
+    ]
+  },
+  {
+    "id": 1,
+    "code": "AT",
+    "name": "Austria",
+    "country": "Austria",
+    "countries": [
+      "Austria"
+    ],
+    "region": "Austria",
+    "is_whole_country": true,
+    "subregion_group": "Austria",
+    "continent": "europe",
+    "hemisphere": "north",
+    "climate": [
+      "alpine",
+      "temperate"
+    ],
+    "elevation_class": "high",
+    "relief_type": "jagged_peaks",
+    "features": [
+      "alpine_meadow",
+      "forested",
+      "glaciated",
+      "glacier_lake",
+      "lakes",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "lat_min": 46.37,
+    "lat_max": 49.02,
+    "lon_min": 9.52,
+    "lon_max": 17.16,
+    "bbox": [
+      46.37,
+      9.52,
+      49.02,
+      17.16
+    ],
+    "area_km2": 168490.4,
+    "est_tiles": 55,
+    "est_download_mb": 1925,
+    "overlap_km": 0,
+    "aliases": [
+      "Austria",
+      "Osterreich",
+      "Österreich",
+      "Oostenrijk"
+    ]
+  },
+  {
+    "id": 2,
+    "code": "GB-SCT",
+    "name": "Scotland (UK)",
+    "country": "United Kingdom",
+    "countries": [
+      "United Kingdom"
+    ],
+    "region": "United Kingdom",
+    "is_whole_country": true,
+    "subregion_group": "United Kingdom",
+    "continent": "europe",
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "subarctic"
+    ],
+    "elevation_class": "low",
+    "relief_type": "fjord_coastal",
+    "features": [
+      "alpine_meadow",
+      "coastal",
+      "fjord",
+      "lakes",
+      "river_valley"
+    ],
+    "lat_min": 54.63,
+    "lat_max": 58.68,
+    "lon_min": -7.65,
+    "lon_max": -0.75,
+    "bbox": [
+      54.63,
+      -7.65,
+      58.68,
+      -0.75
+    ],
+    "area_km2": 189926.0,
+    "est_tiles": 42,
+    "est_download_mb": 924,
+    "overlap_km": 0,
+    "aliases": [
+      "United Kingdom",
+      "Scotland",
+      "Schotland",
+      "Scottish Highlands",
+      "UK"
+    ]
+  },
+  {
+    "id": 3,
+    "code": "SI",
+    "name": "Slovenia",
+    "country": "Slovenia",
+    "countries": [
+      "Slovenia"
+    ],
+    "region": "Slovenia",
+    "is_whole_country": true,
+    "subregion_group": "Slovenia",
+    "continent": "europe",
+    "hemisphere": "north",
+    "climate": [
+      "alpine",
+      "temperate"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "jagged_peaks",
+    "features": [
+      "alpine_meadow",
+      "forested",
+      "karst",
+      "lakes",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "lat_min": 45.42,
+    "lat_max": 46.88,
+    "lon_min": 13.38,
+    "lon_max": 16.61,
+    "bbox": [
+      45.42,
+      13.38,
+      46.88,
+      16.61
+    ],
+    "area_km2": 40394.0,
+    "est_tiles": 24,
+    "est_download_mb": 864,
+    "overlap_km": 0,
+    "aliases": [
+      "Slovenia",
+      "Slovenie",
+      "Slovenië",
+      "Slovenija"
+    ]
+  },
+  {
+    "id": 4,
+    "code": "AL",
+    "name": "Albania",
+    "country": "Albania",
+    "countries": [
+      "Albania"
+    ],
+    "region": "Albania",
+    "is_whole_country": true,
+    "subregion_group": "Albania",
+    "continent": "europe",
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "alpine"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "jagged_peaks",
+    "features": [
+      "alpine_meadow",
+      "canyon",
+      "coastal",
+      "forested",
+      "karst",
+      "river_valley"
+    ],
+    "lat_min": 39.64,
+    "lat_max": 42.67,
+    "lon_min": 19.26,
+    "lon_max": 21.06,
+    "bbox": [
+      39.64,
+      19.26,
+      42.67,
+      21.06
+    ],
+    "area_km2": 50774.1,
+    "est_tiles": 17,
+    "est_download_mb": 578,
+    "overlap_km": 0,
+    "aliases": [
+      "Albania",
+      "Albanie",
+      "Albanië",
+      "Shqiperia"
+    ]
+  },
+  {
+    "id": 5,
+    "code": "ME",
+    "name": "Montenegro",
+    "country": "Montenegro",
+    "countries": [
+      "Montenegro"
+    ],
+    "region": "Montenegro",
+    "is_whole_country": true,
+    "subregion_group": "Montenegro",
+    "continent": "europe",
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "alpine"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "jagged_peaks",
+    "features": [
+      "canyon",
+      "coastal",
+      "fjord",
+      "forested",
+      "karst",
+      "lakes",
+      "river_valley"
+    ],
+    "lat_min": 41.85,
+    "lat_max": 43.56,
+    "lon_min": 18.43,
+    "lon_max": 20.36,
+    "bbox": [
+      41.85,
+      18.43,
+      43.56,
+      20.36
+    ],
+    "area_km2": 29986.5,
+    "est_tiles": 18,
+    "est_download_mb": 630,
+    "overlap_km": 0,
+    "aliases": [
+      "Montenegro",
+      "Crna Gora",
+      "Durmitor",
+      "Kotor"
+    ]
+  },
+  {
+    "id": 6,
+    "code": "BA",
+    "name": "Bosnia and Herzegovina",
+    "country": "Bosnia and Herzegovina",
+    "countries": [
+      "Bosnia and Herzegovina"
+    ],
+    "region": "Bosnia and Herzegovina",
+    "is_whole_country": true,
+    "subregion_group": "Bosnia and Herzegovina",
+    "continent": "europe",
+    "hemisphere": "north",
+    "climate": [
+      "temperate"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "jagged_peaks",
+    "features": [
+      "canyon",
+      "forested",
+      "karst",
+      "river_valley"
+    ],
+    "lat_min": 42.55,
+    "lat_max": 45.28,
+    "lon_min": 15.72,
+    "lon_max": 19.63,
+    "bbox": [
+      42.55,
+      15.72,
+      45.28,
+      19.63
+    ],
+    "area_km2": 95074.9,
+    "est_tiles": 35,
+    "est_download_mb": 1225,
+    "overlap_km": 0,
+    "aliases": [
+      "Bosnia and Herzegovina",
+      "Bosnia",
+      "Bosnie",
+      "Bosnië",
+      "Dinaric"
+    ]
+  },
+  {
+    "id": 7,
+    "code": "SK",
+    "name": "Slovakia",
+    "country": "Slovakia",
+    "countries": [
+      "Slovakia"
+    ],
+    "region": "Slovakia",
+    "is_whole_country": true,
+    "subregion_group": "Slovakia",
+    "continent": "europe",
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "alpine"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "jagged_peaks",
+    "features": [
+      "alpine_meadow",
+      "forested",
+      "glacier_lake",
+      "lakes",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "lat_min": 47.73,
+    "lat_max": 49.62,
+    "lon_min": 16.83,
+    "lon_max": 22.57,
+    "bbox": [
+      47.73,
+      16.83,
+      49.62,
+      22.57
+    ],
+    "area_km2": 88573.8,
+    "est_tiles": 36,
+    "est_download_mb": 1224,
+    "overlap_km": 0,
+    "aliases": [
+      "Slovakia",
+      "Slowakije",
+      "Slovensko",
+      "Tatras"
+    ]
+  },
+  {
+    "id": 8,
+    "code": "IS",
+    "name": "Iceland",
+    "country": "Iceland",
+    "countries": [
+      "Iceland"
+    ],
+    "region": "Iceland",
+    "is_whole_country": true,
+    "subregion_group": "Iceland",
+    "continent": "europe",
+    "hemisphere": "north",
+    "climate": [
+      "subarctic",
+      "alpine"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "volcanic",
+    "features": [
+      "barren",
+      "canyon",
+      "coastal",
+      "fjord",
+      "glaciated",
+      "glacier_lake",
+      "lakes",
+      "plateau",
+      "volcanic"
+    ],
+    "lat_min": 63.38,
+    "lat_max": 66.55,
+    "lon_min": -24.55,
+    "lon_max": -13.48,
+    "bbox": [
+      63.38,
+      -24.55,
+      66.55,
+      -13.48
+    ],
+    "area_km2": 183609.3,
+    "est_tiles": 60,
+    "est_download_mb": 960,
+    "overlap_km": 0,
+    "aliases": [
+      "Iceland",
+      "IJsland",
+      "Island"
+    ]
+  },
+  {
+    "id": 9,
+    "code": "GR",
+    "name": "Greece (Mainland)",
+    "country": "Greece",
+    "countries": [
+      "Greece"
+    ],
+    "region": "Greece",
+    "is_whole_country": true,
+    "subregion_group": "Greece",
+    "continent": "europe",
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "arid"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "jagged_peaks",
+    "features": [
+      "alpine_meadow",
+      "barren",
+      "canyon",
+      "coastal",
+      "karst",
+      "river_valley"
+    ],
+    "lat_min": 36.38,
+    "lat_max": 41.75,
+    "lon_min": 19.37,
+    "lon_max": 26.6,
+    "bbox": [
+      36.38,
+      19.37,
+      41.75,
+      26.6
+    ],
+    "area_km2": 372723.6,
+    "est_tiles": 52,
+    "est_download_mb": 1560,
+    "overlap_km": 0,
+    "aliases": [
+      "Greece",
+      "Griekenland",
+      "Hellas",
+      "Pindus",
+      "Olympus"
+    ]
+  },
+  {
+    "id": 10,
+    "code": "BG",
+    "name": "Bulgaria",
+    "country": "Bulgaria",
+    "countries": [
+      "Bulgaria"
+    ],
+    "region": "Bulgaria",
+    "is_whole_country": true,
+    "subregion_group": "Bulgaria",
+    "continent": "europe",
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "alpine"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "jagged_peaks",
+    "features": [
+      "alpine_meadow",
+      "forested",
+      "glacier_lake",
+      "lakes",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "lat_min": 41.23,
+    "lat_max": 44.22,
+    "lon_min": 22.35,
+    "lon_max": 28.61,
+    "bbox": [
+      41.23,
+      22.35,
+      44.22,
+      28.61
+    ],
+    "area_km2": 170011.6,
+    "est_tiles": 43,
+    "est_download_mb": 1462,
+    "overlap_km": 0,
+    "aliases": [
+      "Bulgaria",
+      "Bulgarije",
+      "Rila",
+      "Pirin",
+      "Balkan"
+    ]
+  },
+  {
+    "id": 11,
+    "code": "RO",
+    "name": "Romania (Carpathians)",
+    "country": "Romania",
+    "countries": [
+      "Romania"
+    ],
+    "region": "Romania",
+    "is_whole_country": true,
+    "subregion_group": "Romania",
+    "continent": "europe",
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "alpine"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "rolling_ridges",
+    "features": [
+      "alpine_meadow",
+      "canyon",
+      "forested",
+      "glacier_lake",
+      "karst",
+      "lakes",
+      "river_valley"
+    ],
+    "lat_min": 44.5,
+    "lat_max": 48.27,
+    "lon_min": 21.5,
+    "lon_max": 27.2,
+    "bbox": [
+      44.5,
+      21.5,
+      48.27,
+      27.2
+    ],
+    "area_km2": 183280.5,
+    "est_tiles": 54,
+    "est_download_mb": 1836,
+    "overlap_km": 0,
+    "aliases": [
+      "Romania",
+      "Roemenie",
+      "Roemenië",
+      "Carpathians",
+      "Transylvania"
+    ]
+  },
+  {
+    "id": 12,
+    "code": "NO",
+    "name": "Norway (Whole Mainland)",
+    "country": "Norway",
+    "countries": [
+      "Norway"
+    ],
+    "region": "Norway",
+    "is_whole_country": true,
+    "subregion_group": "Norway",
+    "continent": "europe",
+    "hemisphere": "north",
+    "climate": [
+      "subarctic",
+      "alpine"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "fjord_coastal",
+    "features": [
+      "alpine_meadow",
+      "coastal",
+      "fjord",
+      "glaciated",
+      "glacier_lake",
+      "lakes",
+      "plateau",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "lat_min": 57.95,
+    "lat_max": 71.2,
+    "lon_min": 4.6,
+    "lon_max": 31.1,
+    "bbox": [
+      57.95,
+      4.6,
+      71.2,
+      31.1
+    ],
+    "area_km2": 1863903.3,
+    "est_tiles": 248,
+    "est_download_mb": 3844,
+    "overlap_km": 0,
+    "aliases": [
+      "Norway",
+      "Noorwegen",
+      "Norge"
+    ]
+  },
+  {
+    "id": 13,
+    "code": "NO-S",
+    "name": "Norway — South & Western Fjords",
+    "country": "Norway",
+    "countries": [
+      "Norway"
+    ],
+    "region": "Norway",
+    "is_whole_country": false,
+    "subregion_group": "Norway",
+    "continent": "europe",
+    "hemisphere": "north",
+    "climate": [
+      "subarctic",
+      "alpine",
+      "temperate"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "fjord_coastal",
+    "features": [
+      "alpine_meadow",
+      "coastal",
+      "fjord",
+      "glaciated",
+      "glacier_lake",
+      "lakes",
+      "plateau",
+      "snow_peaks"
+    ],
+    "lat_min": 57.95,
+    "lat_max": 62.9,
+    "lon_min": 4.6,
+    "lon_max": 12.6,
+    "bbox": [
+      57.95,
+      4.6,
+      62.9,
+      12.6
+    ],
+    "area_km2": 241662.0,
+    "est_tiles": 55,
+    "est_download_mb": 990,
+    "overlap_km": 45,
+    "aliases": [
+      "Norway",
+      "Noorwegen",
+      "Western Fjords",
+      "Jotunheimen",
+      "Hardanger",
+      "Sunnmore"
+    ]
+  },
+  {
+    "id": 14,
+    "code": "NO-C",
+    "name": "Norway — Central & Trondelag",
+    "country": "Norway",
+    "countries": [
+      "Norway"
+    ],
+    "region": "Norway",
+    "is_whole_country": false,
+    "subregion_group": "Norway",
+    "continent": "europe",
+    "hemisphere": "north",
+    "climate": [
+      "subarctic",
+      "alpine"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "rolling_ridges",
+    "features": [
+      "alpine_meadow",
+      "coastal",
+      "fjord",
+      "lakes",
+      "plateau",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "lat_min": 62.4,
+    "lat_max": 65.4,
+    "lon_min": 6.2,
+    "lon_max": 14.5,
+    "bbox": [
+      62.4,
+      6.2,
+      65.4,
+      14.5
+    ],
+    "area_km2": 135445.0,
+    "est_tiles": 39,
+    "est_download_mb": 624,
+    "overlap_km": 45,
+    "aliases": [
+      "Norway",
+      "Noorwegen",
+      "Trondelag",
+      "Trøndelag",
+      "Dovrefjell",
+      "Trollheimen"
+    ]
+  },
+  {
+    "id": 15,
+    "code": "NO-N",
+    "name": "Norway — Nordland & Helgeland",
+    "country": "Norway",
+    "countries": [
+      "Norway"
+    ],
+    "region": "Norway",
+    "is_whole_country": false,
+    "subregion_group": "Norway",
+    "continent": "europe",
+    "hemisphere": "north",
+    "climate": [
+      "subarctic",
+      "alpine"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "fjord_coastal",
+    "features": [
+      "coastal",
+      "fjord",
+      "glaciated",
+      "glacier_lake",
+      "karst",
+      "lakes",
+      "snow_peaks"
+    ],
+    "lat_min": 64.9,
+    "lat_max": 68.3,
+    "lon_min": 11.4,
+    "lon_max": 18.2,
+    "bbox": [
+      64.9,
+      11.4,
+      68.3,
+      18.2
+    ],
+    "area_km2": 113530.2,
+    "est_tiles": 33,
+    "est_download_mb": 495,
+    "overlap_km": 45,
+    "aliases": [
+      "Norway",
+      "Noorwegen",
+      "Nordland",
+      "Helgeland",
+      "De Syv Sostre",
+      "Svartisen",
+      "Saltfjellet",
+      "Lofoten South"
+    ]
+  },
+  {
+    "id": 16,
+    "code": "NO-A",
+    "name": "Norway — Troms, Lofoten & Finnmark",
+    "country": "Norway",
+    "countries": [
+      "Norway"
+    ],
+    "region": "Norway",
+    "is_whole_country": false,
+    "subregion_group": "Norway",
+    "continent": "europe",
+    "hemisphere": "north",
+    "climate": [
+      "subarctic",
+      "alpine"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "fjord_coastal",
+    "features": [
+      "barren",
+      "coastal",
+      "fjord",
+      "glaciated",
+      "glacier_lake",
+      "lakes",
+      "plateau",
+      "snow_peaks"
+    ],
+    "lat_min": 67.8,
+    "lat_max": 71.2,
+    "lon_min": 12.5,
+    "lon_max": 31.1,
+    "bbox": [
+      67.8,
+      12.5,
+      71.2,
+      31.1
+    ],
+    "area_km2": 273834.6,
+    "est_tiles": 60,
+    "est_download_mb": 840,
+    "overlap_km": 45,
+    "aliases": [
+      "Norway",
+      "Noorwegen",
+      "Lofoten",
+      "Lyngen",
+      "Troms",
+      "Finnmark",
+      "Senja"
+    ]
+  },
+  {
+    "id": 17,
+    "code": "IT",
+    "name": "Italy (Whole Country)",
+    "country": "Italy",
+    "countries": [
+      "Italy"
+    ],
+    "region": "Italy",
+    "is_whole_country": true,
+    "subregion_group": "Italy",
+    "continent": "europe",
+    "hemisphere": "north",
+    "climate": [
+      "alpine",
+      "temperate"
+    ],
+    "elevation_class": "high",
+    "relief_type": "jagged_peaks",
+    "features": [
+      "alpine_meadow",
+      "canyon",
+      "coastal",
+      "forested",
+      "glaciated",
+      "glacier_lake",
+      "karst",
+      "lakes",
+      "river_valley",
+      "snow_peaks",
+      "volcanic"
+    ],
+    "lat_min": 36.6,
+    "lat_max": 47.12,
+    "lon_min": 6.6,
+    "lon_max": 18.55,
+    "bbox": [
+      36.6,
+      6.6,
+      47.12,
+      18.55
+    ],
+    "area_km2": 1157661.0,
+    "est_tiles": 112,
+    "est_download_mb": 3696,
+    "overlap_km": 0,
+    "aliases": [
+      "Italy",
+      "Italie",
+      "Italië",
+      "Italia"
+    ]
+  },
+  {
+    "id": 18,
+    "code": "IT-N",
+    "name": "Italy — Northern Alps & Dolomites",
+    "country": "Italy",
+    "countries": [
+      "Italy"
+    ],
+    "region": "Italy",
+    "is_whole_country": false,
+    "subregion_group": "Italy",
+    "continent": "europe",
+    "hemisphere": "north",
+    "climate": [
+      "alpine",
+      "temperate"
+    ],
+    "elevation_class": "high",
+    "relief_type": "jagged_peaks",
+    "features": [
+      "alpine_meadow",
+      "forested",
+      "glaciated",
+      "glacier_lake",
+      "karst",
+      "lakes",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "lat_min": 44.0,
+    "lat_max": 47.12,
+    "lon_min": 6.6,
+    "lon_max": 13.95,
+    "bbox": [
+      44.0,
+      6.6,
+      47.12,
+      13.95
+    ],
+    "area_km2": 198523.3,
+    "est_tiles": 45,
+    "est_download_mb": 1620,
+    "overlap_km": 45,
+    "aliases": [
+      "Italy",
+      "Italie",
+      "Italian Alps",
+      "Dolomites",
+      "South Tyrol",
+      "Piedmont",
+      "Lombardy",
+      "Aosta"
+    ]
+  },
+  {
+    "id": 19,
+    "code": "IT-C",
+    "name": "Italy — Central Apennines",
+    "country": "Italy",
+    "countries": [
+      "Italy"
+    ],
+    "region": "Italy",
+    "is_whole_country": false,
+    "subregion_group": "Italy",
+    "continent": "europe",
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "alpine"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "rolling_ridges",
+    "features": [
+      "alpine_meadow",
+      "canyon",
+      "coastal",
+      "forested",
+      "karst",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "lat_min": 41.3,
+    "lat_max": 44.5,
+    "lon_min": 9.2,
+    "lon_max": 15.2,
+    "bbox": [
+      41.3,
+      9.2,
+      44.5,
+      15.2
+    ],
+    "area_km2": 173902.3,
+    "est_tiles": 35,
+    "est_download_mb": 1155,
+    "overlap_km": 45,
+    "aliases": [
+      "Italy",
+      "Italie",
+      "Apennines",
+      "Abruzzo",
+      "Gran Sasso",
+      "Tuscany",
+      "Umbria",
+      "Marche"
+    ]
+  },
+  {
+    "id": 20,
+    "code": "IT-S",
+    "name": "Italy — Southern Apennines, Sicily & Sardinia",
+    "country": "Italy",
+    "countries": [
+      "Italy"
+    ],
+    "region": "Italy",
+    "is_whole_country": false,
+    "subregion_group": "Italy",
+    "continent": "europe",
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "arid"
+    ],
+    "elevation_class": "high",
+    "relief_type": "volcanic",
+    "features": [
+      "barren",
+      "canyon",
+      "coastal",
+      "forested",
+      "karst",
+      "volcanic"
+    ],
+    "lat_min": 36.6,
+    "lat_max": 41.8,
+    "lon_min": 8.1,
+    "lon_max": 18.55,
+    "bbox": [
+      36.6,
+      8.1,
+      41.8,
+      18.55
+    ],
+    "area_km2": 520668.6,
+    "est_tiles": 41,
+    "est_download_mb": 1230,
+    "overlap_km": 45,
+    "aliases": [
+      "Italy",
+      "Italie",
+      "Sicily",
+      "Etna",
+      "Calabria",
+      "Sardinia",
+      "Basilicata",
+      "Campania"
+    ]
+  },
+  {
+    "id": 21,
+    "code": "FR",
+    "name": "France (Whole Mainland)",
+    "country": "France",
+    "countries": [
+      "France"
+    ],
+    "region": "France",
+    "is_whole_country": true,
+    "subregion_group": "France",
+    "continent": "europe",
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "alpine"
+    ],
+    "elevation_class": "high",
+    "relief_type": "jagged_peaks",
+    "features": [
+      "alpine_meadow",
+      "canyon",
+      "coastal",
+      "forested",
+      "glaciated",
+      "glacier_lake",
+      "karst",
+      "lakes",
+      "river_valley",
+      "snow_peaks",
+      "volcanic"
+    ],
+    "lat_min": 42.3,
+    "lat_max": 51.1,
+    "lon_min": -4.8,
+    "lon_max": 8.25,
+    "bbox": [
+      42.3,
+      -4.8,
+      51.1,
+      8.25
+    ],
+    "area_km2": 973808.2,
+    "est_tiles": 141,
+    "est_download_mb": 4512,
+    "overlap_km": 0,
+    "aliases": [
+      "France",
+      "Frankrijk"
+    ]
+  },
+  {
+    "id": 22,
+    "code": "FR-E",
+    "name": "France — Alps, Jura & Vosges",
+    "country": "France",
+    "countries": [
+      "France"
+    ],
+    "region": "France",
+    "is_whole_country": false,
+    "subregion_group": "France",
+    "continent": "europe",
+    "hemisphere": "north",
+    "climate": [
+      "alpine",
+      "temperate"
+    ],
+    "elevation_class": "high",
+    "relief_type": "jagged_peaks",
+    "features": [
+      "alpine_meadow",
+      "forested",
+      "glaciated",
+      "glacier_lake",
+      "karst",
+      "lakes",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "lat_min": 43.6,
+    "lat_max": 48.65,
+    "lon_min": 4.7,
+    "lon_max": 7.8,
+    "bbox": [
+      43.6,
+      4.7,
+      48.65,
+      7.8
+    ],
+    "area_km2": 134156.6,
+    "est_tiles": 39,
+    "est_download_mb": 1404,
+    "overlap_km": 45,
+    "aliases": [
+      "France",
+      "Frankrijk",
+      "French Alps",
+      "Mont Blanc",
+      "Savoie",
+      "Isere",
+      "Ecrins",
+      "Jura",
+      "Vosges"
+    ]
+  },
+  {
+    "id": 23,
+    "code": "FR-SW",
+    "name": "France — Pyrenees & Massif Central",
+    "country": "France",
+    "countries": [
+      "France"
+    ],
+    "region": "France",
+    "is_whole_country": false,
+    "subregion_group": "France",
+    "continent": "europe",
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "alpine"
+    ],
+    "elevation_class": "high",
+    "relief_type": "jagged_peaks",
+    "features": [
+      "alpine_meadow",
+      "canyon",
+      "forested",
+      "glacier_lake",
+      "karst",
+      "lakes",
+      "river_valley",
+      "snow_peaks",
+      "volcanic"
+    ],
+    "lat_min": 42.3,
+    "lat_max": 46.25,
+    "lon_min": -1.85,
+    "lon_max": 5.1,
+    "bbox": [
+      42.3,
+      -1.85,
+      46.25,
+      5.1
+    ],
+    "area_km2": 243032.6,
+    "est_tiles": 48,
+    "est_download_mb": 1632,
+    "overlap_km": 45,
+    "aliases": [
+      "France",
+      "Frankrijk",
+      "Pyrenees",
+      "Massif Central",
+      "Auvergne",
+      "Cevennes"
+    ]
+  },
+  {
+    "id": 24,
+    "code": "FR-COR",
+    "name": "France — Corsica",
+    "country": "France",
+    "countries": [
+      "France"
+    ],
+    "region": "France",
+    "is_whole_country": false,
+    "subregion_group": "France",
+    "continent": "europe",
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "alpine"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "jagged_peaks",
+    "features": [
+      "canyon",
+      "coastal",
+      "forested",
+      "lakes",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "lat_min": 41.35,
+    "lat_max": 43.05,
+    "lon_min": 8.5,
+    "lon_max": 9.6,
+    "bbox": [
+      41.35,
+      8.5,
+      43.05,
+      9.6
+    ],
+    "area_km2": 17128.4,
+    "est_tiles": 10,
+    "est_download_mb": 320,
+    "overlap_km": 45,
+    "aliases": [
+      "France",
+      "Frankrijk",
+      "Corsica",
+      "Corse",
+      "GR20"
+    ]
+  },
+  {
+    "id": 25,
+    "code": "ES",
+    "name": "Spain (Whole Mainland)",
+    "country": "Spain",
+    "countries": [
+      "Spain"
+    ],
+    "region": "Spain",
+    "is_whole_country": true,
+    "subregion_group": "Spain",
+    "continent": "europe",
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "arid",
+      "alpine"
+    ],
+    "elevation_class": "high",
+    "relief_type": "jagged_peaks",
+    "features": [
+      "alpine_meadow",
+      "barren",
+      "canyon",
+      "coastal",
+      "forested",
+      "karst",
+      "lakes",
+      "plateau",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "lat_min": 35.95,
+    "lat_max": 43.82,
+    "lon_min": -9.35,
+    "lon_max": 3.35,
+    "bbox": [
+      35.95,
+      -9.35,
+      43.82,
+      3.35
+    ],
+    "area_km2": 948273.3,
+    "est_tiles": 128,
+    "est_download_mb": 4096,
+    "overlap_km": 0,
+    "aliases": [
+      "Spain",
+      "Spanje",
+      "Espana",
+      "España"
+    ]
+  },
+  {
+    "id": 26,
+    "code": "ES-N",
+    "name": "Spain — Pyrenees & Cantabrian North",
+    "country": "Spain",
+    "countries": [
+      "Spain"
+    ],
+    "region": "Spain",
+    "is_whole_country": false,
+    "subregion_group": "Spain",
+    "continent": "europe",
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "alpine"
+    ],
+    "elevation_class": "high",
+    "relief_type": "jagged_peaks",
+    "features": [
+      "alpine_meadow",
+      "canyon",
+      "coastal",
+      "forested",
+      "glacier_lake",
+      "karst",
+      "lakes",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "lat_min": 41.6,
+    "lat_max": 43.82,
+    "lon_min": -9.35,
+    "lon_max": 3.35,
+    "bbox": [
+      41.6,
+      -9.35,
+      43.82,
+      3.35
+    ],
+    "area_km2": 256150.2,
+    "est_tiles": 50,
+    "est_download_mb": 1700,
+    "overlap_km": 45,
+    "aliases": [
+      "Spain",
+      "Spanje",
+      "Pyrenees",
+      "Picos de Europa",
+      "Cantabria",
+      "Asturias",
+      "Aragon",
+      "Catalonia"
+    ]
+  },
+  {
+    "id": 27,
+    "code": "ES-C",
+    "name": "Spain — Central System & Iberian Range",
+    "country": "Spain",
+    "countries": [
+      "Spain"
+    ],
+    "region": "Spain",
+    "is_whole_country": false,
+    "subregion_group": "Spain",
+    "continent": "europe",
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "arid"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "rolling_ridges",
+    "features": [
+      "barren",
+      "canyon",
+      "forested",
+      "plateau",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "lat_min": 39.4,
+    "lat_max": 42.1,
+    "lon_min": -7.8,
+    "lon_max": 0.8,
+    "bbox": [
+      39.4,
+      -7.8,
+      42.1,
+      0.8
+    ],
+    "area_km2": 217497.0,
+    "est_tiles": 52,
+    "est_download_mb": 1664,
+    "overlap_km": 45,
+    "aliases": [
+      "Spain",
+      "Spanje",
+      "Sierra de Gredos",
+      "Guadarrama",
+      "Madrid",
+      "Iberian System"
+    ]
+  },
+  {
+    "id": 28,
+    "code": "ES-S",
+    "name": "Spain — Sierra Nevada & Betic South",
+    "country": "Spain",
+    "countries": [
+      "Spain"
+    ],
+    "region": "Spain",
+    "is_whole_country": false,
+    "subregion_group": "Spain",
+    "continent": "europe",
+    "hemisphere": "north",
+    "climate": [
+      "arid",
+      "alpine"
+    ],
+    "elevation_class": "high",
+    "relief_type": "rolling_ridges",
+    "features": [
+      "barren",
+      "canyon",
+      "coastal",
+      "karst",
+      "snow_peaks"
+    ],
+    "lat_min": 35.95,
+    "lat_max": 39.9,
+    "lon_min": -7.55,
+    "lon_max": 0.25,
+    "bbox": [
+      35.95,
+      -7.55,
+      39.9,
+      0.25
+    ],
+    "area_km2": 300495.9,
+    "est_tiles": 45,
+    "est_download_mb": 1440,
+    "overlap_km": 45,
+    "aliases": [
+      "Spain",
+      "Spanje",
+      "Andalusia",
+      "Sierra Nevada",
+      "Granada",
+      "Betic"
+    ]
+  },
+  {
+    "id": 29,
+    "code": "SE",
+    "name": "Sweden (Whole Country)",
+    "country": "Sweden",
+    "countries": [
+      "Sweden"
+    ],
+    "region": "Sweden",
+    "is_whole_country": true,
+    "subregion_group": "Sweden",
+    "continent": "europe",
+    "hemisphere": "north",
+    "climate": [
+      "subarctic",
+      "temperate"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "rolling_ridges",
+    "features": [
+      "alpine_meadow",
+      "forested",
+      "glaciated",
+      "glacier_lake",
+      "lakes",
+      "plateau",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "lat_min": 55.3,
+    "lat_max": 69.1,
+    "lon_min": 10.9,
+    "lon_max": 24.2,
+    "bbox": [
+      55.3,
+      10.9,
+      69.1,
+      24.2
+    ],
+    "area_km2": 1058395.5,
+    "est_tiles": 190,
+    "est_download_mb": 3420,
+    "overlap_km": 0,
+    "aliases": [
+      "Sweden",
+      "Zweden",
+      "Sverige"
+    ]
+  },
+  {
+    "id": 30,
+    "code": "SE-C",
+    "name": "Sweden — Central Scandes (Jamtland / Dalarna)",
+    "country": "Sweden",
+    "countries": [
+      "Sweden"
+    ],
+    "region": "Sweden",
+    "is_whole_country": false,
+    "subregion_group": "Sweden",
+    "continent": "europe",
+    "hemisphere": "north",
+    "climate": [
+      "subarctic",
+      "temperate"
+    ],
+    "elevation_class": "low",
+    "relief_type": "rolling_ridges",
+    "features": [
+      "alpine_meadow",
+      "forested",
+      "lakes",
+      "plateau",
+      "river_valley"
+    ],
+    "lat_min": 60.5,
+    "lat_max": 65.3,
+    "lon_min": 11.8,
+    "lon_max": 17.5,
+    "bbox": [
+      60.5,
+      11.8,
+      65.3,
+      17.5
+    ],
+    "area_km2": 154105.6,
+    "est_tiles": 58,
+    "est_download_mb": 1044,
+    "overlap_km": 45,
+    "aliases": [
+      "Sweden",
+      "Zweden",
+      "Jamtland",
+      "Harjedalen",
+      "Dalarna",
+      "Sylarna",
+      "Are"
+    ]
+  },
+  {
+    "id": 31,
+    "code": "SE-N",
+    "name": "Sweden — Lapland & Northern Scandes",
+    "country": "Sweden",
+    "countries": [
+      "Sweden"
+    ],
+    "region": "Sweden",
+    "is_whole_country": false,
+    "subregion_group": "Sweden",
+    "continent": "europe",
+    "hemisphere": "north",
+    "climate": [
+      "subarctic",
+      "alpine"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "jagged_peaks",
+    "features": [
+      "glaciated",
+      "glacier_lake",
+      "lakes",
+      "plateau",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "lat_min": 64.8,
+    "lat_max": 69.1,
+    "lon_min": 14.5,
+    "lon_max": 22.0,
+    "bbox": [
+      64.8,
+      14.5,
+      69.1,
+      22.0
+    ],
+    "area_km2": 156124.4,
+    "est_tiles": 59,
+    "est_download_mb": 944,
+    "overlap_km": 45,
+    "aliases": [
+      "Sweden",
+      "Zweden",
+      "Lapland",
+      "Sarek",
+      "Kebnekaise",
+      "Abisko"
+    ]
+  },
+  {
+    "id": 32,
+    "code": "DE",
+    "name": "Germany (Whole Country)",
+    "country": "Germany",
+    "countries": [
+      "Germany"
+    ],
+    "region": "Germany",
+    "is_whole_country": true,
+    "subregion_group": "Germany",
+    "continent": "europe",
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "alpine"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "rolling_ridges",
+    "features": [
+      "alpine_meadow",
+      "forested",
+      "lakes",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "lat_min": 47.25,
+    "lat_max": 55.06,
+    "lon_min": 5.85,
+    "lon_max": 15.05,
+    "bbox": [
+      47.25,
+      5.85,
+      55.06,
+      15.05
+    ],
+    "area_km2": 557220.3,
+    "est_tiles": 102,
+    "est_download_mb": 3060,
+    "overlap_km": 0,
+    "aliases": [
+      "Germany",
+      "Duitsland",
+      "Deutschland"
+    ]
+  },
+  {
+    "id": 33,
+    "code": "DE-S",
+    "name": "Germany — Bavarian Alps & Black Forest (South)",
+    "country": "Germany",
+    "countries": [
+      "Germany"
+    ],
+    "region": "Germany",
+    "is_whole_country": false,
+    "subregion_group": "Germany",
+    "continent": "europe",
+    "hemisphere": "north",
+    "climate": [
+      "alpine",
+      "temperate"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "jagged_peaks",
+    "features": [
+      "alpine_meadow",
+      "forested",
+      "lakes",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "lat_min": 47.25,
+    "lat_max": 49.85,
+    "lon_min": 7.5,
+    "lon_max": 13.85,
+    "bbox": [
+      47.25,
+      7.5,
+      49.85,
+      13.85
+    ],
+    "area_km2": 135130.7,
+    "est_tiles": 43,
+    "est_download_mb": 1505,
+    "overlap_km": 45,
+    "aliases": [
+      "Germany",
+      "Duitsland",
+      "Bavaria",
+      "Bayern",
+      "Allgau",
+      "Zugspitze",
+      "Berchtesgaden",
+      "Schwarzwald"
+    ]
+  },
+  {
+    "id": 34,
+    "code": "DE-C",
+    "name": "Germany — Central Uplands (Harz / Eifel / Erzgebirge)",
+    "country": "Germany",
+    "countries": [
+      "Germany"
+    ],
+    "region": "Germany",
+    "is_whole_country": false,
+    "subregion_group": "Germany",
+    "continent": "europe",
+    "hemisphere": "north",
+    "climate": [
+      "temperate"
+    ],
+    "elevation_class": "low",
+    "relief_type": "rolling_ridges",
+    "features": [
+      "forested",
+      "river_valley"
+    ],
+    "lat_min": 49.35,
+    "lat_max": 52.1,
+    "lon_min": 6.0,
+    "lon_max": 15.05,
+    "bbox": [
+      49.35,
+      6.0,
+      52.1,
+      15.05
+    ],
+    "area_km2": 194798.6,
+    "est_tiles": 54,
+    "est_download_mb": 1728,
+    "overlap_km": 45,
+    "aliases": [
+      "Germany",
+      "Duitsland",
+      "Harz",
+      "Eifel",
+      "Taunus",
+      "Erzgebirge",
+      "Thuringian Forest"
+    ]
+  },
+  {
+    "id": 35,
+    "code": "NZ",
+    "name": "New Zealand (Whole Country)",
+    "country": "New Zealand",
+    "countries": [
+      "New Zealand"
+    ],
+    "region": "New Zealand",
+    "is_whole_country": true,
+    "subregion_group": "New Zealand",
+    "continent": "oceania",
+    "hemisphere": "south",
+    "climate": [
+      "temperate",
+      "alpine"
+    ],
+    "elevation_class": "high",
+    "relief_type": "jagged_peaks",
+    "features": [
+      "alpine_meadow",
+      "coastal",
+      "fjord",
+      "forested",
+      "glaciated",
+      "glacier_lake",
+      "lakes",
+      "river_valley",
+      "snow_peaks",
+      "volcanic"
+    ],
+    "lat_min": -46.7,
+    "lat_max": -34.35,
+    "lon_min": 166.4,
+    "lon_max": 178.6,
+    "bbox": [
+      -46.7,
+      166.4,
+      -34.35,
+      178.6
+    ],
+    "area_km2": 1416059.6,
+    "est_tiles": 101,
+    "est_download_mb": 2828,
+    "overlap_km": 0,
+    "aliases": [
+      "New Zealand",
+      "Nieuw-Zeeland",
+      "Aotearoa"
+    ]
+  },
+  {
+    "id": 36,
+    "code": "NZ-NI",
+    "name": "New Zealand — North Island",
+    "country": "New Zealand",
+    "countries": [
+      "New Zealand"
+    ],
+    "region": "New Zealand",
+    "is_whole_country": false,
+    "subregion_group": "New Zealand",
+    "continent": "oceania",
+    "hemisphere": "south",
+    "climate": [
+      "temperate"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "volcanic",
+    "features": [
+      "coastal",
+      "forested",
+      "lakes",
+      "river_valley",
+      "snow_peaks",
+      "volcanic"
+    ],
+    "lat_min": -41.7,
+    "lat_max": -34.35,
+    "lon_min": 172.6,
+    "lon_max": 178.6,
+    "bbox": [
+      -41.7,
+      172.6,
+      -34.35,
+      178.6
+    ],
+    "area_km2": 429530.3,
+    "est_tiles": 45,
+    "est_download_mb": 1260,
+    "overlap_km": 45,
+    "aliases": [
+      "New Zealand",
+      "Nieuw-Zeeland",
+      "North Island",
+      "Tongariro",
+      "Taranaki",
+      "Ruapehu"
+    ]
+  },
+  {
+    "id": 37,
+    "code": "NZ-SI-N",
+    "name": "New Zealand — Upper South Island",
+    "country": "New Zealand",
+    "countries": [
+      "New Zealand"
+    ],
+    "region": "New Zealand",
+    "is_whole_country": false,
+    "subregion_group": "New Zealand",
+    "continent": "oceania",
+    "hemisphere": "south",
+    "climate": [
+      "temperate",
+      "alpine"
+    ],
+    "elevation_class": "high",
+    "relief_type": "jagged_peaks",
+    "features": [
+      "alpine_meadow",
+      "coastal",
+      "forested",
+      "glaciated",
+      "glacier_lake",
+      "lakes",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "lat_min": -43.8,
+    "lat_max": -40.4,
+    "lon_min": 169.4,
+    "lon_max": 174.4,
+    "bbox": [
+      -43.8,
+      169.4,
+      -40.4,
+      174.4
+    ],
+    "area_km2": 155958.8,
+    "est_tiles": 31,
+    "est_download_mb": 868,
+    "overlap_km": 45,
+    "aliases": [
+      "New Zealand",
+      "Nieuw-Zeeland",
+      "South Island",
+      "Arthur's Pass",
+      "Nelson Lakes",
+      "Kaikoura",
+      "Aoraki North"
+    ]
+  },
+  {
+    "id": 38,
+    "code": "NZ-SI-S",
+    "name": "New Zealand — Lower South Island & Fiordland",
+    "country": "New Zealand",
+    "countries": [
+      "New Zealand"
+    ],
+    "region": "New Zealand",
+    "is_whole_country": false,
+    "subregion_group": "New Zealand",
+    "continent": "oceania",
+    "hemisphere": "south",
+    "climate": [
+      "alpine",
+      "temperate"
+    ],
+    "elevation_class": "high",
+    "relief_type": "fjord_coastal",
+    "features": [
+      "alpine_meadow",
+      "coastal",
+      "fjord",
+      "forested",
+      "glaciated",
+      "glacier_lake",
+      "lakes",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "lat_min": -46.7,
+    "lat_max": -43.3,
+    "lon_min": 166.4,
+    "lon_max": 171.6,
+    "bbox": [
+      -46.7,
+      166.4,
+      -43.3,
+      171.6
+    ],
+    "area_km2": 154574.7,
+    "est_tiles": 30,
+    "est_download_mb": 840,
+    "overlap_km": 45,
+    "aliases": [
+      "New Zealand",
+      "Nieuw-Zeeland",
+      "South Island",
+      "Aoraki",
+      "Mount Cook",
+      "Pukaki",
+      "Wanaka",
+      "Queenstown",
+      "Fiordland"
+    ]
+  },
+  {
+    "id": 39,
+    "code": "TW",
+    "name": "Taiwan",
+    "country": "Taiwan",
+    "countries": [
+      "Taiwan"
+    ],
+    "region": "Taiwan",
+    "is_whole_country": true,
+    "subregion_group": "Taiwan",
+    "continent": "asia",
+    "hemisphere": "north",
+    "climate": [
+      "tropical",
+      "temperate",
+      "alpine"
+    ],
+    "elevation_class": "high",
+    "relief_type": "jagged_peaks",
+    "features": [
+      "canyon",
+      "coastal",
+      "forested",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "lat_min": 21.88,
+    "lat_max": 25.32,
+    "lon_min": 120.0,
+    "lon_max": 122.05,
+    "bbox": [
+      21.88,
+      120.0,
+      25.32,
+      122.05
+    ],
+    "area_km2": 79900.8,
+    "est_tiles": 13,
+    "est_download_mb": 442,
+    "overlap_km": 0,
+    "aliases": [
+      "Taiwan",
+      "Yushan",
+      "Taroko",
+      "Central Mountain Range"
+    ]
+  },
+  {
+    "id": 40,
+    "code": "NP",
+    "name": "Nepal",
+    "country": "Nepal",
+    "countries": [
+      "Nepal"
+    ],
+    "region": "Nepal",
+    "is_whole_country": true,
+    "subregion_group": "Nepal",
+    "continent": "asia",
+    "hemisphere": "north",
+    "climate": [
+      "alpine",
+      "temperate",
+      "tropical"
+    ],
+    "elevation_class": "extreme",
+    "relief_type": "jagged_peaks",
+    "features": [
+      "alpine_meadow",
+      "canyon",
+      "forested",
+      "glaciated",
+      "glacier_lake",
+      "lakes",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "lat_min": 26.35,
+    "lat_max": 30.45,
+    "lon_min": 80.05,
+    "lon_max": 88.22,
+    "bbox": [
+      26.35,
+      80.05,
+      30.45,
+      88.22
+    ],
+    "area_km2": 364322.7,
+    "est_tiles": 63,
+    "est_download_mb": 2394,
+    "overlap_km": 0,
+    "aliases": [
+      "Nepal",
+      "Himalayas",
+      "Everest",
+      "Annapurna",
+      "Langtang"
+    ]
+  },
+  {
+    "id": 41,
+    "code": "BT",
+    "name": "Bhutan",
+    "country": "Bhutan",
+    "countries": [
+      "Bhutan"
+    ],
+    "region": "Bhutan",
+    "is_whole_country": true,
+    "subregion_group": "Bhutan",
+    "continent": "asia",
+    "hemisphere": "north",
+    "climate": [
+      "alpine",
+      "temperate"
+    ],
+    "elevation_class": "extreme",
+    "relief_type": "jagged_peaks",
+    "features": [
+      "alpine_meadow",
+      "forested",
+      "glaciated",
+      "glacier_lake",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "lat_min": 26.7,
+    "lat_max": 28.35,
+    "lon_min": 88.74,
+    "lon_max": 92.15,
+    "bbox": [
+      26.7,
+      88.74,
+      28.35,
+      92.15
+    ],
+    "area_km2": 61693.5,
+    "est_tiles": 15,
+    "est_download_mb": 570,
+    "overlap_km": 0,
+    "aliases": [
+      "Bhutan",
+      "Himalayas",
+      "Gangkhar Puensum"
+    ]
+  },
+  {
+    "id": 42,
+    "code": "GE",
+    "name": "Georgia",
+    "country": "Georgia",
+    "countries": [
+      "Georgia"
+    ],
+    "region": "Georgia",
+    "is_whole_country": true,
+    "subregion_group": "Georgia",
+    "continent": "asia",
+    "hemisphere": "north",
+    "climate": [
+      "alpine",
+      "temperate"
+    ],
+    "elevation_class": "extreme",
+    "relief_type": "jagged_peaks",
+    "features": [
+      "alpine_meadow",
+      "canyon",
+      "forested",
+      "glaciated",
+      "glacier_lake",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "lat_min": 41.05,
+    "lat_max": 43.59,
+    "lon_min": 40.0,
+    "lon_max": 46.75,
+    "bbox": [
+      41.05,
+      40.0,
+      43.59,
+      46.75
+    ],
+    "area_km2": 156742.2,
+    "est_tiles": 40,
+    "est_download_mb": 1440,
+    "overlap_km": 0,
+    "aliases": [
+      "Georgia",
+      "Georgie",
+      "Georgië",
+      "Caucasus",
+      "Svaneti",
+      "Kazbegi"
+    ]
+  },
+  {
+    "id": 43,
+    "code": "AM",
+    "name": "Armenia",
+    "country": "Armenia",
+    "countries": [
+      "Armenia"
+    ],
+    "region": "Armenia",
+    "is_whole_country": true,
+    "subregion_group": "Armenia",
+    "continent": "asia",
+    "hemisphere": "north",
+    "climate": [
+      "arid",
+      "alpine"
+    ],
+    "elevation_class": "high",
+    "relief_type": "volcanic",
+    "features": [
+      "barren",
+      "canyon",
+      "lakes",
+      "plateau",
+      "volcanic"
+    ],
+    "lat_min": 38.83,
+    "lat_max": 41.32,
+    "lon_min": 43.44,
+    "lon_max": 46.65,
+    "bbox": [
+      38.83,
+      43.44,
+      41.32,
+      46.65
+    ],
+    "area_km2": 75622.6,
+    "est_tiles": 24,
+    "est_download_mb": 840,
+    "overlap_km": 0,
+    "aliases": [
+      "Armenia",
+      "Armenie",
+      "Armenië",
+      "Aragats",
+      "Sevan"
+    ]
+  },
+  {
+    "id": 44,
+    "code": "KG",
+    "name": "Kyrgyzstan",
+    "country": "Kyrgyzstan",
+    "countries": [
+      "Kyrgyzstan"
+    ],
+    "region": "Kyrgyzstan",
+    "is_whole_country": true,
+    "subregion_group": "Kyrgyzstan",
+    "continent": "asia",
+    "hemisphere": "north",
+    "climate": [
+      "alpine",
+      "arid"
+    ],
+    "elevation_class": "extreme",
+    "relief_type": "jagged_peaks",
+    "features": [
+      "alpine_meadow",
+      "barren",
+      "canyon",
+      "glaciated",
+      "glacier_lake",
+      "lakes",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "lat_min": 39.15,
+    "lat_max": 43.28,
+    "lon_min": 69.25,
+    "lon_max": 80.3,
+    "bbox": [
+      39.15,
+      69.25,
+      43.28,
+      80.3
+    ],
+    "area_km2": 424464.4,
+    "est_tiles": 76,
+    "est_download_mb": 2736,
+    "overlap_km": 0,
+    "aliases": [
+      "Kyrgyzstan",
+      "Kirgizie",
+      "Kirgizië",
+      "Tian Shan",
+      "Pamir-Alay"
+    ]
+  },
+  {
+    "id": 45,
+    "code": "TJ",
+    "name": "Tajikistan",
+    "country": "Tajikistan",
+    "countries": [
+      "Tajikistan"
+    ],
+    "region": "Tajikistan",
+    "is_whole_country": true,
+    "subregion_group": "Tajikistan",
+    "continent": "asia",
+    "hemisphere": "north",
+    "climate": [
+      "alpine",
+      "arid"
+    ],
+    "elevation_class": "extreme",
+    "relief_type": "jagged_peaks",
+    "features": [
+      "barren",
+      "canyon",
+      "glaciated",
+      "glacier_lake",
+      "lakes",
+      "plateau",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "lat_min": 36.65,
+    "lat_max": 41.05,
+    "lon_min": 67.35,
+    "lon_max": 75.15,
+    "bbox": [
+      36.65,
+      67.35,
+      41.05,
+      75.15
+    ],
+    "area_km2": 330475.5,
+    "est_tiles": 54,
+    "est_download_mb": 1944,
+    "overlap_km": 0,
+    "aliases": [
+      "Tajikistan",
+      "Tadzjikistan",
+      "Pamir",
+      "Fann Mountains"
+    ]
+  },
+  {
+    "id": 46,
+    "code": "JP",
+    "name": "Japan (Whole Main Islands)",
+    "country": "Japan",
+    "countries": [
+      "Japan"
+    ],
+    "region": "Japan",
+    "is_whole_country": true,
+    "subregion_group": "Japan",
+    "continent": "asia",
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "alpine"
+    ],
+    "elevation_class": "high",
+    "relief_type": "volcanic",
+    "features": [
+      "coastal",
+      "forested",
+      "lakes",
+      "river_valley",
+      "snow_peaks",
+      "volcanic"
+    ],
+    "lat_min": 30.8,
+    "lat_max": 45.55,
+    "lon_min": 129.5,
+    "lon_max": 145.85,
+    "bbox": [
+      30.8,
+      129.5,
+      45.55,
+      145.85
+    ],
+    "area_km2": 2344085.5,
+    "est_tiles": 113,
+    "est_download_mb": 2938,
+    "overlap_km": 0,
+    "aliases": [
+      "Japan",
+      "Nippon",
+      "Nihon"
+    ]
+  },
+  {
+    "id": 47,
+    "code": "JP-HK",
+    "name": "Japan — Hokkaido",
+    "country": "Japan",
+    "countries": [
+      "Japan"
+    ],
+    "region": "Japan",
+    "is_whole_country": false,
+    "subregion_group": "Japan",
+    "continent": "asia",
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "subarctic"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "volcanic",
+    "features": [
+      "coastal",
+      "forested",
+      "lakes",
+      "snow_peaks",
+      "volcanic"
+    ],
+    "lat_min": 41.35,
+    "lat_max": 45.55,
+    "lon_min": 139.7,
+    "lon_max": 145.85,
+    "bbox": [
+      41.35,
+      139.7,
+      45.55,
+      145.85
+    ],
+    "area_km2": 231855.3,
+    "est_tiles": 35,
+    "est_download_mb": 840,
+    "overlap_km": 45,
+    "aliases": [
+      "Japan",
+      "Hokkaido",
+      "Daisetsuzan",
+      "Rishiri",
+      "Niseko"
+    ]
+  },
+  {
+    "id": 48,
+    "code": "JP-TH",
+    "name": "Japan — Tohoku & Northern Honshu",
+    "country": "Japan",
+    "countries": [
+      "Japan"
+    ],
+    "region": "Japan",
+    "is_whole_country": false,
+    "subregion_group": "Japan",
+    "continent": "asia",
+    "hemisphere": "north",
+    "climate": [
+      "temperate"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "volcanic",
+    "features": [
+      "coastal",
+      "forested",
+      "lakes",
+      "river_valley",
+      "snow_peaks",
+      "volcanic"
+    ],
+    "lat_min": 36.85,
+    "lat_max": 41.65,
+    "lon_min": 138.8,
+    "lon_max": 142.1,
+    "bbox": [
+      36.85,
+      138.8,
+      41.65,
+      142.1
+    ],
+    "area_km2": 151665.8,
+    "est_tiles": 23,
+    "est_download_mb": 644,
+    "overlap_km": 45,
+    "aliases": [
+      "Japan",
+      "Tohoku",
+      "Zao",
+      "Bandai",
+      "Chokai",
+      "Iwate"
+    ]
+  },
+  {
+    "id": 49,
+    "code": "JP-CA",
+    "name": "Japan — Japanese Alps & Mount Fuji (Central Honshu)",
+    "country": "Japan",
+    "countries": [
+      "Japan"
+    ],
+    "region": "Japan",
+    "is_whole_country": false,
+    "subregion_group": "Japan",
+    "continent": "asia",
+    "hemisphere": "north",
+    "climate": [
+      "alpine",
+      "temperate"
+    ],
+    "elevation_class": "high",
+    "relief_type": "jagged_peaks",
+    "features": [
+      "alpine_meadow",
+      "forested",
+      "lakes",
+      "river_valley",
+      "snow_peaks",
+      "volcanic"
+    ],
+    "lat_min": 34.6,
+    "lat_max": 37.35,
+    "lon_min": 136.5,
+    "lon_max": 139.8,
+    "bbox": [
+      34.6,
+      136.5,
+      37.35,
+      139.8
+    ],
+    "area_km2": 90805.7,
+    "est_tiles": 19,
+    "est_download_mb": 608,
+    "overlap_km": 45,
+    "aliases": [
+      "Japan",
+      "Japanese Alps",
+      "Mount Fuji",
+      "Nagano",
+      "Toyama",
+      "Hida",
+      "Kiso"
+    ]
+  },
+  {
+    "id": 50,
+    "code": "JP-W",
+    "name": "Japan — Western Honshu, Shikoku & Kyushu",
+    "country": "Japan",
+    "countries": [
+      "Japan"
+    ],
+    "region": "Japan",
+    "is_whole_country": false,
+    "subregion_group": "Japan",
+    "continent": "asia",
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "tropical"
+    ],
+    "elevation_class": "low",
+    "relief_type": "volcanic",
+    "features": [
+      "canyon",
+      "coastal",
+      "forested",
+      "river_valley",
+      "volcanic"
+    ],
+    "lat_min": 30.8,
+    "lat_max": 35.7,
+    "lon_min": 129.5,
+    "lon_max": 137.0,
+    "bbox": [
+      30.8,
+      129.5,
+      35.7,
+      137.0
+    ],
+    "area_km2": 379999.8,
+    "est_tiles": 35,
+    "est_download_mb": 980,
+    "overlap_km": 45,
+    "aliases": [
+      "Japan",
+      "Kyushu",
+      "Shikoku",
+      "Aso",
+      "Kirishima",
+      "Chugoku"
+    ]
+  },
+  {
+    "id": 51,
+    "code": "MA-AT",
+    "name": "Morocco — Atlas & Rif Mountains",
+    "country": "Morocco",
+    "countries": [
+      "Morocco"
+    ],
+    "region": "Morocco",
+    "is_whole_country": true,
+    "subregion_group": "Morocco",
+    "continent": "africa",
+    "hemisphere": "north",
+    "climate": [
+      "arid",
+      "alpine"
+    ],
+    "elevation_class": "high",
+    "relief_type": "jagged_peaks",
+    "features": [
+      "barren",
+      "canyon",
+      "plateau",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "lat_min": 29.2,
+    "lat_max": 35.85,
+    "lon_min": -10.2,
+    "lon_max": -2.0,
+    "bbox": [
+      29.2,
+      -10.2,
+      35.85,
+      -2.0
+    ],
+    "area_km2": 568479.8,
+    "est_tiles": 76,
+    "est_download_mb": 2584,
+    "overlap_km": 0,
+    "aliases": [
+      "Morocco",
+      "Marokko",
+      "High Atlas",
+      "Middle Atlas",
+      "Anti-Atlas",
+      "Rif"
+    ]
+  },
+  {
+    "id": 52,
+    "code": "ZA-DR",
+    "name": "South Africa — Drakensberg & Escarpment (East)",
+    "country": "South Africa",
+    "countries": [
+      "South Africa"
+    ],
+    "region": "South Africa",
+    "is_whole_country": false,
+    "subregion_group": "South Africa",
+    "continent": "africa",
+    "hemisphere": "south",
+    "climate": [
+      "temperate",
+      "arid"
+    ],
+    "elevation_class": "high",
+    "relief_type": "plateau_canyon",
+    "features": [
+      "alpine_meadow",
+      "canyon",
+      "plateau",
+      "river_valley"
+    ],
+    "lat_min": -31.3,
+    "lat_max": -23.5,
+    "lon_min": 27.2,
+    "lon_max": 31.6,
+    "bbox": [
+      -31.3,
+      27.2,
+      -23.5,
+      31.6
+    ],
+    "area_km2": 376739.4,
+    "est_tiles": 63,
+    "est_download_mb": 2142,
+    "overlap_km": 45,
+    "aliases": [
+      "South Africa",
+      "Zuid-Afrika",
+      "Drakensberg",
+      "Lesotho",
+      "Blyde River",
+      "Mpumalanga"
+    ]
+  },
+  {
+    "id": 53,
+    "code": "ZA-CF",
+    "name": "South Africa — Cape Fold Mountains (South-West)",
+    "country": "South Africa",
+    "countries": [
+      "South Africa"
+    ],
+    "region": "South Africa",
+    "is_whole_country": false,
+    "subregion_group": "South Africa",
+    "continent": "africa",
+    "hemisphere": "south",
+    "climate": [
+      "arid",
+      "temperate"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "jagged_peaks",
+    "features": [
+      "barren",
+      "canyon",
+      "coastal",
+      "plateau"
+    ],
+    "lat_min": -34.85,
+    "lat_max": -31.8,
+    "lon_min": 18.2,
+    "lon_max": 25.6,
+    "bbox": [
+      -34.85,
+      18.2,
+      -31.8,
+      25.6
+    ],
+    "area_km2": 233176.3,
+    "est_tiles": 36,
+    "est_download_mb": 1152,
+    "overlap_km": 45,
+    "aliases": [
+      "South Africa",
+      "Zuid-Afrika",
+      "Cape Town",
+      "Cederberg",
+      "Swartberg",
+      "Western Cape"
+    ]
+  },
+  {
+    "id": 54,
+    "code": "EC",
+    "name": "Ecuador",
+    "country": "Ecuador",
+    "countries": [
+      "Ecuador"
+    ],
+    "region": "Ecuador",
+    "is_whole_country": true,
+    "subregion_group": "Ecuador",
+    "continent": "south_america",
+    "hemisphere": "south",
+    "climate": [
+      "tropical",
+      "alpine"
+    ],
+    "elevation_class": "extreme",
+    "relief_type": "volcanic",
+    "features": [
+      "forested",
+      "glaciated",
+      "lakes",
+      "river_valley",
+      "snow_peaks",
+      "volcanic"
+    ],
+    "lat_min": -5.05,
+    "lat_max": 1.5,
+    "lon_min": -81.1,
+    "lon_max": -75.2,
+    "bbox": [
+      -5.05,
+      -81.1,
+      1.5,
+      -75.2
+    ],
+    "area_km2": 477590.9,
+    "est_tiles": 59,
+    "est_download_mb": 2006,
+    "overlap_km": 0,
+    "aliases": [
+      "Ecuador",
+      "Andes",
+      "Cotopaxi",
+      "Chimborazo",
+      "Quito"
+    ]
+  },
+  {
+    "id": 55,
+    "code": "CO-AN",
+    "name": "Colombia — Andean Cordilleras",
+    "country": "Colombia",
+    "countries": [
+      "Colombia"
+    ],
+    "region": "Colombia",
+    "is_whole_country": true,
+    "subregion_group": "Colombia",
+    "continent": "south_america",
+    "hemisphere": "north",
+    "climate": [
+      "tropical",
+      "alpine"
+    ],
+    "elevation_class": "extreme",
+    "relief_type": "volcanic",
+    "features": [
+      "canyon",
+      "forested",
+      "glaciated",
+      "lakes",
+      "river_valley",
+      "snow_peaks",
+      "volcanic"
+    ],
+    "lat_min": 0.6,
+    "lat_max": 11.3,
+    "lon_min": -78.2,
+    "lon_max": -71.8,
+    "bbox": [
+      0.6,
+      -78.2,
+      11.3,
+      -71.8
+    ],
+    "area_km2": 842148.9,
+    "est_tiles": 77,
+    "est_download_mb": 2618,
+    "overlap_km": 0,
+    "aliases": [
+      "Colombia",
+      "Andes",
+      "Cocuy",
+      "Los Nevados",
+      "Santa Marta"
+    ]
+  },
+  {
+    "id": 56,
+    "code": "PE-NC",
+    "name": "Peru — Northern & Central Andes",
+    "country": "Peru",
+    "countries": [
+      "Peru"
+    ],
+    "region": "Peru",
+    "is_whole_country": false,
+    "subregion_group": "Peru",
+    "continent": "south_america",
+    "hemisphere": "south",
+    "climate": [
+      "alpine",
+      "arid",
+      "tropical"
+    ],
+    "elevation_class": "extreme",
+    "relief_type": "jagged_peaks",
+    "features": [
+      "barren",
+      "canyon",
+      "glaciated",
+      "glacier_lake",
+      "lakes",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "lat_min": -13.2,
+    "lat_max": -4.8,
+    "lon_min": -80.2,
+    "lon_max": -73.0,
+    "bbox": [
+      -13.2,
+      -80.2,
+      -4.8,
+      -73.0
+    ],
+    "area_km2": 738589.0,
+    "est_tiles": 76,
+    "est_download_mb": 2736,
+    "overlap_km": 45,
+    "aliases": [
+      "Peru",
+      "Andes",
+      "Cordillera Blanca",
+      "Huayhuash",
+      "Huaraz",
+      "Lima"
+    ]
+  },
+  {
+    "id": 57,
+    "code": "PE-S",
+    "name": "Peru — Southern Andes (Cusco / Arequipa)",
+    "country": "Peru",
+    "countries": [
+      "Peru"
+    ],
+    "region": "Peru",
+    "is_whole_country": false,
+    "subregion_group": "Peru",
+    "continent": "south_america",
+    "hemisphere": "south",
+    "climate": [
+      "alpine",
+      "arid"
+    ],
+    "elevation_class": "extreme",
+    "relief_type": "jagged_peaks",
+    "features": [
+      "barren",
+      "canyon",
+      "glaciated",
+      "glacier_lake",
+      "lakes",
+      "plateau",
+      "river_valley",
+      "snow_peaks",
+      "volcanic"
+    ],
+    "lat_min": -18.4,
+    "lat_max": -12.6,
+    "lon_min": -75.5,
+    "lon_max": -68.6,
+    "bbox": [
+      -18.4,
+      -75.5,
+      -12.6,
+      -68.6
+    ],
+    "area_km2": 476824.7,
+    "est_tiles": 62,
+    "est_download_mb": 2232,
+    "overlap_km": 45,
+    "aliases": [
+      "Peru",
+      "Andes",
+      "Cusco",
+      "Ausangate",
+      "Colca",
+      "Arequipa",
+      "Titicaca"
+    ]
+  },
+  {
+    "id": 58,
+    "code": "CL-AR-N",
+    "name": "Chile & Argentina — Northern Andes (Atacama / Puna)",
+    "country": "Chile",
+    "countries": [
+      "Chile",
+      "Argentina"
+    ],
+    "region": "Chile",
+    "is_whole_country": false,
+    "subregion_group": "Chile",
+    "continent": "south_america",
+    "hemisphere": "south",
+    "climate": [
+      "arid",
+      "alpine"
+    ],
+    "elevation_class": "extreme",
+    "relief_type": "volcanic",
+    "features": [
+      "barren",
+      "lakes",
+      "plateau",
+      "snow_peaks",
+      "volcanic"
+    ],
+    "lat_min": -29.5,
+    "lat_max": -17.5,
+    "lon_min": -71.2,
+    "lon_max": -65.2,
+    "bbox": [
+      -29.5,
+      -71.2,
+      -17.5,
+      -65.2
+    ],
+    "area_km2": 816397.0,
+    "est_tiles": 102,
+    "est_download_mb": 3468,
+    "overlap_km": 45,
+    "aliases": [
+      "Chile",
+      "Chili",
+      "Argentinie",
+      "Argentinië",
+      "Atacama",
+      "Puna",
+      "Salta",
+      "Jujuy"
+    ]
+  },
+  {
+    "id": 59,
+    "code": "CL-AR-C",
+    "name": "Chile & Argentina — Central Andes (Aconcagua / Maule)",
+    "country": "Chile",
+    "countries": [
+      "Chile",
+      "Argentina"
+    ],
+    "region": "Chile",
+    "is_whole_country": false,
+    "subregion_group": "Chile",
+    "continent": "south_america",
+    "hemisphere": "south",
+    "climate": [
+      "alpine",
+      "arid"
+    ],
+    "elevation_class": "extreme",
+    "relief_type": "jagged_peaks",
+    "features": [
+      "barren",
+      "canyon",
+      "glaciated",
+      "lakes",
+      "river_valley",
+      "snow_peaks",
+      "volcanic"
+    ],
+    "lat_min": -38.7,
+    "lat_max": -29.0,
+    "lon_min": -72.5,
+    "lon_max": -68.5,
+    "bbox": [
+      -38.7,
+      -72.5,
+      -29.0,
+      -68.5
+    ],
+    "area_km2": 398420.6,
+    "est_tiles": 71,
+    "est_download_mb": 2556,
+    "overlap_km": 45,
+    "aliases": [
+      "Chile",
+      "Chili",
+      "Argentinie",
+      "Argentinië",
+      "Aconcagua",
+      "Mendoza",
+      "Santiago",
+      "Chillan"
+    ]
+  },
+  {
+    "id": 60,
+    "code": "CL-AR-PN",
+    "name": "Chile & Argentina — Lake District & Northern Patagonia",
+    "country": "Chile",
+    "countries": [
+      "Chile",
+      "Argentina"
+    ],
+    "region": "Chile",
+    "is_whole_country": false,
+    "subregion_group": "Chile",
+    "continent": "south_america",
+    "hemisphere": "south",
+    "climate": [
+      "temperate",
+      "alpine"
+    ],
+    "elevation_class": "high",
+    "relief_type": "fjord_coastal",
+    "features": [
+      "coastal",
+      "fjord",
+      "forested",
+      "glaciated",
+      "glacier_lake",
+      "lakes",
+      "river_valley",
+      "snow_peaks",
+      "volcanic"
+    ],
+    "lat_min": -47.8,
+    "lat_max": -38.2,
+    "lon_min": -74.5,
+    "lon_max": -70.4,
+    "bbox": [
+      -47.8,
+      -74.5,
+      -38.2,
+      -70.4
+    ],
+    "area_km2": 355921.1,
+    "est_tiles": 60,
+    "est_download_mb": 1680,
+    "overlap_km": 45,
+    "aliases": [
+      "Chile",
+      "Chili",
+      "Argentinie",
+      "Argentinië",
+      "Bariloche",
+      "Patagonia",
+      "Carretera Austral"
+    ]
+  },
+  {
+    "id": 61,
+    "code": "CL-AR-PS",
+    "name": "Chile & Argentina — Southern Patagonia & Tierra del Fuego",
+    "country": "Argentina",
+    "countries": [
+      "Chile",
+      "Argentina"
+    ],
+    "region": "Argentina",
+    "is_whole_country": false,
+    "subregion_group": "Argentina",
+    "continent": "south_america",
+    "hemisphere": "south",
+    "climate": [
+      "subarctic",
+      "alpine"
+    ],
+    "elevation_class": "high",
+    "relief_type": "fjord_coastal",
+    "features": [
+      "barren",
+      "coastal",
+      "fjord",
+      "glaciated",
+      "glacier_lake",
+      "lakes",
+      "snow_peaks"
+    ],
+    "lat_min": -55.5,
+    "lat_max": -47.3,
+    "lon_min": -75.0,
+    "lon_max": -66.5,
+    "bbox": [
+      -55.5,
+      -75.0,
+      -47.3,
+      -66.5
+    ],
+    "area_km2": 537656.3,
+    "est_tiles": 70,
+    "est_download_mb": 1540,
+    "overlap_km": 45,
+    "aliases": [
+      "Argentina",
+      "Chili",
+      "Argentinie",
+      "Argentinië",
+      "Patagonia",
+      "Fitz Roy",
+      "El Chalten",
+      "Torres del Paine",
+      "Ushuaia"
+    ]
+  },
+  {
+    "id": 62,
+    "code": "CA-BC-S",
+    "name": "Canada — Southern BC & Canadian Rockies",
+    "country": "Canada",
+    "countries": [
+      "Canada"
+    ],
+    "region": "Canada",
+    "is_whole_country": false,
+    "subregion_group": "Canada",
+    "continent": "north_america",
+    "hemisphere": "north",
+    "climate": [
+      "alpine",
+      "temperate"
+    ],
+    "elevation_class": "high",
+    "relief_type": "jagged_peaks",
+    "features": [
+      "alpine_meadow",
+      "coastal",
+      "fjord",
+      "forested",
+      "glaciated",
+      "glacier_lake",
+      "lakes",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "lat_min": 49.0,
+    "lat_max": 54.4,
+    "lon_min": -128.0,
+    "lon_max": -114.0,
+    "bbox": [
+      49.0,
+      -128.0,
+      54.4,
+      -114.0
+    ],
+    "area_km2": 579335.1,
+    "est_tiles": 95,
+    "est_download_mb": 2470,
+    "overlap_km": 45,
+    "aliases": [
+      "Canada",
+      "British Columbia",
+      "Alberta",
+      "Banff",
+      "Jasper",
+      "Whistler",
+      "Moraine Lake",
+      "Bugaboos"
+    ]
+  },
+  {
+    "id": 63,
+    "code": "CA-BC-N",
+    "name": "Canada — Northern BC & Coast Mountains North",
+    "country": "Canada",
+    "countries": [
+      "Canada"
+    ],
+    "region": "Canada",
+    "is_whole_country": false,
+    "subregion_group": "Canada",
+    "continent": "north_america",
+    "hemisphere": "north",
+    "climate": [
+      "subarctic",
+      "alpine"
+    ],
+    "elevation_class": "medium",
+    "relief_type": "jagged_peaks",
+    "features": [
+      "coastal",
+      "fjord",
+      "forested",
+      "glaciated",
+      "glacier_lake",
+      "lakes",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "lat_min": 53.9,
+    "lat_max": 60.1,
+    "lon_min": -137.0,
+    "lon_max": -121.0,
+    "bbox": [
+      53.9,
+      -137.0,
+      60.1,
+      -121.0
+    ],
+    "area_km2": 668023.3,
+    "est_tiles": 131,
+    "est_download_mb": 2882,
+    "overlap_km": 45,
+    "aliases": [
+      "Canada",
+      "British Columbia",
+      "Skeena",
+      "Cassiar",
+      "Atlin"
+    ]
+  },
+  {
+    "id": 64,
+    "code": "CA-YT",
+    "name": "Canada — Yukon & Kluane / Tombstone",
+    "country": "Canada",
+    "countries": [
+      "Canada"
+    ],
+    "region": "Canada",
+    "is_whole_country": false,
+    "subregion_group": "Canada",
+    "continent": "north_america",
+    "hemisphere": "north",
+    "climate": [
+      "subarctic",
+      "alpine"
+    ],
+    "elevation_class": "extreme",
+    "relief_type": "jagged_peaks",
+    "features": [
+      "barren",
+      "glaciated",
+      "glacier_lake",
+      "lakes",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "lat_min": 59.6,
+    "lat_max": 66.0,
+    "lon_min": -141.0,
+    "lon_max": -126.0,
+    "bbox": [
+      59.6,
+      -141.0,
+      66.0,
+      -126.0
+    ],
+    "area_km2": 542564.8,
+    "est_tiles": 137,
+    "est_download_mb": 2466,
+    "overlap_km": 45,
+    "aliases": [
+      "Canada",
+      "Yukon",
+      "Kluane",
+      "Tombstone",
+      "St Elias"
+    ]
+  },
+  {
+    "id": 65,
+    "code": "US-PNW",
+    "name": "USA — Pacific Northwest (Cascades & Olympics)",
+    "country": "United States",
+    "countries": [
+      "United States"
+    ],
+    "region": "United States",
+    "is_whole_country": false,
+    "subregion_group": "United States",
+    "continent": "north_america",
+    "hemisphere": "north",
+    "climate": [
+      "temperate",
+      "alpine"
+    ],
+    "elevation_class": "high",
+    "relief_type": "volcanic",
+    "features": [
+      "alpine_meadow",
+      "coastal",
+      "forested",
+      "glaciated",
+      "glacier_lake",
+      "lakes",
+      "river_valley",
+      "snow_peaks",
+      "volcanic"
+    ],
+    "lat_min": 41.8,
+    "lat_max": 49.05,
+    "lon_min": -124.8,
+    "lon_max": -118.5,
+    "bbox": [
+      41.8,
+      -124.8,
+      49.05,
+      -118.5
+    ],
+    "area_km2": 396359.5,
+    "est_tiles": 69,
+    "est_download_mb": 2208,
+    "overlap_km": 45,
+    "aliases": [
+      "United States",
+      "US",
+      "VS",
+      "Washington",
+      "Oregon",
+      "Cascades",
+      "Rainier",
+      "Olympics"
+    ]
+  },
+  {
+    "id": 66,
+    "code": "US-CA",
+    "name": "USA — California & Sierra Nevada",
+    "country": "United States",
+    "countries": [
+      "United States"
+    ],
+    "region": "United States",
+    "is_whole_country": false,
+    "subregion_group": "United States",
+    "continent": "north_america",
+    "hemisphere": "north",
+    "climate": [
+      "alpine",
+      "arid",
+      "temperate"
+    ],
+    "elevation_class": "high",
+    "relief_type": "jagged_peaks",
+    "features": [
+      "alpine_meadow",
+      "barren",
+      "canyon",
+      "forested",
+      "glacier_lake",
+      "lakes",
+      "river_valley",
+      "snow_peaks",
+      "volcanic"
+    ],
+    "lat_min": 35.2,
+    "lat_max": 42.2,
+    "lon_min": -124.4,
+    "lon_max": -117.0,
+    "bbox": [
+      35.2,
+      -124.4,
+      42.2,
+      -117.0
+    ],
+    "area_km2": 499844.7,
+    "est_tiles": 74,
+    "est_download_mb": 2516,
+    "overlap_km": 45,
+    "aliases": [
+      "United States",
+      "US",
+      "VS",
+      "California",
+      "Sierra Nevada",
+      "Yosemite",
+      "Whitney",
+      "Shasta"
+    ]
+  },
+  {
+    "id": 67,
+    "code": "US-RN",
+    "name": "USA — Northern & Middle Rockies (MT / WY / ID)",
+    "country": "United States",
+    "countries": [
+      "United States"
+    ],
+    "region": "United States",
+    "is_whole_country": false,
+    "subregion_group": "United States",
+    "continent": "north_america",
+    "hemisphere": "north",
+    "climate": [
+      "alpine",
+      "temperate"
+    ],
+    "elevation_class": "high",
+    "relief_type": "jagged_peaks",
+    "features": [
+      "alpine_meadow",
+      "canyon",
+      "forested",
+      "glaciated",
+      "glacier_lake",
+      "lakes",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "lat_min": 41.6,
+    "lat_max": 49.05,
+    "lon_min": -116.5,
+    "lon_max": -106.5,
+    "bbox": [
+      41.6,
+      -116.5,
+      49.05,
+      -106.5
+    ],
+    "area_km2": 647641.9,
+    "est_tiles": 111,
+    "est_download_mb": 3774,
+    "overlap_km": 45,
+    "aliases": [
+      "United States",
+      "US",
+      "VS",
+      "Montana",
+      "Wyoming",
+      "Idaho",
+      "Tetons",
+      "Grand Teton",
+      "Glacier",
+      "Yellowstone",
+      "Wind River"
+    ]
+  },
+  {
+    "id": 68,
+    "code": "US-RS",
+    "name": "USA — Southern Rockies & Colorado Plateau (CO / UT / NM)",
+    "country": "United States",
+    "countries": [
+      "United States"
+    ],
+    "region": "United States",
+    "is_whole_country": false,
+    "subregion_group": "United States",
+    "continent": "north_america",
+    "hemisphere": "north",
+    "climate": [
+      "alpine",
+      "arid"
+    ],
+    "elevation_class": "high",
+    "relief_type": "jagged_peaks",
+    "features": [
+      "alpine_meadow",
+      "barren",
+      "canyon",
+      "forested",
+      "glacier_lake",
+      "lakes",
+      "plateau",
+      "river_valley",
+      "snow_peaks"
+    ],
+    "lat_min": 35.5,
+    "lat_max": 42.1,
+    "lon_min": -113.5,
+    "lon_max": -104.8,
+    "bbox": [
+      35.5,
+      -113.5,
+      42.1,
+      -104.8
+    ],
+    "area_km2": 553299.4,
+    "est_tiles": 97,
+    "est_download_mb": 3395,
+    "overlap_km": 45,
+    "aliases": [
+      "United States",
+      "US",
+      "VS",
+      "Colorado",
+      "Utah",
+      "New Mexico",
+      "San Juan",
+      "Wasatch",
+      "Fourteeners"
+    ]
+  },
+  {
+    "id": 69,
+    "code": "US-AK",
+    "name": "USA — Alaska Range & Coastal Ranges",
+    "country": "United States",
+    "countries": [
+      "United States"
+    ],
+    "region": "United States",
+    "is_whole_country": false,
+    "subregion_group": "United States",
+    "continent": "north_america",
+    "hemisphere": "north",
+    "climate": [
+      "subarctic",
+      "alpine"
+    ],
+    "elevation_class": "extreme",
+    "relief_type": "jagged_peaks",
+    "features": [
+      "barren",
+      "coastal",
+      "fjord",
+      "glaciated",
+      "glacier_lake",
+      "lakes",
+      "river_valley",
+      "snow_peaks",
+      "volcanic"
+    ],
+    "lat_min": 59.2,
+    "lat_max": 64.2,
+    "lon_min": -154.5,
+    "lon_max": -138.0,
+    "bbox": [
+      59.2,
+      -154.5,
+      64.2,
+      -138.0
+    ],
+    "area_km2": 483597.7,
+    "est_tiles": 101,
+    "est_download_mb": 1818,
+    "overlap_km": 45,
+    "aliases": [
+      "United States",
+      "US",
+      "VS",
+      "Alaska",
+      "Denali",
+      "Wrangell",
+      "Chugach",
+      "Kenai"
+    ]
+  },
+  {
+    "id": 70,
+    "code": "US-AP",
+    "name": "USA — Appalachians (Blue Ridge & White Mountains)",
+    "country": "United States",
+    "countries": [
+      "United States"
+    ],
+    "region": "United States",
+    "is_whole_country": false,
+    "subregion_group": "United States",
+    "continent": "north_america",
+    "hemisphere": "north",
+    "climate": [
+      "temperate"
+    ],
+    "elevation_class": "low",
+    "relief_type": "rolling_ridges",
+    "features": [
+      "alpine_meadow",
+      "forested",
+      "river_valley"
+    ],
+    "lat_min": 34.5,
+    "lat_max": 45.3,
+    "lon_min": -84.6,
+    "lon_max": -70.0,
+    "bbox": [
+      34.5,
+      -84.6,
+      45.3,
+      -70.0
+    ],
+    "area_km2": 1495672.9,
+    "est_tiles": 199,
+    "est_download_mb": 6368,
+    "overlap_km": 45,
+    "aliases": [
+      "United States",
+      "US",
+      "VS",
+      "Appalachians",
+      "Smoky Mountains",
+      "Blue Ridge",
+      "White Mountains",
+      "Adirondacks"
+    ]
+  }
+]

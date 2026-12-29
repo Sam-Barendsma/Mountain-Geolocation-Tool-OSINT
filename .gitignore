@@ -1,0 +1,49 @@
+# Local data, caches, and scan runs
+runs/
+dem_cache/
+*.npz
+!mountain_lakes.npz
+skyline.npy
+skyline_weights.npy
+skyline_haze.npy
+debug_skyline.png
+debug_top1_match.png
+
+# Local test photos & batch outputs in project root
+testphotos/
+/*.jpg
+/*.jpeg
+/*.png
+/*.webp
+/*.bmp
+/*.tif
+/*.tiff
+batch_queue_*.json
+batch_results_*.json
+batch_results_*.csv
+
+# Python environments & build artifacts
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.eggs/
+*.zip
+*.tar.gz
+
+# OS, editor, logs & internal files
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+*.swo
+.vscode/
+.idea/
+DIAG_REPORT_*.md
+GEMINI.md

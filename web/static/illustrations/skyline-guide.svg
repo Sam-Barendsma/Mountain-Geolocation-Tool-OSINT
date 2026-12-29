@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 112" fill="none">
+  <!-- Left panel: Correct sky-terrain boundary -->
+  <rect x="1" y="1" width="220" height="110" rx="10" fill="#111720" stroke="#2a3441" stroke-width="1.5"/>
+  <rect x="9" y="9" width="204" height="72" rx="6" fill="#172334"/>
+  <!-- Far peaks (uppermost horizon) -->
+  <path d="M9 62 L44 34 L72 48 L112 20 L150 46 L178 30 L213 54 L213 81 L9 81 Z" fill="#3b4d63"/>
+  <!-- Closer foreground ridge (lower) -->
+  <path d="M9 72 L56 54 L106 66 L154 52 L213 68 L213 81 L9 81 Z" fill="#233040"/>
+  <!-- Correct red trace on sky-terrain boundary -->
+  <path d="M9 62 L44 34 L72 48 L112 20 L150 46 L178 30 L213 54" stroke="#f85149" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="44" cy="34" r="3.2" fill="#facc15" stroke="#0d1117" stroke-width="1.5"/>
+  <circle cx="112" cy="20" r="3.2" fill="#facc15" stroke="#0d1117" stroke-width="1.5"/>
+  <circle cx="178" cy="30" r="3.2" fill="#facc15" stroke="#0d1117" stroke-width="1.5"/>
+  <!-- Check badge + caption -->
+  <circle cx="22" cy="96" r="8" fill="#1c3b2a" stroke="#3fb950" stroke-width="1.5"/>
+  <path d="M18.5 96 L21 98.5 L25.8 93.2" stroke="#3fb950" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="36" y="100" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#e6edf3">Trace sky&#x2013;terrain boundary</text>
+
+  <!-- Right panel: Wrong foreground ridge -->
+  <rect x="239" y="1" width="220" height="110" rx="10" fill="#111720" stroke="#2a3441" stroke-width="1.5"/>
+  <rect x="247" y="9" width="204" height="72" rx="6" fill="#172334"/>
+  <!-- Far peaks (missed!) -->
+  <path d="M247 62 L282 34 L310 48 L350 20 L388 46 L416 30 L451 54 L451 81 L247 81 Z" fill="#3b4d63"/>
+  <!-- Closer foreground ridge (wrongly traced) -->
+  <path d="M247 72 L294 54 L344 66 L392 52 L451 68 L451 81 L247 81 Z" fill="#233040"/>
+  <!-- Wrong dashed red trace on foreground ridge -->
+  <path d="M247 72 L294 54 L344 66 L392 52 L451 68" stroke="#f85149" stroke-width="2.8" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Cross badge + caption -->
+  <circle cx="260" cy="96" r="8" fill="#3d1d20" stroke="#f85149" stroke-width="1.5"/>
+  <path d="M256.8 92.8 L263.2 99.2 M263.2 92.8 L256.8 99.2" stroke="#f85149" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="274" y="100" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#9ba6b5">Not foreground ridge</text>
+</svg>
