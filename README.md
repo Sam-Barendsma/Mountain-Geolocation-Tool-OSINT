@@ -46,6 +46,8 @@ mountain-osint-lite
 ```
 
 ## Getting the best results:
+See [Walkthrough](Walkthrough.md) for a example run.
+
 Using the filters correctly is very important, read all the descriptions and if you are not sure click both options or “any”. Its not a magic tool so don’t expect the exact point when you upload a image draw bad lines, don’t fill in filters correctly and select 800.000km2 of area to scan. Selecting a area under 100.000km2 is recommended but not essential.
 
 
